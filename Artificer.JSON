@@ -1,0 +1,4231 @@
+{
+  "character": {
+    "_id": "3chT8tu5kHLRPzztj",
+    "alignment": "",
+    "color": "s",
+    "gender": "Basic",
+    "name": "Artificer",
+    "owner": "4uds9Fz5vxJ5zjMwd",
+    "picture": "https://wa-cdn.nyc3.digitaloceanspaces.com/user-data/production/d2b323fa-6a97-4a28-965a-8821817ff5d4/uploads/images/a3d8c3b0e4c704fdcafb461f3107b148.webp",
+    "race": "Basic",
+    "readers": [],
+    "urlName": "Artificer",
+    "writers": [
+      "w9LLoTf8adrCutRH7",
+      "3N7YvA3BNS7w5TvCk",
+      "jmvMnFhdhp9Y6zdim",
+      "XHqbHoBYQqmd5QYLc",
+      "qNM2CS3d8StGvCi2B",
+      "Ynhfe7Rbq2Pk3t9nz",
+      "yWJ5DCTJbM6kMzCxT",
+      "hWZJYcTgBTWfTwxtn",
+      "ANpzwjqRmGoMuhztv",
+      "3QaqztMzJHCrkfCHe",
+      "GznwTYBjaLusJh5pc"
+    ],
+    "description": "",
+    "personality": "",
+    "ideals": "",
+    "bonds": "",
+    "flaws": "",
+    "backstory": "",
+    "strengthSave": {
+      "ability": "strength"
+    },
+    "dexteritySave": {
+      "ability": "dexterity"
+    },
+    "constitutionSave": {
+      "ability": "constitution"
+    },
+    "intelligenceSave": {
+      "ability": "intelligence"
+    },
+    "wisdomSave": {
+      "ability": "wisdom"
+    },
+    "charismaSave": {
+      "ability": "charisma"
+    },
+    "acrobatics": {
+      "ability": "dexterity"
+    },
+    "animalHandling": {
+      "ability": "wisdom"
+    },
+    "arcana": {
+      "ability": "intelligence"
+    },
+    "athletics": {
+      "ability": "strength"
+    },
+    "deception": {
+      "ability": "charisma"
+    },
+    "history": {
+      "ability": "intelligence"
+    },
+    "insight": {
+      "ability": "wisdom"
+    },
+    "intimidation": {
+      "ability": "charisma"
+    },
+    "investigation": {
+      "ability": "intelligence"
+    },
+    "medicine": {
+      "ability": "wisdom"
+    },
+    "nature": {
+      "ability": "intelligence"
+    },
+    "perception": {
+      "ability": "wisdom"
+    },
+    "performance": {
+      "ability": "charisma"
+    },
+    "persuasion": {
+      "ability": "charisma"
+    },
+    "religion": {
+      "ability": "intelligence"
+    },
+    "sleightOfHand": {
+      "ability": "dexterity"
+    },
+    "stealth": {
+      "ability": "dexterity"
+    },
+    "survival": {
+      "ability": "wisdom"
+    },
+    "initiative": {
+      "ability": "dexterity"
+    },
+    "dexterityArmor": {
+      "ability": "dexterity"
+    },
+    "settings": {
+      "experiencesInc": 20,
+      "useVariantEncumbrance": false,
+      "useStandardEncumbrance": true,
+      "hideSpellcasting": false,
+      "viewPermission": "public",
+      "swapStatAndModifier": false,
+      "exportFeatures": true,
+      "exportAttacks": true,
+      "exportDescription": true
+    },
+    "strength": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "dexterity": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "constitution": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "intelligence": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "wisdom": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "charisma": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "hitPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "tempHP": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "experience": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "proficiencyBonus": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "speed": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "weight": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "age": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ageRate": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "armor": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "carryMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level1SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level2SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level3SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level4SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level5SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level6SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level7SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level8SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level9SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ki": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "sorceryPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rages": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "superiorityDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "expertiseDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rageDamage": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d6HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d8HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d10HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d12HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "acidMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "bludgeoningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "coldMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "fireMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "forceMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "lightningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "necroticMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "piercingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "poisonMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "psychicMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "radiantMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "slashingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "thunderMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "deathSave": {
+      "pass": 0,
+      "fail": 0,
+      "canDeathSave": true,
+      "stable": false
+    }
+  },
+  "collections": {
+    "actions": [],
+    "attacks": [
+      {
+        "_id": "TfRRXu59xkpbQia9v",
+        "attackBonus": "dexterityMod + proficiencyBonus",
+        "damage": "1d8 + {dexterityMod}",
+        "details": "Ammunition (range 80/320), loading, two-handed",
+        "damageType": "piercing",
+        "name": "Crossbow, light",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "3uA9kejDa4D7jrWWM",
+          "collection": "Items"
+        },
+        "color": "q",
+        "enabled": true
+      },
+      {
+        "_id": "PRfzno5vc7A3oSZEQ",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "hkJx3JyoKqBusdqDA",
+          "collection": "Spells"
+        },
+        "attackBonus": "Dex save DC",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "fire",
+        "name": "Create Bonfire",
+        "color": "q",
+        "enabled": false,
+        "details": "5-foot cube"
+      },
+      {
+        "_id": "S6mHR5WiLuuJFMZZr",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "xS9RvxCzpXBiaZ6Y9",
+          "collection": "Spells"
+        },
+        "attackBonus": "Dex save DC",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "force",
+        "name": "Sword Burst",
+        "color": "q",
+        "enabled": false,
+        "details": "(5-foot radius)"
+      },
+      {
+        "_id": "8NkXo3xz9rpgfTXGQ",
+        "attackBonus": "Dex save DC",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "acid",
+        "name": "Acid Splash",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "4mis6AgpSgJjJGLRC",
+          "collection": "Spells"
+        },
+        "color": "q",
+        "enabled": false,
+        "details": "5-foot-radius Sphere"
+      },
+      {
+        "_id": "hHDbanRdwkjX9AsKT",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "r3mm3tc5PBmRNzZxZ",
+          "collection": "Spells"
+        },
+        "attackBonus": "attackBonus",
+        "damage": "{floor((Level+1)/6)+1}d10",
+        "damageType": "fire",
+        "name": "Fire Bolt",
+        "color": "q",
+        "enabled": false
+      },
+      {
+        "_id": "J73dBbgACW92s7yAq",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "HBHm6xuTv7qCy5hEB",
+          "collection": "Spells"
+        },
+        "attackBonus": "Con save DC",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "cold",
+        "name": "Frostbite",
+        "color": "q",
+        "enabled": false
+      },
+      {
+        "_id": "KsTGbShn2N9p6Ctk5",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "gS62dgbut8sgXZt5e",
+          "collection": "Spells"
+        },
+        "attackBonus": "Str save DC",
+        "damage": "{floor((Level+1)/6)+1}d8",
+        "damageType": "fire",
+        "name": "Lightning Lure",
+        "color": "q",
+        "enabled": false,
+        "details": "if ends within 5 feet"
+      },
+      {
+        "_id": "ewc8JkJh3cSHgGytS",
+        "details": "range 60 feet, target speed reduced by 10ft on hit",
+        "damage": "{floor((Level+1)/6)+1}d8",
+        "damageType": "cold",
+        "name": "Ray of Frost",
+        "attackBonus": "attackBonus",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "PxP3YcKJerznQsG3a",
+          "collection": "Spells"
+        },
+        "color": "q",
+        "enabled": false
+      },
+      {
+        "_id": "hXLHNSpQx35dMa46q",
+        "details": "on hit, target can't take reactions",
+        "damage": "{floor((Level+1)/6)+1}d8",
+        "damageType": "lightning",
+        "name": "Shocking Grasp",
+        "attackBonus": "attackBonus",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "RkK6sowkga3CfyZuc",
+          "collection": "Spells"
+        },
+        "color": "q",
+        "enabled": false
+      },
+      {
+        "_id": "AZhasJYLpckGeYTi6",
+        "attackBonus": "Con save",
+        "details": "range 10 feet",
+        "damage": "{floor((Level+1)/6)+1}d12",
+        "damageType": "poison",
+        "name": "Poison Spray",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "T7xL7g4Bx85KtCKCH",
+          "collection": "Spells"
+        },
+        "color": "q",
+        "enabled": false
+      },
+      {
+        "_id": "T6EGa6MkcLScWYmLA",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "L8LB4rv3YNYTQug9n",
+          "collection": "CustomBuffs"
+        },
+        "name": "Dragon's Breath (Acid)",
+        "attackBonus": "Dex save DC",
+        "damage": "3d6",
+        "damageType": "acid",
+        "color": "q",
+        "enabled": false,
+        "details": "15-foot Cone"
+      },
+      {
+        "_id": "fZC6sRQyBfnGj6Q4h",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "GqTPJYGt6CJfhaFq9",
+          "collection": "CustomBuffs"
+        },
+        "name": "Dragon's Breath (Cold)",
+        "attackBonus": "Dex save DC",
+        "damage": "3d6",
+        "damageType": "cold",
+        "color": "q",
+        "enabled": false,
+        "details": "15-foot Cone"
+      },
+      {
+        "_id": "SzCsiQF3RG7zKu7F5",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "vaca6SaBkEdXfDLCB",
+          "collection": "CustomBuffs"
+        },
+        "name": "Dragon's Breath (Fire)",
+        "attackBonus": "Dex save DC",
+        "damage": "3d6",
+        "damageType": "fire",
+        "color": "q",
+        "enabled": false,
+        "details": "15-foot Cone"
+      },
+      {
+        "_id": "Lx2GjLiBzSGZt8fYN",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "TonntBZEvrt6qiEd8",
+          "collection": "CustomBuffs"
+        },
+        "name": "Dragon's Breath (Lightning)",
+        "attackBonus": "Dex save DC",
+        "damage": "3d6",
+        "damageType": "lightning",
+        "color": "q",
+        "enabled": false,
+        "details": "15-foot Cone"
+      },
+      {
+        "_id": "aGHKufnhkfGHFwbyf",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "fiMEGTfFMbbHEiT4s",
+          "collection": "CustomBuffs"
+        },
+        "name": "Dragon's Breath (Poison)",
+        "attackBonus": "Dex save DC",
+        "damage": "3d6",
+        "damageType": "poison",
+        "color": "q",
+        "enabled": false,
+        "details": "15-foot Cone"
+      }
+    ],
+    "buffs": [],
+    "classes": [
+      {
+        "_id": "qcvgJvgHEa9K37uiW",
+        "charId": "3chT8tu5kHLRPzztj",
+        "name": "Artificer",
+        "level": 1,
+        "createdAt": "2022-01-07T21:24:19.210Z",
+        "color": "s"
+      }
+    ],
+    "conditions": [],
+    "customBuffs": [
+      {
+        "_id": "dv7dawMX4sMx7qhao",
+        "name": "Kinetic Jaunt",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "kp3qjPvSZCXaDgPrA",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "- Your walking speed increases by 10 feet.\n- You don't provoke opportunity attacks.\n- You can move through the space of another creature, and it doesn't count as difficult terrain. If you end your turn in another creature's space, you are shunted to the last unoccupied space you occupied, and you take 1d8 force damage."
+      },
+      {
+        "_id": "YgjJjHq2cyeFK4tyY",
+        "name": "Intellect Fortress",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "74kB3hwRRjbnaoTSm",
+          "collection": "Spells"
+        },
+        "target": "both",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "For the duration, you or one willing creature you can see within range has **resistance** to **psychic damage**, as well as **advantage** on **Intelligence**, **Wisdom**, and **Charisma** saving throws."
+      },
+      {
+        "_id": "WybefLnu6ThatgH5h",
+        "name": "False Life",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "jtxK4hhcBhHbus3kj",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        }
+      },
+      {
+        "_id": "KJLZMRgk9ZjXYy7ef",
+        "name": "Aid",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "ek6HakYiCeoWG4sb3",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "Choose up to **three** creatures within range. Each target's **Hit Point maximum** and **current** **Hit Points** increase by **5** for the duration.\n\n***Using a Higher-Level Spell Slot.*** Each target's Hit Points increase by 5 for each spell slot level above 2."
+      },
+      {
+        "_id": "6xwiyHamBoY5wixbQ",
+        "name": "Longstrider",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "2MkEDfsHgpHqTh22y",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "You touch a creature. The target’s speed increases by **10 feet** until the spell ends.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st."
+      },
+      {
+        "_id": "L8LB4rv3YNYTQug9n",
+        "name": "Dragon's Breath (Acid)",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "H95io7Sgn3Exn8Epg",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "You touch one willing creature, and choose **Acid**, **Cold**, **Fire**,** Lightning**, or **Poison**. **Until** the spell **ends**, the target can take a **Magic action** to exhale a **15-foot Cone**. Each creature in that area makes a **Dexterity saving throw**, taking **3d6 damage** of the chosen type on a failed save or half as much damage on a successful one.\n\n***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 2."
+      },
+      {
+        "_id": "GqTPJYGt6CJfhaFq9",
+        "name": "Dragon's Breath (Cold)",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "H95io7Sgn3Exn8Epg",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "You touch one willing creature, and choose **Acid**, **Cold**, **Fire**,** Lightning**, or **Poison**. **Until** the spell **ends**, the target can take a **Magic action** to exhale a **15-foot Cone**. Each creature in that area makes a **Dexterity saving throw**, taking **3d6 damage** of the chosen type on a failed save or half as much damage on a successful one.\n\n***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 2."
+      },
+      {
+        "_id": "vaca6SaBkEdXfDLCB",
+        "name": "Dragon's Breath (Fire)",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "H95io7Sgn3Exn8Epg",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "You touch one willing creature, and choose **Acid**, **Cold**, **Fire**,** Lightning**, or **Poison**. **Until** the spell **ends**, the target can take a **Magic action** to exhale a **15-foot Cone**. Each creature in that area makes a **Dexterity saving throw**, taking **3d6 damage** of the chosen type on a failed save or half as much damage on a successful one.\n\n***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 2."
+      },
+      {
+        "_id": "TonntBZEvrt6qiEd8",
+        "name": "Dragon's Breath (Lightning)",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "H95io7Sgn3Exn8Epg",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "You touch one willing creature, and choose **Acid**, **Cold**, **Fire**,** Lightning**, or **Poison**. **Until** the spell **ends**, the target can take a **Magic action** to exhale a **15-foot Cone**. Each creature in that area makes a **Dexterity saving throw**, taking **3d6 damage** of the chosen type on a failed save or half as much damage on a successful one.\n\n***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 2."
+      },
+      {
+        "_id": "fiMEGTfFMbbHEiT4s",
+        "name": "Dragon's Breath (Poison)",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "H95io7Sgn3Exn8Epg",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "You touch one willing creature, and choose **Acid**, **Cold**, **Fire**,** Lightning**, or **Poison**. **Until** the spell **ends**, the target can take a **Magic action** to exhale a **15-foot Cone**. Each creature in that area makes a **Dexterity saving throw**, taking **3d6 damage** of the chosen type on a failed save or half as much damage on a successful one.\n\n***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 2."
+      },
+      {
+        "_id": "gcGqb3PQAsaac7jyd",
+        "name": "Haste",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "hjdHTfzuxeeKqzC65",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        }
+      }
+    ],
+    "effects": [
+      {
+        "_id": "Pah8n7n5j3dueAy6G",
+        "charId": "3chT8tu5kHLRPzztj",
+        "name": "Constitution modifier for each level",
+        "stat": "hitPoints",
+        "operation": "add",
+        "calculation": "level * constitutionMod",
+        "parent": {
+          "id": "3chT8tu5kHLRPzztj",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "oxGqoZhbo9KusKPbb",
+        "charId": "3chT8tu5kHLRPzztj",
+        "name": "Proficiency bonus by level",
+        "stat": "proficiencyBonus",
+        "operation": "add",
+        "calculation": "floor(level / 4 + 1.75)",
+        "parent": {
+          "id": "3chT8tu5kHLRPzztj",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "XmX5oPq2Jk3gPeZF7",
+        "charId": "3chT8tu5kHLRPzztj",
+        "name": "Dexterity Armor Bonus",
+        "stat": "armor",
+        "operation": "add",
+        "calculation": "dexterityArmor",
+        "parent": {
+          "id": "3chT8tu5kHLRPzztj",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "Qkr8fxY2rWbpzuio8",
+        "charId": "3chT8tu5kHLRPzztj",
+        "name": "Natural Armor",
+        "stat": "armor",
+        "operation": "base",
+        "value": 10,
+        "parent": {
+          "id": "3chT8tu5kHLRPzztj",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "SP7LbphuMaTdJc2gL",
+        "charId": "3chT8tu5kHLRPzztj",
+        "name": "Natural Carrying Capacity",
+        "stat": "carryMultiplier",
+        "operation": "base",
+        "value": 1,
+        "parent": {
+          "id": "3chT8tu5kHLRPzztj",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "fYPhSYuWjebuuTyEJ",
+        "stat": "strength",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "sF4FgJuvC5xp5Gqpo",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "tWfcGhzX8FsxAE9ZF",
+        "stat": "dexterity",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "sF4FgJuvC5xp5Gqpo",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "bMDW3MfpZhbcdXt9b",
+        "stat": "constitution",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "sF4FgJuvC5xp5Gqpo",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "fmwhe5mh7oA5cuWDL",
+        "stat": "intelligence",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "sF4FgJuvC5xp5Gqpo",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "KSvCqahwvpvS9hWDb",
+        "stat": "wisdom",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "sF4FgJuvC5xp5Gqpo",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "a7uTSPAdj2cs7HZm3",
+        "stat": "charisma",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "sF4FgJuvC5xp5Gqpo",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "BrFCyW5bh7irW3RP5",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "hitPoints",
+        "calculation": "8 + (max(ArtificerLevel - 1, 0) * 5)"
+      },
+      {
+        "_id": "3aCH5p4cgZD7vz99W",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "operation": "add",
+        "enabled": true,
+        "stat": "d8HitDice",
+        "calculation": "ArtificerLevel"
+      },
+      {
+        "_id": "XrTCQS6E45WRduEva",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level1SpellSlots",
+        "calculation": "2 + min(floor(ArtificerLevel/2.5),2)"
+      },
+      {
+        "_id": "ZT24qcAJGZXBy8WhA",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level2SpellSlots",
+        "calculation": "(min(floor(ArtificerLevel/5),1) * 2) + min(floor(ArtificerLevel/7),1)"
+      },
+      {
+        "_id": "hvhQLsfnxc3FZdLSD",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level3SpellSlots",
+        "calculation": "(min(floor(ArtificerLevel/9),1) * 2) + min(floor(ArtificerLevel/11),1)"
+      },
+      {
+        "_id": "Bajp3CfLhZG5SbmJq",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level4SpellSlots",
+        "calculation": "min(floor(ArtificerLevel/13),1) + min(floor(ArtificerLevel/15),1) + min(floor(ArtificerLevel/17),1)"
+      },
+      {
+        "_id": "HCQs53azm7PTNftgQ",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level5SpellSlots",
+        "calculation": "min(floor(ArtificerLevel/17),1) + min(floor(ArtificerLevel/19),1)"
+      },
+      {
+        "_id": "KZ88Sso56z39a3ae6",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "YgjJjHq2cyeFK4tyY",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "psychicMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "kmWvHz2B8pKkdvo8x",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "YgjJjHq2cyeFK4tyY",
+          "collection": "CustomBuffs"
+        },
+        "operation": "advantage",
+        "enabled": false,
+        "stat": "intelligenceSave"
+      },
+      {
+        "_id": "FjwXxGqghka44jifi",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "YgjJjHq2cyeFK4tyY",
+          "collection": "CustomBuffs"
+        },
+        "operation": "advantage",
+        "enabled": false,
+        "stat": "wisdomSave"
+      },
+      {
+        "_id": "vE3DpNWANkkm7xiAR",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "YgjJjHq2cyeFK4tyY",
+          "collection": "CustomBuffs"
+        },
+        "operation": "advantage",
+        "enabled": false,
+        "stat": "charismaSave"
+      },
+      {
+        "_id": "g78WwpzgKyjdGMpoj",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "WybefLnu6ThatgH5h",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "tempHP",
+        "calculation": "+ 4"
+      },
+      {
+        "_id": "7Hc58HKa7MCkhyoZo",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "3chT8tu5kHLRPzztj",
+          "collection": "Characters",
+          "group": "racial"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "speed"
+      },
+      {
+        "_id": "B8QZab6xxEgseFtgz",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "KJLZMRgk9ZjXYy7ef",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "hitPoints",
+        "value": 5
+      },
+      {
+        "_id": "J5vufYEkbg52aXsme",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "6xwiyHamBoY5wixbQ",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "speed",
+        "value": 10
+      },
+      {
+        "_id": "fQTXZAg46pigS8FCg",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "gcGqb3PQAsaac7jyd",
+          "collection": "CustomBuffs"
+        },
+        "operation": "advantage",
+        "enabled": false,
+        "stat": "dexteritySave"
+      },
+      {
+        "_id": "ezzwEGm3Sozd4uu6E",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "gcGqb3PQAsaac7jyd",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "armor",
+        "value": 2
+      },
+      {
+        "_id": "tnvNG5LXZ2ATwPBqY",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "gcGqb3PQAsaac7jyd",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "speed",
+        "value": 2
+      }
+    ],
+    "experience": [],
+    "features": [
+      {
+        "_id": "sF4FgJuvC5xp5Gqpo",
+        "name": "Base Ability Scores",
+        "charId": "3chT8tu5kHLRPzztj",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "q"
+      },
+      {
+        "_id": "A6aHqEEiuK8EFG7gL",
+        "name": "Spellcasting",
+        "charId": "3chT8tu5kHLRPzztj",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "s",
+        "description": "You have studied the workings of magic and how to channel it through objects. As a result, you have gained the ability to cast spells. To observers, you don't appear to be casting spells in a conventional way; you look as if you're producing wonders using mundane items or outlandish inventions.\n\n---\n\n<h3>**Tools Required**</h3>\nYou produce your Artificer spells through tools. You can use **Thieves' Tools**, **Tinker's Tools**, or another kind of **Artisan's Tools** with which you have proficiency as a **Spellcasting Focus**, and you must have one of those focuses in hand when you cast an Artificer spell (meaning the spell has an M component when you cast it).\n\n<h3>**Cantrips**</h3>\nYou know **{min(max(ceil((ArtificerLevel - 9) / 4), 0), 2) + 2} cantrips.**<br>\nWhenever you finish a **Long Rest**, you can replace one of your cantrips from this feature with another Artificer cantrip of your choice.\n\nWhen you reach Artificer levels **10** and **14**, you learn another Artificer cantrip of your choice, as shown in the Cantrips column of the Artificer Features table.\n\n<h3>**Spell Slots**</h3>\nThe Artificer Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a **Long Rest**.\n\n<h3>**Prepared Spells of Level 1+**</h3>\nMax prepared spells: **{if(ArtificerLevel>19,15,if(ArtificerLevel>18,15,if(ArtificerLevel>16,14,if(ArtificerLevel>14,12,if(ArtificerLevel>12,11,if(ArtificerLevel>10,10,if(ArtificerLevel>8,9,if(ArtificerLevel>6,7,if(ArtificerLevel>4,6,if(ArtificerLevel>3,5,if(ArtificerLevel>2,4,if(ArtificerLevel>1,3,2))))))))))))\n} Spells**<br>\nYou prepare the list of level 1+ spells that are available for you to cast with this feature.\n\nThe number of spells on your list increases as you gain Artificer levels, as shown in the Prepared Spells column of the Artificer Features table. Whenever that number increases, choose additional Artificer spells until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 5 Artificer, your list of prepared spells can include six Artificer spells of levels 1 and 2 in any combination.\n\nIf another Artificer feature gives you spells that you always have prepared, those don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Artificer spells for you.\n\n<h3>**Changing Your Prepared Spells**</h3>\nWhenever you finish a Long Rest, you can change your list of prepared spells, replacing any of the spells there with other Artificer spells for which you have spell slots.\n\n<h3>**Spellcasting Ability**</h3>\nIntelligence is your spellcasting ability for your Artificer spells.\n\n**Spell save DC** = 8 + your proficiency bonus + your Intelligence modifier<br>\n**Spell attack modifier** = your proficiency bonus + your Intelligence modifier"
+      },
+      {
+        "_id": "e32kc43MRZkbwvJ2Y",
+        "name": "Tinker's Magic",
+        "charId": "3chT8tu5kHLRPzztj",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "s",
+        "description": "You know the **Mending** cantrip.\n\nAs a **Magic** action while holding **Tinker's Tools**, you can create one item in an unoccupied space within **5 feet** of yourself, choosing the item from the following list:\n\n---\n\n| | | |\n| :----: | :----: | :----: |\n| Ball Bearings | Flask | Pouch | \n| Basket | Grappling Hook | Rope | \n| Bedroll | Hunting Trap | Sack | \n| Bell | Jug | Shovel | \n| Blanket | Lamp | Spikes, Iron | \n| Block and Tackle | Manacles | String | \n| Bottle, Glass | Net | Tinderbox | \n| Bucket | Oil | Torch | \n| Caltrops | Paper | Vial | \n| Candle | Parchment |  | \n| Crowbar | Pole |  | \n\nThe item lasts until you finish a **Long Rest**, at which point it vanishes.\n\nYou can use this feature a number of times equal to **{max(intelligenceMod, 1)}** (minimum of once), and you regain all expended uses when you finish a **Long Rest**.",
+        "uses": "max(intelligenceMod, 1)"
+      }
+    ],
+    "notes": [
+      {
+        "_id": "yFXdBo9T5MbHj2ecq",
+        "name": "Things you need to choose",
+        "charId": "3chT8tu5kHLRPzztj",
+        "color": "s",
+        "description": "<h3>Proficiencies</h3>\nTools: one type of artisan's tools  \n2 Skills: Arcana, History, Investigation, Medicine, Nature, Perception, Sleight of Hand\n\n\n<h3>Starting equipment</h3>\n- Two Simple weapons  \n- Studded leather armor or Scale mail\n\nOr remove all other equipment in inventory and add 150 gp."
+      }
+    ],
+    "proficiencies": [
+      {
+        "_id": "fYJSzE8pwy3PobQLM",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Light Armor"
+      },
+      {
+        "_id": "Ddc6aDhxSDdGQdGaS",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Medium Armor"
+      },
+      {
+        "_id": "6Hz5pGNDQtPPTN3wi",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Shields"
+      },
+      {
+        "_id": "btkhr5GPmQ86wqKQ2",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Simple Weapons"
+      },
+      {
+        "_id": "WS4ZBigMRK84eMuL2",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "tool",
+        "name": "Thieves' tools"
+      },
+      {
+        "_id": "RokJyJmaaTGsJLnHu",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "tool",
+        "name": "Tinker's tools"
+      },
+      {
+        "_id": "44tr58gma9rjBq6Qb",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "tool"
+      },
+      {
+        "_id": "nKQDPdfZEKCaMCoXH",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "constitutionSave"
+      },
+      {
+        "_id": "LMdcw4o8yJLYW5BmX",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "intelligenceSave"
+      },
+      {
+        "_id": "H5fWtqnE73T6gESCA",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "axAHkKedHH8fe2Eb6",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "qcvgJvgHEa9K37uiW",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      }
+    ],
+    "spellLists": [
+      {
+        "_id": "9GDKK5AQZugD8XJET",
+        "name": "Artificer Spells",
+        "charId": "3chT8tu5kHLRPzztj",
+        "saveDC": "8 + intelligenceMod + proficiencyBonus",
+        "attackBonus": "intelligenceMod + proficiencyBonus",
+        "color": "s",
+        "settings": {
+          "showUnprepared": true
+        },
+        "maxPrepared": "if(ArtificerLevel>19,15,if(ArtificerLevel>18,15,if(ArtificerLevel>16,14,if(ArtificerLevel>14,12,if(ArtificerLevel>12,11,if(ArtificerLevel>10,10,if(ArtificerLevel>8,9,if(ArtificerLevel>6,7,if(ArtificerLevel>4,6,if(ArtificerLevel>3,5,if(ArtificerLevel>2,4,if(ArtificerLevel>1,3,2))))))))))))",
+        "description": "<h3>The Magic of Artifice</h3>\nAs an artificer, you use tools when you cast your spells. When describing your spellcasting, think about how you're using a tool to perform the spell effect. If you cast cure wounds using alchemist's supplies, you could be quickly producing a salve. If you cast it using tinker's tools, you might have a miniature mechanical spider that binds wounds. When you cast poison spray, you could fling foul chemicals or use a wand that spits venom. The effect of the spell is the same as for a spellcaster of any other class, but your method of spellcasting is special.\n\nThe same principle applies when you prepare your spells. As an artificer, you don't study a spellbook or pray to prepare your spells. Instead, you work with your tools and create the specialized items you'll use to produce your effects. If you replace cure wounds with heat metal, you might be altering the device you use to heal—perhaps modifying a tool so that it channels heat instead of healing energy.\n\nSuch details don't limit you in any way or provide you with any benefit beyond the spell's effects. You don't have to justify how you're using tools to cast a spell. But describing your spellcasting creatively is a fun way to distinguish yourself from other spellcasters."
+      }
+    ],
+    "spells": [
+      {
+        "_id": "oAmhvconuMr7DqtNd",
+        "name": "Absorb Elements",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage",
+        "duration": "1 round",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Self",
+        "description": "The spell captures some of the incoming energy, lessening its effect on you and storing it for your next melee attack. You have ***resistance*** to the triggering damage type until the ***start*** of your next turn. Also, the first time you hit with a ***melee attack*** on your next turn, the target takes an extra ***1d6 damage*** of the triggering type, and the spell ends.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by **1d6** for each slot level above 1st."
+      },
+      {
+        "_id": "wSAwSTTzfcv99Kemw",
+        "castingTime": "1 minute",
+        "description": "You set an alarm against intrusion. Choose a **door**, a **window**, or an **area** within range that is no larger than a **20-foot Cube**. Until the spell ends, an alarm alerts you whenever a creature touches or enters the warded area. When you cast the spell, you can designate creatures that won't set off the alarm. You also choose whether the alarm is audible or mental:\n\n**Audible Alarm**. The alarm produces the sound of a handbell for **10 seconds** within **60 feet** of the warded area.\n\n**Mental Alarm**. You are alerted by a mental ping if you are within **1 mile** of the warded area. This ping awakens you if you're asleep.",
+        "duration": "8 hours",
+        "level": 1,
+        "range": "30 feet",
+        "school": "Abjuration",
+        "ritual": true,
+        "name": "Alarm",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a tiny bell and a piece of fine silver wire"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "QFbNKTRXLgWib5wmi",
+        "name": "Catapult",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "60 feet",
+        "description": "Choose one object weighing **1** to **5** pounds within range that isn't being worn or carried. The object flies in a straight line up to **90 feet** in a direction you choose before falling to the ground, stopping early if it impacts against a solid surface. If the object would strike a creature, that creature must make a **Dexterity saving throw**. On a failed save, the object strikes the target and stops moving. When the object strikes something, the object and what it strikes each take **3d8 bludgeoning damage**.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 2nd level or higher, the maximum weight of objects that you can target with this spell increases by **5 pounds**, and the damage increases by **1d8**, for each slot level above 1st."
+      },
+      {
+        "_id": "Fpj3K2QWukxnwaXHi",
+        "castingTime": "action",
+        "description": "A creature you touch regains a number of **Hit Points** equal to **2d8** plus your spellcasting ability modifier.\n\n***Using a Higher-Level Spell Slot.*** The healing increases by **2d8** for each spell slot level above 1.",
+        "duration": "Instantaneous",
+        "level": 1,
+        "range": "Touch",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Cure Wounds",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "6cinnrN9mpkcqRuGj",
+        "castingTime": "action",
+        "description": "For the duration, you sense the presence of magical effects within **30 feet** of yourself. If you sense such effects, you can take the **Magic** action to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell's school of magic.\n\nThe spell is blocked by **1 foot** of stone, dirt, or wood; **1 inch** of metal; or a **thin** sheet of lead.",
+        "duration": "Concentration, up to 10 minutes",
+        "level": 1,
+        "range": "Self",
+        "school": "Divination",
+        "ritual": true,
+        "name": "Detect Magic",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "nW9DADnuTAcMqsztN",
+        "castingTime": "action",
+        "description": "You make yourself—including your clothing, armor, weapons, and other belongings on your person—look different until the spell ends. You can seem **1 foot shorter or taller** and can appear **heavier** or **lighter**. You must adopt a form that has the same basic arrangement of limbs as you have. Otherwise, the extent of the illusion is up to you.\n\nThe changes wrought by this spell fail to hold up to physical inspection. For example, if you use this spell to add a hat to your outfit, objects pass through the hat, and anyone who touches it would feel nothing.\n\nTo discern that you are disguised, a creature must take the **Study** action to inspect your appearance and succeed on an **Intelligence (Investigation)** check against your spell save **{DC}**.",
+        "duration": "1 hour",
+        "level": 1,
+        "range": "Self",
+        "school": "Illusion",
+        "ritual": false,
+        "name": "Disguise Self",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "f"
+      },
+      {
+        "_id": "4xjE7Dtjh6tXnZsKi",
+        "castingTime": "bonus action",
+        "description": "You take the **Dash action**, and until the spell ends, you can take that **action** again as a **Bonus Action**.",
+        "duration": "Concentration, up to 10 minutes",
+        "level": 1,
+        "range": "Self",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Expeditious Retreat",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "9nS4iasq6Wdp3v34D",
+        "castingTime": "action",
+        "description": "Objects in a **20-foot Cube** within range are outlined in blue, green, or violet light (your choice). Each creature in the Cube is also outlined if it fails a **Dexterity saving throw**. For the duration, objects and affected creatures shed **Dim Light** in a **10-foot radius** and can't benefit from the **Invisible** condition.\n\n**Attack rolls** against an affected creature or object have **Advantage** if the attacker can see it.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 1,
+        "range": "60 feet",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Faerie Fire",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "jtxK4hhcBhHbus3kj",
+        "castingTime": "action",
+        "description": "You gain **2d4 + 4** Temporary Hit Points.\n\n***Using a Higher-Level Spell Slot***. You gain **5** additional **Temporary Hit Points** for each spell slot level above 1.",
+        "duration": "Instantaneous",
+        "level": 1,
+        "range": "Self",
+        "school": "Necromancy",
+        "ritual": false,
+        "name": "False Life",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a small amount of alcohol or distilled spirits"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "d"
+      },
+      {
+        "_id": "BgYhHsBYB2oXpYqgk",
+        "castingTime": "1 reaction, which you take when you or a creature within 60 feet of you falls",
+        "description": "Choose up to **five** falling creatures within range. A falling creature’s rate of descent slows to **60 feet** per round until the spell ends. If the creature lands before the spell ends, it takes no falling damage and can land on its feel, and the spell ends for that creature.",
+        "duration": "1 minute",
+        "level": 1,
+        "range": "60 feet",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Feather Fall",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false,
+          "material": "a small feather or piece of down"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "EAuvvHZSr2EdvLqc8",
+        "castingTime": "action",
+        "description": "Nonflammable grease covers the ground in a **10-foot square** centered on a point within range and turns it into **Difficult Terrain** for the duration.\n\nWhen the grease appears, each creature standing in its area must succeed on a **Dexterity saving throw** or have the **Prone** condition. A creature that enters the area or ends its turn there must also succeed on that save or fall **Prone**.",
+        "duration": "1 minute",
+        "level": 1,
+        "range": "60 feet",
+        "school": "Conjuration",
+        "ritual": false,
+        "name": "Grease",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a bit of pork rind or butter"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "b"
+      },
+      {
+        "_id": "hmfdpgTSXeyuFoNsh",
+        "castingTime": "1 minute",
+        "description": "You touch an object throughout the spell's casting. If the object is a magic item or some other magical object, you learn its properties and how to use them, whether it requires **Attunement**, and how many **charges** it has, if any. You learn whether any ongoing spells are affecting the item and what they are. If the item was created by a spell, you learn that spell's name.\n\nIf you instead touch a creature throughout the casting, you learn which ongoing spells, if any, are currently affecting it.",
+        "duration": "Instantaneous",
+        "level": 1,
+        "range": "Touch",
+        "school": "Divination",
+        "ritual": true,
+        "name": "Identify",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a pearl worth at least 100 gp and an owl feather"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "MKtpeLviSCCW9wtTG",
+        "castingTime": "bonus action",
+        "description": "You touch a willing creature. Once on each of its turns until the spell ends, that creature can jump up to **30 feet** by spending **10 feet** of movement.\n\n***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 1.",
+        "duration": "1 minute",
+        "level": 1,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Jump",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a grasshopper’s hind leg"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "2MkEDfsHgpHqTh22y",
+        "castingTime": "action",
+        "description": "You touch a creature. The target’s speed increases by **10 feet** until the spell ends.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 2nd level or higher, you can target **one additional** creature for each slot level above 1st.",
+        "duration": "1 hour",
+        "level": 1,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Longstrider",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a pinch of dirt"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "w8XYNX5CrveBR7xb2",
+        "castingTime": "action",
+        "description": "You remove poison and rot from nonmagical food and drink in a **5-foot-radius Sphere** centered on a point within range.",
+        "duration": "Instantaneous",
+        "level": 1,
+        "range": "10 feet",
+        "school": "Transmutation",
+        "ritual": true,
+        "name": "Purify Food and Drink",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "EzsCStugCFyAE9xyr",
+        "castingTime": "bonus action",
+        "description": "You ward a creature within range. Until the spell ends, any creature who targets the warded creature with an **attack roll** or a **damaging spell** must succeed on a **Wisdom saving throw** or either choose a new target or lose the attack or spell. This spell doesn't protect the warded creature from areas of effect.\n\nThe spell ends if the warded creature makes an **attack roll**, **casts a spell**, or **deals damage**.",
+        "duration": "1 minute",
+        "level": 1,
+        "range": "30 feet",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Sanctuary",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a shard of glass from a mirror"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "Le2YmQYPDZA6F83kE",
+        "name": "Snare",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 minute",
+        "duration": "8 hours",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "25 feet of rope, which the spell consumes"
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Touch",
+        "description": "As you cast this spell, you use the rope to create a circle with a **5-foot radius** on the ground or the floor. When you finish casting, the rope disappears and the circle becomes a magic trap.\n\nThis trap is nearly invisible, requiring a successful **Intelligence (Investigation)**v check against your spell save DC to be discerned.\n\nThe trap triggers when a **Small**, **Medium**, or **Large** creature moves onto the ground or the floor in the spell's radius. That creature must succeed on a **Dexterity saving throw** or be magically hoisted into the air, leaving it hanging upside down **3 feet** above the ground or the floor. The creature is **restrained** there until the spell ends.\n\nA **restrained** creature can make a **Dexterity saving throw** at the end of each of its turns, ending the effect on itself on a success. Alternatively, the creature or someone else who can reach it can use an **action** to make an **Intelligence (Arcana)** check against your spell save DC. On a success, the restrained effect ends.\n\nAfter the trap is triggered, the spell ends when no creature is restrained by it."
+      },
+      {
+        "_id": "BRs5mhh4yTPPy6CQp",
+        "name": "Tasha's Caustic Brew",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a bit of rotten food"
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self (30-foot line)",
+        "description": "A stream of acid emanates from you in a line **30 feet long** and **5 feet wide** in a direction you choose. Each creature in the line must succeed on a **Dexterity saving throw** or be covered in acid for the spell's duration or until a creature uses its **action** to scrape or wash the acid off itself or another creature. A creature covered in the acid takes **2d4 acid** damage at **start** of each of its turns.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by **2d4** for each slot level above 1st."
+      },
+      {
+        "_id": "ek6HakYiCeoWG4sb3",
+        "castingTime": "action",
+        "description": "Choose up to **three** creatures within range. Each target's **Hit Point maximum** and **current** **Hit Points** increase by **5** for the duration.\n\n***Using a Higher-Level Spell Slot.*** Each target's Hit Points increase by **5** for each spell slot level above 2.",
+        "duration": "8 hours",
+        "level": 2,
+        "range": "30 feet",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Aid",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a tiny strip of white cloth"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "6z3h4aTbJ659oEPxG",
+        "name": "Air Bubble",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "24 hours",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 2,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "60 feet",
+        "description": "You create a spectral globe around the head of a willing creature you can see within range. The globe is filled with fresh air that lasts until the spell ends. If the creature has more than one head, the globe of air appears around only one of its heads (which is all the creature needs to avoid suffocation, assuming that all its heads share the same respiratory system).\n\n***At Higher Levels***. When you cast this spell using a spell slot of 3rd level or higher, you can create two additional globes of fresh air for each slot level above 2nd."
+      },
+      {
+        "_id": "sGgi79BhHLfAgY6HM",
+        "castingTime": "action",
+        "description": "You alter your physical form. Choose one of the following options. Its effects last for the duration, during which you can take a **Magic action** to replace the option you chose with a different one.\n\n***Aquatic Adaptation.*** You sprout gills and grow webs between your fingers. You can **breathe** underwater and gain a **Swim Speed** equal to your **Speed**.\n\n***Change Appearance.*** You alter your appearance. You decide what you look like, including your **height**, **weight**, **facial features**, **sound of your voice**, **hair length**, **coloration**, and other distinguishing characteristics. You can make yourself appear as a member of another species, though none of your statistics change. You **can't** appear as a creature of a **different size**, and your **basic shape stays the same**; if you're bipedal, you can't use this spell to become quadrupedal, for instance. For the duration, you can take a **Magic action** to change your appearance in this way again.\n\n***Natural Weapons.*** You grow **claws (Slashing)**, **fangs (Piercing)**, **horns (Piercing)**, or **hooves (Bludgeoning)**. When you use your **Unarmed Strike** to deal damage with that new growth, it deals **1d6 damage** of the type in parentheses instead of dealing the normal damage for your Unarmed Strike, and you use your **spellcasting ability modifier** for the attack and damage rolls rather than using **Strength**.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 2,
+        "range": "Self",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Alter Self",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "nSa3e8aAR38y4YSuu",
+        "castingTime": "action",
+        "description": "You touch a closed door, window, gate, container, or hatch and magically lock it for the duration. This lock can't be unlocked by any nonmagical means. You and any creatures you designate when you cast the spell can open and close the object despite the lock. You can also set a **password** that, when spoken within **5 feet** of the object, unlocks it for **1 minute**.",
+        "duration": "Until dispelled",
+        "level": 2,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Arcane Lock",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "gold dust worth at least 25 gp, which the spell consumes"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "QRuTJCTrCX6FNoYzJ",
+        "castingTime": "action",
+        "description": "Your body becomes **blurred**. For the duration, any creature has **Disadvantage** on **attack rolls** against you. An attacker is immune to this effect if it perceives you with ***Blindsight*** or ***Truesight***.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 2,
+        "range": "Self",
+        "school": "Illusion",
+        "ritual": false,
+        "name": "Blur",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "f"
+      },
+      {
+        "_id": "Q46ow9daahDELsjeL",
+        "castingTime": "action",
+        "description": "A flame springs from an object that you touch. The effect casts Bright Light in a **20-foot radius** and **Dim Light** for an additional **20 feet**. It looks like a regular flame, but it creates no heat and consumes no fuel. The flame can be covered or hidden but not smothered or quenched.",
+        "duration": "Until Dispelled",
+        "level": 2,
+        "range": "Touch",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Continual Flame",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "ruby dust worth 50 gp, which the spell consumes"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "aub5SZ6QuijduXneg",
+        "castingTime": "action",
+        "description": "For the duration, a willing creature you touch has **Darkvision** with a range of **150 feet**.",
+        "duration": "8 hours",
+        "level": 2,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Darkvision",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "either a pinch of dried carrot or an agate"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "mh9SNaJ2qfvSECQLf",
+        "castingTime": "action",
+        "description": "You touch a creature and bestow upon it a magical enhancement. Choose one of the following effects; the target gains that effect until the spell ends.\n\n**Bear’s Endurance**. The target has advantage on Constitution checks. It also gains 2d6 temporary hit points, which are lost when the spell ends.\n\n**Bull’s Strength**. The target has advantage on Strength checks, and his or her carrying capacity doubles.\n\n**Cat’s Grace**. The target has advantage on Dexterity checks. It also doesn’t take damage from falling 20 feet or less if it isn’t incapacitated.\n\n**Eagle’s Splendor**. The target has advantage on Charisma checks.\n\n**Fox’s Cunning**. The target has advantage on Intelligence checks.\n\n**Owl’s Wisdom**. The target has advantage on Wisdom checks.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 2,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Enhance Ability",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "fur or a feather from a beast"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "M85T4DL9hrbT68MBN",
+        "castingTime": "action",
+        "description": "For the duration, the spell enlarges or reduces a creature or an object you can see within range (see the chosen effect below). A targeted object must be neither worn nor carried. If the target is an unwilling creature, it can make a Constitution saving throw. On a successful save, the spell has no effect.\n\nEverything that a targeted creature is wearing and carrying changes size with it. Any item it drops returns to normal size at once. A thrown weapon or piece of ammunition returns to normal size immediately after it hits or misses a target.\n\n***Enlarge.*** The target's size increases by one category—from Medium to Large, for example. The target also has **Advantage** on **Strength checks** and **Strength saving throws**. The target's attacks with its enlarged weapons or **Unarmed Strikes** deal an extra **1d4** damage on a hit.\n\n***Reduce.*** The target's size decreases by one category—from **Medium** to **Small**, for example. The target also has **Disadvantage** on **Strength checks** and **Strength saving throws**. The target's attacks with its reduced weapons or **Unarmed Strikes** deal **1d4 less damage** on a hit (this can't reduce the damage below 1).",
+        "duration": "Concentration, up to 1 minute",
+        "level": 2,
+        "range": "30 feet",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Enlarge/Reduce",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a pinch of powdered iron"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "M4jnjhpGzf8djZEGt",
+        "castingTime": "action",
+        "description": "Choose a manufactured metal object, such as a **metal weapon** or a **suit of heavy** or **medium metal armor**, that you can see within **range**. You cause the object to glow red-hot. Any creature in physical contact with the object takes **2d8 fire damage** when you cast the spell. Until the spell ends, you can use a **bonus action** on each of your subsequent turns to cause this damage again.\n\nIf a creature is holding or wearing the object and takes the damage from it, the creature must succeed on a **DC {DC} Constitution saving throw** or drop the object if it can. If it doesn’t drop the object, it has **disadvantage on attack rolls** and **ability checks** until the **start** of your next turn.\n\n***Using a Higher-Level Spell Slot.*** The damage increases by **1d8** for each spell slot level above 2.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 2,
+        "range": "60 feet",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Heat Metal",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a piece of iron and a flame"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "cpxoKzRihRyGXGY7g",
+        "castingTime": "action",
+        "description": "A creature you touch has the ***Invisible*** condition until the spell ends. The spell ends early immediately after the target makes an ***attack rol***l, ***deals damage***, or ***casts a spell***.\n\n***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 2.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 2,
+        "range": "Touch",
+        "school": "Illusion",
+        "ritual": false,
+        "name": "Invisibility",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "an eyelash encased in gum arabic"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "f"
+      },
+      {
+        "_id": "kp3qjPvSZCXaDgPrA",
+        "name": "Kinetic Jaunt",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 2,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Self",
+        "description": "You magically empower your movement with dance-like steps, giving yourself the following benefits for the duration.\n\n- Your walking speed increases by **10 feet**.\n- You don't provoke opportunity attacks.\n- You can move through the space of another creature, and it doesn't count as difficult terrain. If you end your turn in another creature's space, you are shunted to the last unoccupied space you occupied, and you take **1d8 force damage**."
+      },
+      {
+        "_id": "AbxGg5zwFN8oDfRCb",
+        "castingTime": "action",
+        "description": "You touch a creature and can end either one **disease** or one condition afflicting it. The condition can be **blinded**, **deafened**, **paralyzed**, or **poisoned**.",
+        "duration": "Instantaneous",
+        "level": 2,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Lesser Restoration",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "Hictq3cid75Tjik82",
+        "castingTime": "action",
+        "description": "One creature or object of your choice that you can see within range rises vertically, up to **20 feet**, and remains suspended there for the duration. The spell can levitate a target that weighs up to **500 pounds**. An unwilling creature that succeeds on a **DC {DC} Constitution saving throw** is unaffected.\n\nThe target can move only by **pushing** or **pulling** against a fixed object or surface within reach (such as a wall or a ceiling), which allows it to move as if it were **climbing**. You can change the target’s altitude by up to **20 feet** in either direction on your turn. If you are the target, you can move up or down as part of your move. Otherwise, you can use your action to move the target, which must remain within the spell’s range.\n\nWhen the spell ends, the target floats gently to the ground if it is still aloft.",
+        "duration": "Concentration, up to 10 minutes",
+        "level": 2,
+        "range": "60 feet",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Levitate",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "either a small leather loop or a piece of golden wire bent into a cup shape with a long shank on one end"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "W55f3SW4LjPTZ5FiH",
+        "castingTime": "1 minute",
+        "description": "You **implant** a **message** within an object in range—a message that is uttered when a trigger condition is met. Choose an **object** that you can see and that isn't being worn or carried by another creature. Then speak the message, which must be **25 words** or fewer, though it can be delivered over as long as **10 minutes**. Finally, determine the circumstance that will trigger the spell to deliver your message.\n\nWhen that trigger occurs, a magical mouth appears on the object and recites the message in your voice and at the same volume you spoke. If the object you chose has a mouth or something that looks like a mouth (for example, the mouth of a statue), the magical mouth appears there, so the words appear to come from the object's mouth. When you cast this spell, you can have the spell end after it delivers its message, or it can remain and repeat its message whenever the trigger occurs.\n\nThe trigger can be as general or as detailed as you like, though it must be based on visual or audible conditions that occur within 30 feet of the object. For example, you could instruct the mouth to speak when any creature moves within 30 feet of the object or when a silver bell rings within **30 feet** of it.",
+        "duration": "Until dispelled",
+        "level": 2,
+        "range": "30 feet",
+        "school": "Illusion",
+        "ritual": true,
+        "name": "Magic Mouth",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a small bit of honeycomb and jade dust worth at least 10 gp, which the spell consumes"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "f"
+      },
+      {
+        "_id": "jwhsRx5bdArWj2uf2",
+        "castingTime": "bonus action",
+        "description": "You touch a **nonmagical weapon**. Until the spell ends, that weapon becomes a magic weapon with a **+1 bonus** to **attack rolls** and **damage rolls**.\n\n***Using a Higher-Level Spell Slot.*** The bonus increases to **+2** with a level **3-5** spell slot. The bonus increases to **+3** with a **level 6+** spell slot.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 2,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Magic Weapon",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "Ykk85MxxkTHFFfwYa",
+        "castingTime": "action",
+        "description": "You touch a creature and end the **Poisoned** condition on it. For the duration, the target has **Advantage** on **saving throws** to avoid or end the **Poisoned condition**, and it has **Resistance** to **Poison damage**.",
+        "duration": "1 hour",
+        "level": 2,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Protection from Poison",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "mB2u5WNkoFX8TZtFP",
+        "name": "Pyrotechnics",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 2,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "60 feet",
+        "description": "Choose an area of nonmagical flame that you can see and that fits within a **5-foot cube** within range. You can extinguish the fire in that area, and you create either fireworks or smoke when you do so.\n\n**Fireworks**. The target explodes with a dazzling display of colors. Each creature within **10 feet** of the target must succeed on a **Constitution saving throw** or become **blinded** until the **end** of your next turn.\n\n**Smoke**. Thick black smoke spreads out from the target in a **20-foot radius**, moving around corners. The area of the smoke is heavily obscured. The smoke persists for **1 minute** or until a strong wind disperses it."
+      },
+      {
+        "_id": "FQwEBwRw8cEoBaKmL",
+        "castingTime": "action",
+        "description": "You touch a rope. One end of it hovers upward until the rope hangs perpendicular to the ground or the rope reaches a ceiling. At the rope's upper end, an Invisible **3-foot-by-5-foot** portal opens to an extradimensional space that lasts until the spell ends. That space can be reached by climbing the rope, which can be pulled into or dropped out of it.\n\nThe space can hold up to **eight** **Medium or smaller** creatures. Attacks, spells, and other effects can't pass into or out of the space, but creatures inside it can see through the portal. Anything inside the space drops out when the spell ends.",
+        "duration": "1 hour",
+        "level": 2,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Rope Trick",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "powdered corn extract and a twisted loop of parchment"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "KktoCYih5dsyMseqP",
+        "castingTime": "action",
+        "description": "For the duration, you see creatures and objects that have the **Invisible** condition as if they were visible, and you can see into the **Ethereal Plane**. Creatures and objects there appear ghostly.",
+        "duration": "1 hour",
+        "level": 2,
+        "range": "Self",
+        "school": "Divination",
+        "ritual": false,
+        "name": "See Invisibility",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a pinch of tale and a small sprinkling ofpowdered silver"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "vk3kEsoJgaD4NwDL6",
+        "name": "Skywrite",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": true,
+        "level": 2,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Sight",
+        "description": "You cause up to **ten words** to form in a part of the sky you can see. The words appear to be made of cloud and remain in place for the spell's duration. The words dissipate when the spell ends. A **strong wind** can disperse the clouds and end the spell early."
+      },
+      {
+        "_id": "D3j6BbxPJWCnNS8L4",
+        "castingTime": "action",
+        "description": "Until the spell ends, one willing creature you touch gains the ability to move up, down, and across vertical surfaces and along ceilings, while leaving its hands free. The target also gains a **Climb Speed** equal to its **Speed**.\n\n***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 2.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 2,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Spider Climb",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a drop of bitumen and a spider"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "thayZeTWCPaDdR4ru",
+        "name": "Vortex Warp",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 2,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "90 feet",
+        "description": "You magically twist space around **another** creature you can see **within range**. The target must succeed on a **Constitution saving throw** (the target can choose to fail), or the target is **teleported** to an **unoccupied space** of your choice that you can see within range. The chosen space must be on a **surface** or in a **liquid** that can support the target without the target having to squeeze.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 3rd level or higher, the range of the spell increases by **30 feet** for each slot level above 2nd."
+      },
+      {
+        "_id": "vrwy5XXorZmawWiie",
+        "castingTime": "action",
+        "description": "You conjure a mass of sticky webbing at a point within range. The webs fill a **20-foot Cube** there for the duration. The webs are **Difficult Terrain**, and the area within them is **Lightly Obscured**.\n\nIf the webs aren't anchored between two solid masses (such as walls or trees) or layered across a floor, wall, or ceiling, the web **collapses** on itself, and the spell ends at the start of your next turn. Webs layered over a flat surface have a depth of **5 feet**.\n\nThe** first time** a creature **enters** the webs on a **turn** or **starts** its turn there, it must succeed on a **Dexterity saving throw** or have the **Restrained condition** while in the webs or until it breaks free.\n\nA creature **Restrained** by the webs can take an **action** to make a **Strength (Athletics)** check against your spell save **DC**. If it succeeds, it is no longer **Restrained**.\n\nThe webs are flammable. Any **5-foot Cube** of webs exposed to **fire burns** away in **1 round**, dealing **2d4 Fire** damage to any creature that starts its turn in the fire.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 2,
+        "range": "60 feet",
+        "school": "Conjuration",
+        "ritual": false,
+        "name": "Web",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a bit of spiderweb"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "b"
+      },
+      {
+        "_id": "mGHQcdXxWcpSwcLSy",
+        "name": "Ashardalon's Stride",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Self",
+        "description": "The billowing flames of a dragon blast from your feet, granting you explosive speed. For the duration, your speed increases by **20 feet** and moving doesn't provoke **opportunity attacks**.\n\nWhen you move within **5 feet** of a creature or an object that isn't being worn or carried, it takes **1d6 fire damage** from your trail of heat. A creature or object can take this damage only once during a turn.\n\n***At Higher Levels***. When you cast this spell using a spell slot of **4th level** or higher, increase your speed by **5 feet** for each spell slot level above **3rd**. The spell deals an additional **1d6 fire damage** for each slot level above 3rd."
+      },
+      {
+        "_id": "54NF8YXB7EXrTG6Ag",
+        "name": "Blink",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Self",
+        "description": "**Roll 1d6** at the end of each of your turns for the duration. On a roll of **4-6**, you vanish from your current plane of existence and appear in the **Ethereal Plane** (*the spell ends instantly if you are already on that plane*). While on the **Ethereal Plane**, you can perceive the plane you left, which is cast in shades of gray, but you can't see anything there more than **60 feet** away. You can affect and be affected only by other creatures on the **Ethereal Plane**, and creatures on the other plane can't perceive you unless they have a special ability that lets them perceive things on the **Ethereal Plane**.\n\nYou return to the other plane at the start of your next turn and when the spell ends if you are on the **Ethereal Plane**. You return to an unoccupied space of your choice that you can see within **10 feet** of the space you left. If no **unoccupied space** is available within that range, you appear in the nearest unoccupied space."
+      },
+      {
+        "_id": "GFAJzZZc7TQHeq3wA",
+        "name": "Catnap",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "10 minutes",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "a pinch of sand"
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Enchantment",
+        "color": "c",
+        "range": "30 feet",
+        "description": "You make a calming gesture, and up to three willing creatures of your choice that you can see within range have the **Unconscious** condition for the spell's duration. The spell **ends** on a target if it takes **damage** or another creature takes an **action** to shake it awake. If a target has the **Unconscious** condition from this spell for the **full duration**, that target gains the benefits of finishing a **Short Rest**, and it can't be affected by this spell again until it finishes a **Long Rest**.\n\n***Using a Higher-Level Spell Slot.*** You can target one additional willing creature for each spell slot level above 3."
+      },
+      {
+        "_id": "DhXKMPbCCRog95uN8",
+        "castingTime": "action",
+        "description": "You create **45 pounds** of **food** and **30 gallons** of **fresh water** on the ground or in containers within range—both useful in fending off the hazards of malnutrition and dehydration. The food is bland but nourishing and looks like a food of your choice, and the water is clean. The food **spoils** after **24 hours** if uneaten.",
+        "duration": "Instantaneous",
+        "level": 3,
+        "range": "30 feet",
+        "school": "Conjuration",
+        "ritual": false,
+        "name": "Create Food and Water",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "b"
+      },
+      {
+        "_id": "8ricF5ZYB9L3fNeji",
+        "castingTime": "action",
+        "description": "Choose one creature, object, or magical effect within range. Any ongoing spell of **level 3** or lower on the target ends. For each ongoing spell of **level 4 or higher** on the target, make an **ability check** using your spellcasting ability (**DC 10** plus that **spell's level**). On a successful check, the spell ends.\n\n***Using a Higher-Level Spell Slot.*** You automatically end a spell on the target if the spell's level is equal to or less than the level of the spell slot you use.",
+        "duration": "Instantaneous",
+        "level": 3,
+        "range": "120 feet",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Dispel Magic",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "ycg7oKpbAACrNZ3je",
+        "name": "Elemental Weapon",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Touch",
+        "description": "A nonmagical weapon you touch becomes a magic weapon. Choose one of the following damage types: **Acid**, **Cold**, **Fire**, **Lightning**, or **Thunder**. For the duration, the weapon has a **+1 bonus** to attack rolls and deals an extra **1d4 damage** of the chosen type when it hits.\n\n***Using a Higher-Level Spell Slot.*** If you use a level **5-6 spell slot**, the bonus to attack rolls increases to **+2**, and the extra damage increases to **2d4**. If you use a **level 7+ spell slot**, the bonus increases to **+3**, and the extra damage increases to **3d4**."
+      },
+      {
+        "_id": "aDdB89Xz8oZDt3ap7",
+        "name": "Flame Arrows",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Touch",
+        "description": "You touch a **quiver** containing arrows or bolts. When a target is hit by a **ranged weapon** attack using a piece of ammunition drawn from the quiver, the target takes an extra **1d6 fire damage**. The spell's magic ends on a piece of ammunition when it hits or misses, and the spell ends when **twelve pieces** of ammunition have been drawn from the quiver.\n\n***At Higher Levels***. When you cast this spell using a spell slot of **4th level** or higher, the number of pieces of ammunition you can affect with this spell increases by **two** for each slot level above 3rd."
+      },
+      {
+        "_id": "zYs5PB4cw6JLGqeTd",
+        "castingTime": "action",
+        "description": "You touch a willing creature. For the duration, the target gains a **Fly Speed** of **60 feet** and can **hover**. When the spell ends, the target falls if it is still aloft unless it can stop the fall.\n\n***Using a Higher-Level Spell Slot.*** You can target one **additional** creature for each spell slot level above **3**.",
+        "duration": "Concentration, up to 10 minutes",
+        "level": 3,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Fly",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a wing feather from any bird"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "HPNTN8NrCg3cocqcM",
+        "castingTime": "1 hour",
+        "description": "You inscribe a glyph that later unleashes a magical effect. You inscribe it either on a surface (such as a table or a section of floor) or within an object that can be closed (such as a book or chest) to conceal the glyph. The glyph can cover an area no larger than **10 feet** in **diameter**. If the surface or object is moved more than **10 feet** from where you cast this spell, the glyph is broken, and the spell ends without being triggered.\n\nThe glyph is nearly imperceptible and requires a successful **Wisdom (Perception)** check against your **spell save DC** to notice.\n\nWhen you inscribe the glyph, you set its trigger and choose whether it's an **explosive rune** or a **spell glyph**, as explained below.\n\n***Set the Trigger.*** You decide what triggers the glyph when you cast the spell. For glyphs inscribed on a surface, common triggers include touching or stepping on the glyph, removing another object covering it, or approaching within a certain distance of it. For glyphs inscribed within an object, common triggers include opening that object or seeing the glyph. Once a glyph is triggered, this spell ends.\n\nYou can refine the trigger so that only creatures of certain types activate it (for example, the glyph could be set to affect Aberrations). You can also set conditions for creatures that don't trigger the glyph, such as those who say a certain password.\n\n***Explosive Rune.*** When triggered, the glyph erupts with magical energy in a **20-foot-radius Sphere** centered on the glyph. Each creature in the area makes a **Dexterity saving throw**. A creature takes** 5d8 Acid**, **Cold**, **Fire**, **Lightning**, or **Thunder** damage (your choice when you create the glyph) on a failed save or half as much damage on a successful one.\n\n***Spell Glyph.*** You can store a prepared **spell** of **level 3** or lower in the glyph by casting it as part of creating the glyph. The spell must target a **single creature** or an **area**. The spell being stored has no immediate effect when cast in this way.\n\nWhen the glyph is triggered, the stored spell takes effect. If the spell has a target, it targets the creature that triggered the glyph. If the spell affects an area, the area is centered on that creature. If the spell summons Hostile creatures or creates harmful objects or traps, they appear as close as possible to the intruder and attack it. If the spell requires Concentration, it lasts until the end of its full duration.\n\n***Using a Higher-Level Spell Slot.*** The damage of an explosive rune increases by **1d8** for each spell slot level above 3. If you create a spell glyph, you can store any spell of up to the same level as the spell slot you use for the Glyph of Warding.",
+        "duration": "Until dispelled or triggered",
+        "level": 3,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Glyph of Warding",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "incense and powdered diamond worth at least 200 gp. which the spell consumes"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "hjdHTfzuxeeKqzC65",
+        "castingTime": "action",
+        "description": "Choose a willing creature that you can see within range. Until the spell ends, the target’s speed is doubled, it gains a **+2 bonus to AC**, it has **advantage** on **Dexterity saving throws**, and it gains an additional **action** on each of its turns. That action can be used only to take the **Attack** (one weapon attack only), **Dash**, **Disengage**, **Hide**, or **Use** an **Object** action. \n\nWhen the spell ends, the target is **Incapacitated** and has a **Speed of 0** until the end of its next turn, as a wave of lethargy washes over it.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 3,
+        "range": "30 feet",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Haste",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a shaving of licorice root"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "74kB3hwRRjbnaoTSm",
+        "name": "Intellect Fortress",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "30 feet",
+        "description": "For the duration, you or one willing creature you can see within range has **resistance** to **psychic damage**, as well as **advantage** on **Intelligence**, **Wisdom**, and **Charisma** saving throws.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 4th level or higher, you can target one additional creature for each slot level above 3rd. The creatures must be within 30 feet of each other when you target them."
+      },
+      {
+        "_id": "dmgNzqvLaWQHJr5Hx",
+        "castingTime": "action",
+        "description": "For the duration, the willing creature you touch has **resistance** to one damage type of your choice: **acid**, **cold**, **fire**, **lightning**, or **thunder**.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 3,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Protection from Energy",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "pvw7Zckm9LM52DwkA",
+        "castingTime": "action",
+        "description": "\nYou touch a creature that has died within the **last minute**. That creature revives with **1 Hit Point**. This spell can't revive a creature that has died of **old age**, nor does it restore any missing body parts.",
+        "duration": "Instantaneous",
+        "level": 3,
+        "range": "Touch",
+        "school": "Necromancy",
+        "ritual": false,
+        "name": "Revivify",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "diamonds worth 300 gp, which the spell consumes"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "d"
+      },
+      {
+        "_id": "gvoavB5xnTsSa6sge",
+        "name": "Tiny Servant",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 minute",
+        "duration": "8 hours",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Touch",
+        "description": "You touch one **Tiny**, **nonmagical object** that isn't attached to another object or a surface and isn't being carried by another creature. The target animates and sprouts little arms and legs, becoming a creature under your control until the spell ends or the creature drops to **0 hit points**. See the  **<font color=\"blue\">[stat block](https://5e.tools/bestiary.html#tiny%20servant_xge)</font>** for its statistics.\n\nAs a **bonus action**, you can mentally command the creature if it is within **120 feet** of you. (If you control multiple creatures with this spell, you can command any or all of them at the same time, issuing the same command to each one.) You decide what action the creature will take and where it will move during its next turn, or you can issue a simple, general command, such as to fetch a key, stand watch, or stack some books. If you issue no commands, the servant does nothing other than defend itself against hostile creatures. Once given an order, the servant continues to follow that order until its task is complete.\n\nWhen the creature drops to 0 hit points, it reverts to its original form, and any remaining damage carries over to that form.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 4th level or higher, you can animate **two additional objects** for each slot level above 3rd."
+      },
+      {
+        "_id": "GyAcZQxZ6fmYvbEEe",
+        "castingTime": "action",
+        "description": "This spell grants up to **ten willing creatures** of your choice within range the ability to **breathe underwater** until the spell ends. Affected creatures also retain their normal mode of respiration.",
+        "duration": "24 hours",
+        "level": 3,
+        "range": "30 feet",
+        "school": "Transmutation",
+        "ritual": true,
+        "name": "Water Breathing",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a short reed or piece of straw"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "fsZo9GMoYxbHz3Mpi",
+        "castingTime": "action",
+        "description": "This spell grants the ability to move across any **liquid surface**—such as **water,** **acid**, **mud**, **snow**, **quicksand**, or **lava**—as if it were harmless solid ground (creatures crossing molten lava can still take damage from the heat). Up to **ten willing creatures** of your choice within **range** gain this ability for the duration.\n\nAn affected target must take a **Bonus Action** to pass from the **liquid's surface** into the liquid itself and vice versa, but if the target falls into the liquid, the target passes through the surface into the liquid below.",
+        "duration": "1 hour",
+        "level": 3,
+        "range": "30 feet",
+        "school": "Transmutation",
+        "ritual": true,
+        "name": "Water Walk",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a piece of cork"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "fzaCFNtWwgF875ayz",
+        "castingTime": "action",
+        "description": "You create an **Invisible**, invulnerable eye within range that hovers for the duration. You mentally receive visual information from the eye, which can see in every direction. It also has **Darkvision** with a range of **30 feet**.\n\nAs a **Bonus Action**, you can move the eye up to **30 feet** in any direction. A solid barrier blocks the eye's movement, but the eye can pass through an opening as small as **1 inch in diameter**.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 4,
+        "range": "30 feet",
+        "school": "Divination",
+        "ritual": false,
+        "name": "Arcane Eye",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a bit of bat fur"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "xRPdZaqhCqq88ibLi",
+        "name": "Elemental Bane",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "90 feet",
+        "description": "Choose one creature you can see within range, and choose one of the following damage types: **acid**, **cold**, **fire**, **lightning**, or **thunder**. The target must succeed on a **Constitution saving throw** or be affected by the spell for its duration. The first time each turn the affected target takes damage of the chosen type, the target takes an extra **2d6 damage** of that type. Moreover, the target loses any **resistance** to that damage type until the spell ends.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 5th level or higher, you can target one additional creature for each slot level above 4th. The creatures must be within 30 feet of each other when you target them."
+      },
+      {
+        "_id": "ogTX9jMendZmiGdP4",
+        "castingTime": "10 minutes",
+        "description": "You convert **raw materials** into products of the same material. For example, you can fabricate a wooden bridge from a clump of trees, a rope from a patch of hemp, or clothes from flax or wool.\n\nChoose raw materials that you can see within range. You can fabricate a **Large** or **smaller object** (contained within a **10-foot Cube** or **eight connected 5-foot Cubes**) given a sufficient quantity of material. If you're working with **metal**, **stone**, or another **mineral substance**, however, the fabricated object can be no larger than **Medium** (contained within a **5-foot Cube**). The quality of any fabricated objects is based on the quality of the raw materials.\n\nCreatures and magic items can't be created by this spell. You also can't use it to create items that require a high degree of skill—such as weapons and armor—unless you have **proficiency** with the type of **Artisan's Tools** used to craft such objects.",
+        "duration": "Instantaneous",
+        "level": 4,
+        "range": "120 feet",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Fabricate",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "yv2damsMHGdptk5oC",
+        "castingTime": "action",
+        "description": "You touch a **willing creature**. For the duration, the target's movement is unaffected by **Difficult Terrain**, and spells and other magical effects can neither reduce the target's **Speed** nor cause the target to have the **Paralyzed** or **Restrained** conditions. The target also has a **Swim Speed** equal to its **Speed**.\n\nIn addition, the target can spend **5 feet** of movement to automatically escape from nonmagical restraints, such as manacles or a creature imposing the **Grappled condition** on it.\n\n***Using a Higher-Level Spell Slot.*** You can target one **additional** creature for each spell slot level above **4**.",
+        "duration": "1 hour",
+        "level": 4,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Freedom of Movement",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a leather strap, bound around the arm or a similar appendage"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "e48sWNqokqs4NzXjg",
+        "name": "Leomund's Secret Chest",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "an exquisite chest, 3 feet by 2 feet by 2 feet, constructed from rare materials worth at least 5,000 gp, and a Tiny replica made from the same materials worth at least 50 gp"
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "Touch",
+        "description": "You hide a **chest** and all its contents on the **Ethereal Plane**. You must touch the chest and the miniature replica that serve as Material components for the spell. The chest can contain up to **12 cubic feet** of nonliving material **(3 feet by 2 feet by 2 feet)**.\n\nWhile the chest remains on the **Ethereal Plane**, you can take a **Magic action** and touch the **replica** to recall the chest. It appears in an unoccupied space on the ground within **5 feet** of you. You can send the chest back to the **Ethereal Plane** by taking a **Magic action** to touch the chest and the replica.\n\nAfter **60 days**, there is a cumulative **5 percent** chance at the end of each day that the spell ends. The spell also ends if you cast this spell again or if the Tiny replica chest is destroyed. If the spell ends and the larger chest is on the **Ethereal Plane**, the chest remains there for you or someone else to find."
+      },
+      {
+        "_id": "wXexSXeih5WDqb4Sb",
+        "name": "Mordenkainen's Faithful Hound",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "8 hours",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a tiny silver whistle, a piece of bone, and a thread"
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "30 feet",
+        "description": "You conjure a phantom watchdog in an **unoccupied space** that you can see within range. The hound remains for the **duration** or until the two of you are more than **300 feet apar**t from each other.\n\nNo one but you can see the hound, and it is **intangible** and **invulnerable**. When a Small or larger creature comes within **30 feet** of it without first speaking the **password** that you specify when you cast this spell, the hound starts barking loudly. The hound has **Truesight** with a range of **30 feet**.\n\nAt the start of each of your turns, the hound attempts to bite one enemy within 5 feet of it. That enemy must succeed on a **Dexterity saving throw** or take **4d8 Force damage**.\n\nOn your later turns, you can take a **Magic action** to move the hound up to **30 feet**."
+      },
+      {
+        "_id": "wAwb9uQ8i8HbKpqdM",
+        "name": "Mordenkainen's Private Sanctum",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "10 minutes",
+        "duration": "24 hours",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a thin sheet of lead, a piece of opaque glass, a wad of cotton or cloth, and powdered chrysolite"
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "120 feet",
+        "description": "You make an area within range magically secure. The area is a **Cube** that can be as small as **5 feet** to as large as **100 feet** on each side. The spell lasts for the duration.\n\nWhen you cast the spell, you decide what sort of security the spell provides, choosing any of the following properties:\n\n- Sound can't pass through the barrier at the edge of the warded area.\n- The barrier of the warded area appears dark and foggy, preventing vision (including **Darkvision**) through it.\n- Sensors created by Divination spells can't appear inside the protected area or pass through the barrier at its perimeter.\n- Creatures in the area can't be targeted by **Divination** spells.\n- Nothing can teleport into or out of the warded area.\n- Planar travel is blocked within the warded area.\n\nCasting this spell on the same spot every day for **365 days** makes the spell last until dispelled.\n\n***Using a Higher-Level Spell Slot.*** You can increase the size of the Cube by 100 feet for each spell slot level above **4**."
+      },
+      {
+        "_id": "DNK3yn8MnJR2XXy2j",
+        "name": "Otiluke's Resilient Sphere",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a hemispherical piece of clear crystal and a matching hemispherical piece of gum arabic"
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "30 feet",
+        "description": "A shimmering sphere encloses a **Large** or **smaller** creature or object within range. An unwilling creature must succeed on a **Dexterity saving throw** or be enclosed for the duration.\n\n**Nothing**—not physical objects, energy, or other spell effects—can pass through the barrier, in or out, though a creature in the sphere can breathe there. The sphere is **immune** to **all damage**, and a creature or object inside can't be damaged by attacks or effects originating from outside, nor can a creature inside the sphere damage anything outside it.\n\nThe sphere is weightless and just large enough to contain the creature or object inside. An enclosed creature can take an **action** to push against the sphere's walls and thus roll the sphere at up to half the creature's **Speed**. Similarly, the globe can be picked up and moved by other creatures.\n\nA **Disintegrate** spell targeting the globe destroys it without harming anything inside."
+      },
+      {
+        "_id": "w29io3KjJcnwoBjvW",
+        "castingTime": "action",
+        "description": "You touch a stone object of **Medium** size or smaller or a section of **stone** no more than **5 feet** in any dimension and form it into any shape you like. For example, you could shape a large rock into a weapon, statue, or coffer, or you could make a small passage through a wall that is **5 feet thick**. You could also shape a stone door or its frame to seal the door shut. The object you create can have up to two hinges and a latch, but finer mechanical detail isn't possible.",
+        "duration": "Instantaneous",
+        "level": 4,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Stone Shape",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "soft clay, which must be worked into roughly the desired shape of the stone object"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "EPPsw7FQHs3sqhts7",
+        "castingTime": "action",
+        "description": "This spell turns the flesh of a willing creature you touch as hard as stone. Until the spell ends, the target has **resistance** to **bludgeoning**, **piercing**, and **slashing** damage.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 4,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Stoneskin",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "diamond dust worth 100 gp, which the spell consumes"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "Le5wYqSXt36BRYHmb",
+        "name": "Summon Construct",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "an ornate stone and metal lockbox worth at least 400 gp"
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Conjuration",
+        "color": "k",
+        "range": "90 feet",
+        "description": "You call forth the spirit of a construct. It manifests in an unoccupied space that you can see within range. This corporeal form uses the Construct Spirit stat block. When you cast the spell, choose a material: Clay, Metal, or Stone. The creature resembles a golem or a modron (your choice) made of the chosen material, which determines certain traits in its stat block. The creature disappears when it drops to 0 hit points or when the spell ends.\n\nThe creature is an ally to you and your companions. In combat, the creature shares your initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its move to avoid danger.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 4th level or higher, use the higher level wherever the spell's level appears in the stat block."
+      },
+      {
+        "_id": "3xjxkYtB9KsceHtwc",
+        "castingTime": "action",
+        "description": "Objects animate at your command. Choose a number of **nonmagical objects** within range that aren't being worn or carried, aren't fixed to a surface, and aren't **Gargantuan**. The maximum number of objects is equal to your **spellcasting ability modifier**; for this number, a **Medium** or **smaller** target counts as **one** object, a **Large** target counts as **two**, and a **Huge** target counts as **three**.\n\nEach target animates, sprouts legs, and becomes a **Construct** that uses the **<font color=\"blue\">[Animated Object](https://5e.tools/bestiary.html#animated%20object_xphb)</font>** stat block; this creature is under your control until the spell ends or until it is reduced to **0 Hit Points**. Each creature you make with this spell is an **ally** to you and your allies. In combat, it shares your **Initiative count** and takes its turn immediately after yours.\n\nUntil the spell ends, you can take a **Bonus Action** to mentally command any creature you made with this spell if the creature is within **500 feet** of you (if you control multiple creatures, you can command any of them at the same time, issuing the same command to each one). If you issue no commands, the creature takes the **Dodge action** and moves only to avoid harm. When the creature drops to **0 Hit Points**, it reverts to its object form, and any remaining damage carries over to that form.\n\n***Using a Higher-Level Spell Slot.*** The creature's Slam damage increases by **1d4** (Medium or smaller), **1d6** (Large), or **1d12** (Huge) for each spell slot level above 5.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 5,
+        "range": "120 feet",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Animate Objects",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "MPW8XWcSr5MJrPRDu",
+        "name": "Bigby's Hand",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "an eggshell and a snakeskin glove"
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Evocation",
+        "color": "a",
+        "range": "120 feet",
+        "description": "You create a **Large** hand of shimmering magical energy in an unoccupied space that you can see within range. The hand lasts for the duration, and it moves at your command, mimicking the movements of your own hand.\n\nThe hand is an object that has **AC 20** and Hit Points equal to your **Hit Point maximum**. If it drops to **0 Hit Points**, the spell **ends**. The hand doesn't occupy its space.\n\nWhen you cast the spell and as a **Bonus Action** on your **later turns**, you can move the hand up to **60 feet** and then cause one of the following effects:\n\n**Clenched Fist.** The hand strikes a target within **5 feet** of it. Make a melee spell attack. On a hit, the target takes **5d8 Force damage**.\n\n**Forceful Hand.** The hand attempts to push a **Huge** or **smaller** creature within **5 feet** of it. The target must succeed on a **Strength saving throw**, or the hand pushes the target up to **5 feet** plus a number of feet equal to **five times** your spellcasting ability modifier. The hand moves with the target, remaining within **5 feet** of it.\n\n**Grasping Hand.** The hand attempts to **grapple** a **Huge** or smaller creature within **5 feet** of it. The target must succeed on a **Dexterity saving throw**, or the target has the **Grappled** condition, with an escape **DC** equal to your spell save DC. While the hand grapples the target, you can take a **Bonus Action** to cause the hand to crush it, dealing **Bludgeoning damage** to the target equal to **4d6** plus your spellcasting ability modifier.\n\n**Interposing Hand.** The hand grants you **Half Cover** against attacks and other effects that originate from its space or that pass through it. In addition, its space counts as **Difficult Terrain** for your enemies.\n\n***Using a Higher-Level Spell Slot.*** The damage of the **Clenched Fist** increases by **2d8** and the damage of the **Grasping Hand** increases by **2d6** for each spell slot level above 5."
+      },
+      {
+        "_id": "HRr6RqXEkA32z2dFa",
+        "castingTime": "1 minute",
+        "description": "You pull wisps of shadow material from the **Shadowfell** to create an object within range. It is either an object of **vegetable matte**r (soft goods, rope, wood, and the like) or **mineral matter** (stone, crystal, metal, and the like). The object must be no larger than a **5-foot Cube**, and the object must be of a form and material that you have **seen**.\n\nThe spell's duration depends on the object's material, as shown in the **Materials table**. If the object is composed of multiple materials, use the shortest duration. Using any object created by this spell as another spell's Material component causes the other spell to fail.\n\n| Material | Duration|\n| :----: | :----: |\n| Vegetable matter| 24 hours |\n| Stone or crystal| 12 hours |\n| Precious metals| 1 hour |\n| Gems| 10 minutes |\n| Adamantine or mithral| 1 minute |\n\n***Using a Higher-Level Spell Slot.*** The Cube increases by 5 feet for each spell slot level above 5.",
+        "duration": "Special",
+        "level": 5,
+        "range": "30 feet",
+        "school": "Illusion",
+        "ritual": false,
+        "name": "Creation",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a tiny piece of matter of the same type of the item you plan to create"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "f"
+      },
+      {
+        "_id": "XQhtLoySfAeAo3rh2",
+        "castingTime": "action",
+        "description": "You touch a creature and magically remove one of the following effects from it:\n\n- 1 Exhaustion level\n- The **Charmed** or **Petrified** condition\n- A curse, including the target's **Attunement** to a cursed magic item\n- Any reduction to one of the target's ability scores\n- Any reduction to the target's Hit Point maximum",
+        "duration": "Instantaneous",
+        "level": 5,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Greater Restoration",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "diamond dust worth at least 100 gp, which the spell consumes"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "krpPA9Mq5p9kWApF8",
+        "name": "Skill Empowerment",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Touch",
+        "description": "Your magic deepens a creature's understanding of its own talent. You touch one willing creature and give it **expertise** in one skill of your choice; until the spell ends, the creature doubles its proficiency bonus for ability checks it makes that use the chosen skill.\n\nYou must choose a skill in which the target is **proficient** and that isn't already benefiting from an effect, such as Expertise, that doubles its proficiency bonus."
+      },
+      {
+        "_id": "8pktTjWaJvvMTyjH5",
+        "name": "Transmute Rock",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Until dispelled",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "clay and water"
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "120 feet",
+        "description": "ou choose an area of stone or mud that you can see that fits within a **40-foot cube** and is within range, and choose one of the following effects.\n\n***Transmute Rock to Mud***. Nonmagical rock of any sort in the area becomes an equal volume of thick, flowing mud that remains for the spell's duration.\nThe ground in the spell's area becomes muddy enough that creatures can sink into it. Each foot that a creature moves through the mud costs **4 feet of movement**, and any creature on the ground when you cast the spell must make a **Strength saving throw**. A creature must also make the **saving throw** when it moves **into** the area for the **first time** on a turn or **ends** its turn there. On a failed save, a creature sinks into the mud and is **restrained**, though it can use an** action** to end the **restrained** condition on itself by pulling itself free of the mud.\n\nIf you cast the spell on a ceiling, the **mud falls**. Any creature under the mud when it falls must make a **Dexterity saving throw**. A creature takes **4d8 bludgeoning damage** on a failed save, or half as much damage on a successful one.\n\n***Transmute Mud to Rock***. Nonmagical mud or quicksand in the area no more than **10 feet deep** transforms into soft stone for the spell's duration. Any creature in the mud when it transforms must make a **Dexterity saving throw**. On a successful save, a creature is shunted safely to the surface in an unoccupied space. On a failed save, a creature becomes restrained by the rock. A restrained creature, or another creature within reach, can use an action to try to break the rock by succeeding on a **DC 20 Strength check** or by dealing damage to it. The rock has **AC 15 and 25 hit points**, and it is immune to **poison** and **psychic damage**."
+      },
+      {
+        "_id": "Eb5R6psx48phjPtA4",
+        "castingTime": "action",
+        "description": "A **nonmagical wall** of **solid stone** springs into existence at a point you choose within range. The wall is **6 inches thick** and is composed of **ten 10-foot-by-10-foot panels**. Each panel must be contiguous with another panel. Alternatively, you can create **10-foot-by-20-foot panels** that are only **3 inches thick**.\n\nIf the wall cuts through a creature's space when it appears, the creature is **pushed** to one side of the wall (you choose which side). If a creature would be surrounded on all sides by the wall (or the wall and another solid surface), that creature can make a **Dexterity saving throw**. On a success, it can use its **Reaction** to move up to its **Speed** so that it is no longer enclosed by the wall.\n\nThe wall can have any shape you desire, though it can't occupy the same space as a creature or object. The wall doesn't need to be vertical or rest on a firm foundation. It must, however, merge with and be solidly supported by existing stone. Thus, you can use this spell to bridge a chasm or create a ramp.\n\nIf you create a span greater than **20 feet** in length, you must halve the size of each panel to create supports. You can crudely shape the wall to create battlements and the like.\n\nThe wall is an object made of stone that can be damaged and thus breached. Each panel has **AC 15 and 30 Hit Points** per inch of thickness, and it has Immunity to **Poison** and **Psychic damage**. Reducing a panel to **0 Hit Points** destroys it and might cause connected panels to collapse at the DM's discretion.\n\nIf you maintain your **Concentration** on this spell for its full duration, the wall becomes permanent and can't be dispelled. Otherwise, the wall disappears when the spell ends.",
+        "duration": "Concentration, up to 10 minutes",
+        "level": 5,
+        "range": "120 feet",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Wall of Stone",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a small block of granite"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "DhNwabZpdNebmQyd4",
+        "castingTime": "1 minute",
+        "description": "This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin. As long as the break or tear is no larger than 1 foot in any dimension, you mend it, leaving no trace of the former damage.\n\nThis spell can physically repair a magic item, but it can't restore magic to such an object.",
+        "duration": "Instantaneous",
+        "level": 0,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Mending",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "two lodestones"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "always",
+        "color": "m"
+      },
+      {
+        "_id": "XePkiqHYv37DWRuXf",
+        "castingTime": "action",
+        "description": "You touch a willing creature and choose a damage type: **Acid**, **Bludgeoning**, **Cold**, **Fire**, **Lightning**, **Necrotic**, **Piercing**, **Poison**, **Radiant**, **Slashing**, or **Thunder**. When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by **1d4**. A creature can benefit from this spell only once per turn.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 0,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Resistance",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a miniature cloak"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "hkJx3JyoKqBusdqDA",
+        "name": "Create Bonfire",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "60 feet",
+        "description": "You create a bonfire on ground that you can see within range. Until the spell ends, the magic bonfire fills a **5-foot cube**. Any creature in the bonfire's space when you cast the spell must succeed on a **Dexterity saving throw** or take **1d8 fire** damage. A creature must also make the **saving throw** when it moves into the bonfire's space for the **first time** on a turn or **ends** its turn there.\n\nThe bonfire ignites flammable objects in its area that aren't being worn or carried.\n\n***Cantrip Upgrade.*** The damage increases by **1d8** when you reach 5th level (**2d8**), 11th level (**3d8**), and 17th level (**4d8**)."
+      },
+      {
+        "_id": "ZQzjkR8Pb2ez59KF7",
+        "castingTime": "action",
+        "description": "A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration. The hand vanishes if it is ever more than **30 feet** away from you or if you cast this spell again.\n\nWhen you cast the spell, you can use the hand to **manipulate** an **object**, **open** an **unlocked door** or **container**, **stow** or **retrieve** an **item** from an **open container**, or pour the contents out of a **vial**.\n\nAs a **Magic action** on your later turns, you can control the hand thus again. As part of that **action**, you can move the hand up to **30 feet**.\n\nThe hand **can't attack**, **activate magic items**, or **carry** more than **10 pounds**.",
+        "duration": "1 minute",
+        "level": 0,
+        "range": "30 feet",
+        "school": "Conjuration",
+        "ritual": false,
+        "name": "Mage Hand",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "b"
+      },
+      {
+        "_id": "xS9RvxCzpXBiaZ6Y9",
+        "name": "Sword Burst",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "Self (5-foot radius)",
+        "description": "You create a momentary circle of spectral blades that sweep around you. All other creatures within **5 feet** of you must succeed on a **Dexterity saving throw** or take **1d6 force damage**.\n\n***Cantrip Upgrade.*** This spell's damage increases by **1d6** when you reach 5th level (**2d6**), 11th level (**3d6**), and 17th level (**4d6**)."
+      },
+      {
+        "_id": "wok24BY9b7p5QLqfb",
+        "castingTime": "action",
+        "description": "You **touch** a **willing** creature and **choose** a skill. Until the spell ends, the creature adds **1d4** to any **ability check** using the chosen skill.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 0,
+        "range": "Touch",
+        "school": "Divination",
+        "ritual": false,
+        "name": "Guidance",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "6Co6oeau8WBJXvcWv",
+        "castingTime": "action",
+        "description": "Guided by a flash of magical insight, you make one attack with the weapon used in the spell's casting. The attack uses your **spellcasting ability** for the **attack** and **damage rolls** instead of using **Strength** or **Dexterity**. If the attack deals damage, it can be **Radiant damage** or the weapon's **normal damage** type (your choice).\n\n***Cantrip Upgrade.*** Whether you deal **Radiant damage** or the weapon's **normal damage** type, the attack deals extra **Radiant** damage when you reach levels 5 (**1d6**), 11 (**2d6**), and 17 (**3d6**).",
+        "duration": "Instantaneous",
+        "level": 0,
+        "range": "Self",
+        "school": "Divination",
+        "ritual": false,
+        "name": "True Strike",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "a weapon with which you have proficiency and that is worth 1+ CP"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "4mis6AgpSgJjJGLRC",
+        "castingTime": "action",
+        "description": "You create an acidic bubble at a **point within range**, where it explodes in a **5-foot-radius Sphere**. Each creature in that **Sphere** must succeed on a **Dexterity saving throw** or take **1d6 Acid damage**.\n\n***Cantrip Upgrade.*** The damage increases by **1d6** when you reach levels 5 (**2d6**), 11 (**3d6**), and 17 (**4d6**).",
+        "duration": "Instantaneous",
+        "level": 0,
+        "range": "60 feet",
+        "school": "Conjuration",
+        "ritual": false,
+        "name": "Acid Splash",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "b"
+      },
+      {
+        "_id": "N5pzezHvvSWp6z4n6",
+        "name": "Booming Blade",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "1 round",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "a melee weapon worth at least 1 sp"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self (5-foot radius)",
+        "description": "You brandish the weapon used in the spell's casting and make a melee attack with it against one creature within **5 feet of you**. On a hit, the target suffers the **weapon attack's** normal effects and then becomes sheathed in booming energy until the **start** of your next turn. If the target willingly moves **5 feet** or more before then, the target takes **1d8 thunder damage**, and the spell ends.\n\n***Cantrip Upgrade.*** This spell's damage increases when you reach certain levels. At 5th level, the melee attack deals an extra **1d8 thunder damage** to the target on a hit, and the damage the target takes for moving increases to **2d8**. Both damage rolls increase by **1d8** at 11th level (**2d8** and **3d8**) and again at 17th level (**3d8** and **4d8**)."
+      },
+      {
+        "_id": "r3mm3tc5PBmRNzZxZ",
+        "name": "Fire Bolt",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "range": "120 feet",
+        "description": "You hurl a mote of fire at a creature or an object within range. Make a ranged spell attack against the target. On a hit, the target takes **1d10 Fire damage**. A flammable object hit by this spell starts **burning** if it isn't being worn or carried.\n\n***Cantrip Upgrade.*** The damage increases by **1d10** when you reach levels 5 (**2d10**), 11 (**3d10**), and 17 (**4d10**)."
+      },
+      {
+        "_id": "HBHm6xuTv7qCy5hEB",
+        "name": " Frostbite",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "range": "60 feet",
+        "description": "You cause numbing frost to form on one creature that you can see within range. The target must make a **Constitution saving throw**. On a **failed save**, the target takes **1d6 cold damage**, and it has **disadvantage** on the next **weapon attack** roll it makes before the end of its next turn.\n\n***Cantrip Upgrade.*** The spell's damage increases by **1d6** when you reach 5th level (**2d6**), 11th level (**3d6**), and 17th level (**4d6**)."
+      },
+      {
+        "_id": "64WJcbTgdjLFjgTKD",
+        "name": "Green-Flame Blade",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "a melee weapon worth at least 1 sp"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self (5-foot radius)",
+        "description": "You brandish the weapon used in the spell's casting and make a melee attack with it against one creature within **5 feet** of you. On a hit, the target suffers the weapon **attack's normal effects**, and you can cause green fire to leap from the target to a different creature of your choice that you can see within **5 feet** of it. The second creature takes **fire damage** equal to your **spellcasting ability modifier**.\n\n***Cantrip Upgrade.*** This spell's damage increases when you reach certain levels. At 5th level, the melee attack deals an extra **1d8 fire damage** to the target on a hit, and the **fire damage** to the second creature **increases** to **1d8 + your spellcasting ability modifier**. Both damage rolls increase by **1d8** at 11th level (**2d8** and **2d8**) and 17th level (**3d8** and **3d8**)."
+      },
+      {
+        "_id": "SmuMfGSYJMRvnceND",
+        "castingTime": "action",
+        "description": "You touch one Large or smaller object that isn't being worn or carried by someone else. Until the spell ends, the object sheds **Bright Light** in a **20-foot radius** and **Dim Light** for an additional **20 feet**. The light can be colored as you like.\n\nCovering the object with something opaque blocks the light. The spell ends if you cast it again.",
+        "duration": "1 hour",
+        "level": 0,
+        "range": "Touch",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Light",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false,
+          "material": "a firefly or phosphorescent moss"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "gS62dgbut8sgXZt5e",
+        "name": "Lightning Lure",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self (15-foot radius)",
+        "description": "You create a lash of lightning energy that strikes at one creature of your choice that you can see within **15 feet** of you. The target must succeed on a **Strength saving throw** or be pulled up to **10 feet** in a straight line toward you and then take **1d8 lightning damage** if it is within **5 feet** of you.\n\n***Cantrip Upgrade.*** This spell's damage increases by **1d8** when you reach 5th level (**2d8**), 11th level (**3d8**), and 17th level (**4d8**)."
+      },
+      {
+        "_id": "PxP3YcKJerznQsG3a",
+        "castingTime": "action",
+        "description": "A frigid beam of blue-white light streaks toward a creature within range. Make a **ranged spell attack** against the target. On a hit, it takes **1d8 Cold damage**, and its **Speed** is reduced by **10 feet** until the **start** of your next turn.\n\n***Cantrip Upgrade.*** The damage increases by **1d8** when you reach levels 5 (**2d8**), 11 (**3d8**), and 17 (**4d8**).",
+        "duration": "Instantaneous",
+        "level": 0,
+        "range": "60 feet",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Ray of Frost",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "RkK6sowkga3CfyZuc",
+        "castingTime": "action",
+        "description": "Lightning springs from your hand to deliver a shock to a creature you try to touch. Make a **melee spell attack** against the target. You have **advantage** on the **attack roll** if the target is wearing **armor** made of **metal**. On a hit, the target takes **1d8 lightning damage**, and it can't make **Opportunity Attacks** until the **start** of its next turn.\n\n**Cantrip Upgrade.** The spell’s damage increases by **1d8** when you reach 5th level (**2d8**), 11th level (**3d8**), and 17th level (**4d8**).",
+        "duration": "Instantaneous",
+        "level": 0,
+        "range": "Touch",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Shocking Grasp",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "B9NTmurGksG4cZMrx",
+        "name": "Thunderclap",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self (5-foot emanation)",
+        "description": "Each creature in a **5-foot Emanation** originating from you must succeed on a **Constitution saving throw** or take **1d6 Thunder damage**. The spell's thunderous sound can be heard up to **100 feet away**.\n\n***Cantrip Upgrade.*** The damage increases by **1d6** when you reach levels 5 (**2d6**), 11 (**3d6**), and 17 (**4d6**)."
+      },
+      {
+        "_id": "WhvMSLta4NGyjY9PA",
+        "castingTime": "action",
+        "description": "You create up to **four torch-size lights** within **range**, making them appear as torches, lanterns, or glowing orbs that hover for the duration. Alternatively, you combine the four lights into one glowing **Medium** form that is vaguely **humanlike**. Whichever form you choose, each light sheds **Dim Light** in a **10-foot radius**.\n\nAs a **Bonus Action**, you can move the lights up to **60 feet** to a space within range. A light must be within **20 feet** of another light created by this spell, and a light vanishes if it exceeds the spell's range.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 0,
+        "range": "120 feet",
+        "school": "Illusion",
+        "ritual": false,
+        "name": "Dancing Lights",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a bit of phosphorus or wychwood, or a glowworm"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "T7xL7g4Bx85KtCKCH",
+        "castingTime": "action",
+        "description": "You spray toxic mist at a creature within range. Make a **ranged spell attack** against the target. On a hit, the target takes **1d12 Poison damage**.\n\n***Cantrip Upgrade.*** The damage increases by **1d12** when you reach levels 5 (**2d12**), 11 (**3d12**), and 17 (**4d12**).",
+        "duration": "Instantaneous",
+        "level": 0,
+        "range": "30 feet",
+        "school": "Necromancy",
+        "ritual": false,
+        "name": "Poison Spray",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "d"
+      },
+      {
+        "_id": "dMAtE7dPH2aD5TYhd",
+        "name": " Spare the Dying",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Necromancy",
+        "color": "d",
+        "range": "15 feet",
+        "description": "Choose a creature within range that has **0 Hit Points** and isn't dead. The creature becomes **Stable**.\n\n***Cantrip Upgrade.*** The range doubles when you reach levels 5 (**30 feet**), 11 (**60 feet**), and 17 (**120 feet**)."
+      },
+      {
+        "_id": "JdqQHwEEGB2iNG8bA",
+        "name": "Elementalism",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "30 feet",
+        "description": "You exert control over the elements, creating one of the following effects within range.\n\n***Beckon Air.*** You create a breeze strong enough to ripple cloth, stir dust, rustle leaves, and close open doors and shutters, all in a **5-foot Cube**. Doors and shutters being held open by someone or something aren't affected.\n\n***Beckon Earth.*** You create a thin shroud of dust or sand that covers surfaces in a **5-foot-square area**, or you cause a single word to appear in your handwriting in a patch of dirt or sand.\n\n***Beckon Fire.*** You create a thin cloud of harmless embers and colored, scented smoke in a **5-foot Cube**. You choose the color and scent, and the embers can light candles, torches, or lamps in that area. The smoke's scent lingers for 1 minute.\n\n***Beckon Water.*** You create a spray of cool mist that lightly dampens creatures and objects in a **5-foot Cube**. Alternatively, you create **1 cup of clean water** either in an open container or on a surface, and the water evaporates in **1 minute**.\n\n***Sculpt Element.*** You cause dirt, sand, fire, smoke, mist, or water that can fit in a **1-foot Cube** to assume a crude shape (such as that of a creature) for **1 hour**."
+      },
+      {
+        "_id": "uJDkb8Xt8v2isLBNK",
+        "name": "Magic Stone",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Touch",
+        "description": "You touch **one** to **three** pebbles and imbue them with magic. You or someone else can make a **ranged spell attack** with one of the pebbles by throwing it or hurling it with a sling. If thrown, a pebble has a range of **60 feet**. If someone else attacks with a pebble, that attacker adds your **spellcasting ability modifier**, not the attacker's, to the attack roll. On a hit, the target takes **bludgeoning damage** equal to **1d6 + your spellcasting ability modifier**. Whether the attack hits or misses, the spell then ends on the stone.\n\nIf you cast this spell again, the spell ends on any pebbles still affected by your previous casting."
+      },
+      {
+        "_id": "NYffp77MrrhgmQs2G",
+        "castingTime": "action",
+        "description": "You point toward a creature within range and whisper a message. The target (and only the target) hears the message and can reply in a whisper that only you can hear.\n\nYou can cast this spell through solid objects if you are familiar with the target and know it is beyond the barrier. Magical silence; 1 foot of stone, metal, or wood; or a thin sheet of lead blocks the spell.",
+        "duration": "1 round",
+        "level": 0,
+        "range": "120 feet",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Message",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a short piece of copper wire"
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "xfWCw6vNmcL6trHZH",
+        "castingTime": "action",
+        "description": "You create a magical effect within range. Choose the effect from the options below. If you cast this spell **multiple** times, you can have **up** to **three** of its non-instantaneous effects active at a time.\n\n***Sensory Effect.*** You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.\n\n***Fire Play.*** You instantaneously light or snuff out a candle, a torch, or a small campfire.\n\n***Clean or Soil.*** You instantaneously clean or soil an object no larger than 1 cubic foot.\n\n***Minor Sensation.*** You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.\n\n***Magic Mark.*** You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.\n\n***Minor Creation.*** You create a nonmagical trinket or an illusory image that can fit in your hand. It lasts until the end of your next turn. A trinket can deal no damage and has no monetary worth.",
+        "duration": "1 hour",
+        "level": 0,
+        "range": "10 feet",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Prestidigitation",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "Y9XmevBWFAgAcJQJN",
+        "name": "Thorn Whip",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "the stem of a plant with thorns"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "30 feet",
+        "description": "You create a vine-like whip covered in thorns that lashes out at your command toward a creature in range. Make a **melee spell attack** against the target. On a hit, the target takes **1d6 Piercing damage**, and if it is **Large** or **smaller**, you can pull it up to **10 feet closer** to you.\n\n***Cantrip Upgrade.*** The damage increases by **1d6** when you reach levels 5 (**2d6**), 11 (**3d6**), and 17 (**4d6**)."
+      },
+      {
+        "_id": "FKbZurZbejH3iTM7H",
+        "name": "Arcane Vigor",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 2,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Self",
+        "description": "You tap into your life force to heal yourself. Roll **one or two** of your **unexpended Hit Point Dice**, and **regain** a number of **Hit Points** equal to the roll's **total plus your spellcasting ability modifier.** Those dice are then **expended**.\n\n***Using a Higher-Level Spell Slot.*** The number of unexpended Hit Dice you can roll increases by one for each spell slot level above 2."
+      },
+      {
+        "_id": "6RcxnCsrxGCmse7zR",
+        "name": "Dueling Ground",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "10 minutes",
+        "duration": "1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a silk flag worth 100+ GP"
+        },
+        "ritual": true,
+        "level": 2,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Touch",
+        "description": "You create a magical dueling ground bounded by a glowing, rune-scribed circle in a **15-foot-radius Sphere** centered on a point on the ground you touch.\n\nAs part of creating the dueling ground, you designate **two willing creatures** within the **Sphere** as the targets. The spell ends early if a creature other than one of the targets enters the Sphere.\n\nIf a target drops to **0 Hit Points** while in the dueling ground, the target is **Stable and teleports** to the nearest unoccupied space outside the dueling ground. If a target is subjected to an effect that would kill it instantly without dealing damage while in the dueling ground, the target doesn't die and instead has **0 Hit Points** and the **Unconscious** condition, is **Stable**, and teleports to the nearest unoccupied space outside the dueling ground.\n\nWhen only one target remains in the dueling ground, runes matching those on the ground around the Sphere briefly flash around the remaining target's head like a crown.\n\n***Using a Higher-Level Spell Slot.*** You can target **one** additional willing creature for each spell slot level above 2."
+      },
+      {
+        "_id": "MkP9uuCTXRkKLRd9k",
+        "name": "Homunculus Servant",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 hour",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a gem worth 100+ GP"
+        },
+        "ritual": true,
+        "level": 2,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "10 feet",
+        "description": "You summon a special homunculus in an unoccupied space within range. This creature uses the **<font color=\"blue\">[Homunculus Servant](https://5e.tools/bestiary.html#homunculus%20servant_efa)</font>** stat block. If you already have a homunculus from this spell, the homunculus is replaced by the new one. You **determine** the homunculus's **appearance**, such as a mechanical-looking bird, winged vial, or miniature animate cauldron.\n\n***Combat.*** The homunculus is an ally to you and your allies. In combat, it shares your **Initiative count**, but it takes its turn **immediately after yours**. It obeys your commands (**no action required** by you). If you don't issue any, it takes the **Dodge action** and uses its movement to avoid danger.\n\n***Using a Higher-Level Spell Slot.*** Use the spell slot's level for the spell's level in the stat block."
+      },
+      {
+        "_id": "Chj2ftzymh7t6Jfhq",
+        "name": "Uncertain Footing",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a distorted lens"
+        },
+        "ritual": false,
+        "level": 2,
+        "school": "Illusion",
+        "color": "g",
+        "range": "120 feet",
+        "description": "You create illusory obstacles such as rocks or spikes in an attempt to confuse up to three creatures you can see within range, affecting their ability to move. Each target makes an **Intelligence saving throw**. On a failed save, a target's **Speed** is **halved**, and it can't take the **Dash action**. A hampered target **repeats** the **save** at the **end of each of its turns**, ending the spell on itself on a success."
+      },
+      {
+        "_id": "H95io7Sgn3Exn8Epg",
+        "name": "Dragon's Breath",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a hot pepper"
+        },
+        "ritual": false,
+        "level": 2,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Touch",
+        "description": "You touch one willing creature, and choose **Acid**, **Cold**, **Fire**,** Lightning**, or **Poison**. **Until** the spell **ends**, the target can take a **Magic action** to exhale a **15-foot Cone**. Each creature in that area makes a **Dexterity saving throw**, taking **3d6 damage** of the chosen type on a failed save or half as much damage on a successful one.\n\n***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 2."
+      },
+      {
+        "_id": "XjHQMDqgJYmHaQarF",
+        "name": "Summon Construct",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a lockbox worth 400+ GP"
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "90 feet",
+        "description": "You call forth the spirit of a **Construct**. It manifests in an unoccupied space that you can see within range and uses the **<font color=\"blue\">[Construct Spirit](https://5e.tools/bestiary.html#homunculus%20servant_efa)</font>** stat block. When you cast the spell, choose a material: **Clay**, **Metal**, or **Stone**. The creature resembles an animate statue (you determine the appearance) made of the chosen material, which determines certain details in its stat block. The creature disappears when it drops to **0 Hit Points** or when the spell ends.\n\nThe creature is an **ally** to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your **verbal commands** (**no action required** by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.\n\n***Using a Higher-Level Spell Slot.*** Use the spell slot's level for the spell's level in the stat block."
+      },
+      {
+        "_id": "qD7eaE2DPJE5BZ2EP",
+        "name": "Distorted Distance",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 10 minutes",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Illusion",
+        "color": "g",
+        "range": "120 feet",
+        "description": "You create an illusory spatial dilation that fills a **60-foot-radius Sphere** centered on a point within range. For **each** creature you can see in the **Sphere**, you can choose one of the following effects for it:\n\n***Dizzying Elongation.*** The creature makes an Intelligence saving throw. On a failed save, the creature takes **2d10 Psychic damage**, and the **Sphere** is **Difficult Terrain** for it until the end of its turn.\n\n***Shortened Space.*** The creature's Speed increases by **20 feet** until the end of its next turn. Until the spell ends, whenever a creature enters the **Sphere** or ends its turn there, you can choose for it to receive one of these effects. A creature can be affected by this spell only **once** per turn."
+      },
+      {
+        "_id": "qy33niDdwfmgiR55Y",
+        "name": "Circle of Power",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 10 minutes",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Self (30-foot emanation)",
+        "description": "An aura radiates from you in a **30-foot Emanation** for the duration. While in the aura, you and your allies have **Advantage** on **saving throws** against spells and other magical effects. When an affected creature makes a **saving throw **against a spell or magical effect that allows a save to take only **half** damage, it takes **no damage** if it succeeds on the save."
+      },
+      {
+        "_id": "n9dzpfBF8iAc8c2ae",
+        "name": "Spirit Lantern",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "10 minutes",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a black lantern"
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Necromancy",
+        "color": "d",
+        "range": "Self",
+        "description": "You conjure a floating, ghostly black lantern that hovers above you and sheds Dim Light in a **60-foot radius**. When an enemy dies within this **Dim Light**, a fragment of the creature's soul flies into the lantern. The lantern can hold a number of soul fragments equal to your **spellcasting ability modifier**, and those fragments dissipate when the spell ends.\n\nAs a **Bonus Action**, you can expend a **soul fragment** to create one of the following effects.\n\n**Drain Life.** The soul fragment darts at a creature of your choice that you can see within **60 feet** of yourself. The target makes a **Constitution saving throw**, taking **Necrotic damage** equal to **4d8** plus your **spellcasting ability modifier** on a failed save or half as much damage on a successful one.\n\n**Repair Undead.** The soul fragment flies into an Undead creature of your choice that you can see within **60 feet** of yourself. That creature regains **Hit Points** equal to **4d8** plus your spellcasting ability modifier.\n\n**Ward Ally.** The soul fragment darts around a creature of your choice that you can see within **60 feet** of yourself. Other creatures have **Disadvantage** on attack rolls against the chosen creature until the start of your next turn."
+      },
+      {
+        "_id": "KPm9jLbMS4am55xao",
+        "castingTime": "action",
+        "description": "Objects come to life at your command. Choose up to ten nonmagical objects within range that are not being worn or carried. Medium targets count as two objects, Large targets count as four objects, Huge targets count as eight objects. You can’t animate any object larger than Huge. Each target animates and becomes a creature under your control until the spell ends or until reduced to 0 hit points.\n\nAs a bonus action, you can mentally command any creature you made with this spell if the creature is within 500 feet of you (if you control multiple creatures, you can command any or all of them at the same time, issuing the same command to each one). You decide what action the creature will take and where it will move during its next turn, or you can issue a general command, such as to guard a particular chamber or corridor. If you issue no commands, the creature only defends itself against hostile creatures. Once given an order, the creature continues to follow it until its task is complete.\n\n### Animated Object Statistics \n\nSize | HP | AC | Attack | Str | Dex \n--- | --- | --- | ---| --- | --- \nTiny | 20 | 18 | +8 to hit, 1d4 + 4 damage | 4 | 18 \nSmall | 25 | 16 | +6 to hit, 1d8 + 2 damage | 6 | 14 \nMedium | 40 | 13 | +5 to hit, 2d6 + 1 damage | 10 | 12 \nLarge | 50 | 10 | +6 to hit, 2d10 + 2 damage | 14 | 10 \nHuge | 80 | 10 | +8 to hit, 2d12 + 4 damage | 18 | 6 \n\nAn animated object is a construct with AC, hit points, attacks, Strength, and Dexterity determined by its size. Its Constitution is 10 and its Intelligence and Wisdom are 3, and its Charisma is 1. Its speed is 30 feet; if the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or a larger object, such as a chain bolted to a wall, its speed is 0. It has blindsight with a radius of 30 feet and is blind beyond that distance. When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nIf you command an object to attack, it can make a single melee attack against a creature within 5 feet of it. It makes a slam attack with an attack bonus and bludgeoning damage determined by its size. The GM might rule that a specific object inflicts slashing or piercing damage based on its form.\n\n***At Higher Levels.***If you cast this spell using a spell slot of 6th level or higher, you can animate two additional objects for each slot level above 5th.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 5,
+        "range": "120 feet",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Animate Objects",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "prepared",
+        "color": "q",
+        "removed": true,
+        "removedAt": "2026-09-08T14:36:06.165Z",
+        "removedBy": "4uds9Fz5vxJ5zjMwd"
+      },
+      {
+        "_id": "8Cxg8xqbSP74faPqb",
+        "name": "Create Spelljamming Helm",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "9GDKK5AQZugD8XJET",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a crystal rod worth at least 5,000 gp, which the spell consumes"
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Transmutation",
+        "color": "m",
+        "description": "Holding the rod used in the casting of the spell, you touch a **Large** or smaller chair that is unoccupied. The rod disappears, and the chair is transformed into a **<font color=\"blue\">[spelljamming helm](https://5e.tools/items.html#spelljamming%20helm_aag)</font>**.",
+        "range": "Touch"
+      }
+    ],
+    "temporaryHitPoints": [],
+    "items": [
+      {
+        "_id": "23kefmmjvEbBwiTrM",
+        "name": "Gold piece",
+        "plural": "Gold pieces",
+        "charId": "3chT8tu5kHLRPzztj",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 1,
+        "color": "n",
+        "parent": {
+          "id": "9qFbaBtEZmSZ3TX2A",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "YyrRrHfmPZtjkvNXn",
+        "name": "Silver piece",
+        "plural": "Silver pieces",
+        "charId": "3chT8tu5kHLRPzztj",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.1,
+        "color": "q",
+        "parent": {
+          "id": "9qFbaBtEZmSZ3TX2A",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "gaFnxZ2a67uzEn6Ep",
+        "name": "Copper piece",
+        "plural": "Copper pieces",
+        "charId": "3chT8tu5kHLRPzztj",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.01,
+        "color": "s",
+        "parent": {
+          "id": "9qFbaBtEZmSZ3TX2A",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "3uA9kejDa4D7jrWWM",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "3chT8tu5kHLRPzztj",
+          "collection": "Characters"
+        },
+        "name": "Crossbow, light",
+        "quantity": 1,
+        "weight": 5,
+        "value": 25,
+        "enabled": true,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "b",
+        "description": "**Range**. A Range weapon has a range in parentheses after the Ammunition or Thrown property. The range lists two numbers. The first is the weapon's normal range in feet, and the second is the weapon's long range. When attacking a target beyond normal range, you have Disadvantage on the attack roll. You can't attack a target beyond the long range.\n\n**Ammunition**. You can use a weapon that has the Ammunition property to make a ranged attack only if you have ammunition to fire from it. The type of ammunition required is specified with the weapon's range. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (round down) you used in the fight; the rest is lost.\n\n**Loading**. You can fire only one piece of ammunition from a Loading weapon when you use an action, a Bonus Action, or a Reaction to fire it, regardless of the number of attacks you can normally make.\n\n**Two-Handed**. A Two-Handed weapon requires two hands when you attack with it.\n\n**Mastery: Slow**. If you hit a creature with this weapon and deal damage to it, you can reduce its **Speed** by **10 feet** until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn't exceed 10 feet.\n\n<div style=\"text-align:center; margin-top:20px;\"><img align=\"center\" src=\" https://5e.tools/img/items/XPHB/Light%20Crossbow.webp\" class=\"mail\" style=\"max-height:600px;\"></div>"
+      },
+      {
+        "_id": "dANbE3mEGDGyaKda9",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "3chT8tu5kHLRPzztj",
+          "collection": "Characters"
+        },
+        "name": "Crossbow bolt",
+        "quantity": 20,
+        "weight": 0.075,
+        "value": 0.05,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "b",
+        "plural": "Crossbow bolts"
+      },
+      {
+        "_id": "cG78fdsBgJS7D7m63",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "3chT8tu5kHLRPzztj",
+          "collection": "Characters"
+        },
+        "name": "Thieves’ tools",
+        "quantity": 1,
+        "weight": 1,
+        "value": 25,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This set of tools includes a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers. Proficiency with these tools lets you add your proficiency bonus to any ability checks you make to disarm traps or open locks.",
+        "plural": "Thieves’ tools"
+      },
+      {
+        "_id": "TfaNDdPsnqo5PWLGo",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "QBBzeZpEuEmbZqDRa",
+          "collection": "Containers"
+        },
+        "name": "Crowbar",
+        "quantity": 1,
+        "weight": 5,
+        "value": 2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "Using a crowbar grants advantage to Strength checks where the crowbar’s leverage can be applied.",
+        "plural": "Crowbars"
+      },
+      {
+        "_id": "gvcomDrFg4wEL9sWR",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "QBBzeZpEuEmbZqDRa",
+          "collection": "Containers"
+        },
+        "name": "Hammer",
+        "quantity": 1,
+        "weight": 3,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n",
+        "plural": "Hammers"
+      },
+      {
+        "_id": "fMwzdzQThEWACFXsh",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "QBBzeZpEuEmbZqDRa",
+          "collection": "Containers"
+        },
+        "name": "Piton",
+        "quantity": 10,
+        "weight": 0.25,
+        "value": 0.05,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "plural": "Pitons"
+      },
+      {
+        "_id": "5W97QNm7tPNbifuhY",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "QBBzeZpEuEmbZqDRa",
+          "collection": "Containers"
+        },
+        "name": "Torch",
+        "quantity": 10,
+        "weight": 1,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+        "plural": "Torches"
+      },
+      {
+        "_id": "vgThH3dbWbbJDwctR",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "QBBzeZpEuEmbZqDRa",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "BmXaff2Cu7bNZwbga",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "QBBzeZpEuEmbZqDRa",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 10,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "gMY5eLa7sPbvpwimP",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "QBBzeZpEuEmbZqDRa",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "AaYPqf78Sq6S3m2Fa",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "QBBzeZpEuEmbZqDRa",
+          "collection": "Containers"
+        },
+        "name": "Rope, hempen (50 feet)",
+        "quantity": 1,
+        "weight": 10,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+        "plural": "Ropes, hempen (50 feet)"
+      },
+      {
+        "_id": "HrAoMaGSAz2SFqqGL",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "3chT8tu5kHLRPzztj",
+          "collection": "Characters"
+        },
+        "name": "Tinker’s tools",
+        "quantity": 1,
+        "weight": 10,
+        "value": 50,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+        "plural": "Tinker’s tools"
+      }
+    ],
+    "containers": [
+      {
+        "_id": "9qFbaBtEZmSZ3TX2A",
+        "name": "Coin Pouch",
+        "charId": "3chT8tu5kHLRPzztj",
+        "isCarried": true,
+        "description": "A sturdy pouch for coins",
+        "color": "n",
+        "weight": 0,
+        "value": 0
+      },
+      {
+        "_id": "QBBzeZpEuEmbZqDRa",
+        "name": "Backpack",
+        "isCarried": true,
+        "charId": "3chT8tu5kHLRPzztj",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Dungeoneer's Pack"
+      }
+    ]
+  }
+}
