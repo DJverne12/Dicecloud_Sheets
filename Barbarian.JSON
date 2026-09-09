@@ -1,0 +1,1045 @@
+{
+  "character": {
+    "_id": "AMs2D43e73ksyWHQN",
+    "alignment": "",
+    "color": "a",
+    "gender": "Basic",
+    "name": "Barbarian",
+    "owner": "4uds9Fz5vxJ5zjMwd",
+    "picture": "https://wa-cdn.nyc3.digitaloceanspaces.com/user-data/production/d2b323fa-6a97-4a28-965a-8821817ff5d4/uploads/images/23a3d4a690495c74f2ab448254d99797.webp",
+    "race": "Basic",
+    "readers": [],
+    "urlName": "Barbarian",
+    "writers": [
+      "w9LLoTf8adrCutRH7",
+      "3N7YvA3BNS7w5TvCk",
+      "jmvMnFhdhp9Y6zdim",
+      "XHqbHoBYQqmd5QYLc",
+      "qNM2CS3d8StGvCi2B",
+      "Ynhfe7Rbq2Pk3t9nz",
+      "yWJ5DCTJbM6kMzCxT",
+      "hWZJYcTgBTWfTwxtn",
+      "3QaqztMzJHCrkfCHe",
+      "GznwTYBjaLusJh5pc"
+    ],
+    "description": "",
+    "personality": "",
+    "ideals": "",
+    "bonds": "",
+    "flaws": "",
+    "backstory": "",
+    "strengthSave": {
+      "ability": "strength"
+    },
+    "dexteritySave": {
+      "ability": "dexterity"
+    },
+    "constitutionSave": {
+      "ability": "constitution"
+    },
+    "intelligenceSave": {
+      "ability": "intelligence"
+    },
+    "wisdomSave": {
+      "ability": "wisdom"
+    },
+    "charismaSave": {
+      "ability": "charisma"
+    },
+    "acrobatics": {
+      "ability": "dexterity"
+    },
+    "animalHandling": {
+      "ability": "wisdom"
+    },
+    "arcana": {
+      "ability": "intelligence"
+    },
+    "athletics": {
+      "ability": "strength"
+    },
+    "deception": {
+      "ability": "charisma"
+    },
+    "history": {
+      "ability": "intelligence"
+    },
+    "insight": {
+      "ability": "wisdom"
+    },
+    "intimidation": {
+      "ability": "charisma"
+    },
+    "investigation": {
+      "ability": "intelligence"
+    },
+    "medicine": {
+      "ability": "wisdom"
+    },
+    "nature": {
+      "ability": "intelligence"
+    },
+    "perception": {
+      "ability": "wisdom"
+    },
+    "performance": {
+      "ability": "charisma"
+    },
+    "persuasion": {
+      "ability": "charisma"
+    },
+    "religion": {
+      "ability": "intelligence"
+    },
+    "sleightOfHand": {
+      "ability": "dexterity"
+    },
+    "stealth": {
+      "ability": "dexterity"
+    },
+    "survival": {
+      "ability": "wisdom"
+    },
+    "initiative": {
+      "ability": "dexterity"
+    },
+    "dexterityArmor": {
+      "ability": "dexterity"
+    },
+    "settings": {
+      "experiencesInc": 20,
+      "useVariantEncumbrance": false,
+      "useStandardEncumbrance": true,
+      "hideSpellcasting": true,
+      "viewPermission": "whitelist",
+      "swapStatAndModifier": false,
+      "exportFeatures": true,
+      "exportAttacks": true,
+      "exportDescription": true
+    },
+    "strength": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "dexterity": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "constitution": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "intelligence": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "wisdom": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "charisma": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "hitPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "tempHP": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "experience": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "proficiencyBonus": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "speed": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "weight": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "age": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ageRate": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "armor": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "carryMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level1SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level2SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level3SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level4SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level5SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level6SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level7SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level8SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level9SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ki": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "sorceryPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rages": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "superiorityDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "expertiseDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rageDamage": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d6HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d8HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d10HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d12HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "acidMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "bludgeoningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "coldMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "fireMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "forceMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "lightningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "necroticMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "piercingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "poisonMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "psychicMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "radiantMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "slashingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "thunderMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "deathSave": {
+      "pass": 0,
+      "fail": 0,
+      "canDeathSave": true,
+      "stable": false
+    }
+  },
+  "collections": {
+    "actions": [],
+    "attacks": [
+      {
+        "_id": "TLfrCQM5nytcTNCuq",
+        "attackBonus": "strengthMod + proficiencyBonus",
+        "damage": "1d6 + {strengthMod}",
+        "details": "Thrown (range 30/120)",
+        "damageType": "piercing",
+        "name": "Javelin",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "FTnKLJ3JFzkbKgnJw",
+          "collection": "Items"
+        },
+        "color": "q",
+        "enabled": true
+      }
+    ],
+    "buffs": [],
+    "classes": [
+      {
+        "_id": "7m7LzrT46a6vYGsSJ",
+        "charId": "AMs2D43e73ksyWHQN",
+        "name": "Barbarian",
+        "level": 1,
+        "createdAt": "2022-01-08T14:32:08.060Z",
+        "color": "a"
+      }
+    ],
+    "conditions": [],
+    "customBuffs": [],
+    "effects": [
+      {
+        "_id": "zR8T9CTR36aLXChpp",
+        "charId": "AMs2D43e73ksyWHQN",
+        "name": "Constitution modifier for each level",
+        "stat": "hitPoints",
+        "operation": "add",
+        "calculation": "level * constitutionMod",
+        "parent": {
+          "id": "AMs2D43e73ksyWHQN",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "QyXQokkbDrDaKkL8T",
+        "charId": "AMs2D43e73ksyWHQN",
+        "name": "Proficiency bonus by level",
+        "stat": "proficiencyBonus",
+        "operation": "add",
+        "calculation": "floor(level / 4 + 1.75)",
+        "parent": {
+          "id": "AMs2D43e73ksyWHQN",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "kpmMXtcQxRy9esEKy",
+        "charId": "AMs2D43e73ksyWHQN",
+        "name": "Dexterity Armor Bonus",
+        "stat": "armor",
+        "operation": "add",
+        "calculation": "dexterityArmor",
+        "parent": {
+          "id": "AMs2D43e73ksyWHQN",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "mL77TKAntsy4hdtfo",
+        "charId": "AMs2D43e73ksyWHQN",
+        "name": "Natural Armor",
+        "stat": "armor",
+        "operation": "base",
+        "value": 10,
+        "parent": {
+          "id": "AMs2D43e73ksyWHQN",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "7cgo57nmKeiGyMGzo",
+        "charId": "AMs2D43e73ksyWHQN",
+        "name": "Natural Carrying Capacity",
+        "stat": "carryMultiplier",
+        "operation": "base",
+        "value": 1,
+        "parent": {
+          "id": "AMs2D43e73ksyWHQN",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "psmYW9azoudwHoW3i",
+        "stat": "strength",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "REaJKABk67G3qkh6T",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "W2pTTgx75GkDB2mzN",
+        "stat": "dexterity",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "REaJKABk67G3qkh6T",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "9LPYLBxQWhCwanRCa",
+        "stat": "constitution",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "REaJKABk67G3qkh6T",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "CpHvWAMs6KqFQbRa7",
+        "stat": "intelligence",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "REaJKABk67G3qkh6T",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "4CwoEz7H6s38C6JxG",
+        "stat": "wisdom",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "REaJKABk67G3qkh6T",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "m7X2yuMTQeMLt4wj4",
+        "stat": "charisma",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "REaJKABk67G3qkh6T",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "5aChsmgv7a9r8WtCx",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "rages",
+        "calculation": "if (BarbarianLevel == 20,0, if (BarbarianLevel > 0, 2 + min(floor(BarbarianLevel/3),1) + min(floor(BarbarianLevel/6),1) + min(floor(BarbarianLevel/12),1) + min(floor(BarbarianLevel/17),1), 0))"
+      },
+      {
+        "_id": "rmenJwHH6eWuXDiQW",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "rageDamage",
+        "calculation": "2 + min(floor(BarbarianLevel/9),1)+ min(floor(BarbarianLevel/16),1)"
+      },
+      {
+        "_id": "bzW6eSX48JneQoH9e",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "hitPoints",
+        "calculation": "12  +(max(BarbarianLevel - 1, 0) * 7)"
+      },
+      {
+        "_id": "cgE4bhKNnYsXNmLzT",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "operation": "add",
+        "enabled": true,
+        "stat": "d12HitDice",
+        "calculation": "BarbarianLevel"
+      },
+      {
+        "_id": "kK4ByBmorRznhhd4g",
+        "name": "Rage",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "cYYmMNZtGgKCbbjPs",
+          "collection": "Features"
+        },
+        "operation": "advantage",
+        "enabled": false,
+        "stat": "strengthSave"
+      },
+      {
+        "_id": "NpezQgBcwLiAAaMbh",
+        "name": "Rage",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "cYYmMNZtGgKCbbjPs",
+          "collection": "Features"
+        },
+        "operation": "advantage",
+        "enabled": false,
+        "stat": "athletics"
+      },
+      {
+        "_id": "GH5eAqtoGeBbhDMFQ",
+        "name": "Rage",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "cYYmMNZtGgKCbbjPs",
+          "collection": "Features"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "bludgeoningMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "jBrRYpkg998FTrsJb",
+        "name": "Rage",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "cYYmMNZtGgKCbbjPs",
+          "collection": "Features"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "piercingMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "DhTh4jZbh84hK545R",
+        "name": "Rage",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "cYYmMNZtGgKCbbjPs",
+          "collection": "Features"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "slashingMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "txZKMf5CiAxaua3oX",
+        "name": "Unarmored Defense",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "k89AT2r88ppwXPevX",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "armor",
+        "calculation": "10 + constitutionMod"
+      }
+    ],
+    "experience": [],
+    "features": [
+      {
+        "_id": "REaJKABk67G3qkh6T",
+        "name": "Base Ability Scores",
+        "charId": "AMs2D43e73ksyWHQN",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "q"
+      },
+      {
+        "_id": "cYYmMNZtGgKCbbjPs",
+        "name": "Rage",
+        "charId": "AMs2D43e73ksyWHQN",
+        "enabled": false,
+        "alwaysEnabled": false,
+        "used": 0,
+        "reset": "manual",
+        "color": "a",
+        "description": "You can imbue yourself with a primal power called **Rage**, a force that grants you extraordinary might and resilience. You can enter it as a **Bonus Action** if you aren't wearing **Heavy armor**.\n\n---\n\nYou can enter your **Rage** the number of times shown for your Barbarian level in the **Rages column** of the Barbarian Features table. You regain **one** expended use when you finish a **Short Rest**, and you regain **all** expended uses when you finish a **Long Rest**.\n\nWhile active, your Rage follows the rules below.\n\n***Damage Resistance.*** You have Resistance to **Bludgeoning**, **Piercing**, and **Slashing** damage.\n\n***Rage Damage.*** When you make an attack using **Strength**—with either a weapon or an Unarmed Strike—and deal damage to the target, you gain a **bonus** to the damage that increases as you gain levels as a Barbarian: **{2 + min(floor(BarbarianLevel/9),1)+ min(floor(BarbarianLevel/16),1)}**\n\n***Strength Advantage.*** You have **Advantage** on **Strength checks** and **Strength saving throws**.\n\n***No Concentration or Spells.*** You can't maintain **Concentration**, and you can't cast spells.\n\n***Duration.*** The Rage lasts until the **end** of your **next turn**, and it ends early if you don **Heavy armor** or have the **Incapacitated** condition. If your **Rage** is still active on your next turn, you can extend the Rage for another round by doing one of the following:\n\n- Make an **attack** roll against an enemy.\n- Force an enemy to make a **saving throw**.\n- Take a **Bonus Action** to extend your **Rage**.\n\nEach time the **Rage** is extended, it lasts until the end of your next turn. You can maintain a Rage for up to **10 minutes**.",
+        "uses": "rages"
+      },
+      {
+        "_id": "k89AT2r88ppwXPevX",
+        "name": "Unarmored Defense",
+        "charId": "AMs2D43e73ksyWHQN",
+        "enabled": true,
+        "alwaysEnabled": false,
+        "used": 0,
+        "reset": "manual",
+        "color": "a",
+        "description": "While you are **not** wearing any armor, your **Armor Class** equals 10 + your Dexterity modifier + your Constitution modifier: (**{10+dexterityMod+constitutionMod}**). You **can** use a **shield** and still gain this benefit."
+      },
+      {
+        "_id": "LrZ2BK6XkTJBJd3iH",
+        "name": "Weapon Mastery",
+        "charId": "AMs2D43e73ksyWHQN",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "a",
+        "description": "Your training with weapons allows you to use the mastery properties of two kinds of **Simple** or **Martial Melee** weapons of your choice, such as **Greataxes** and **Handaxes**. Whenever you finish a **Long Rest**, you can practice weapon drills and change one of those weapon choices.\n\n- \n- \n\n---\nWhenever you finish a **Long Rest**, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of **Halberds** and **Flails**."
+      }
+    ],
+    "notes": [
+      {
+        "_id": "f3w9YSZHkx2u3y7tr",
+        "name": "Things you need to choose",
+        "charId": "AMs2D43e73ksyWHQN",
+        "color": "a",
+        "description": "<h3>Proficiencies</h3>\n2 Skills: Animal Handling, Athletics, Intimidation, Nature, Perception, and Survival.\n<h3>Starting equipment</h3>\n- a greataxe or any martial melee weapon  \n- two handaxes or any simple weapon\n\nOr remove all other equipment in inventory and add 75 gp."
+      }
+    ],
+    "proficiencies": [
+      {
+        "_id": "j5Z6yGj7yCjT4aCXw",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Light Armor"
+      },
+      {
+        "_id": "QLsJHx3k7xWPiYEP8",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Medium Armor"
+      },
+      {
+        "_id": "quM9xbMHGdky9h5Nb",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Shields"
+      },
+      {
+        "_id": "PiPn5ZnLj2h4GwcgL",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Simple Weapons"
+      },
+      {
+        "_id": "F6Soa5MxreaXLXtrP",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Martial Weapons"
+      },
+      {
+        "_id": "SqnjukGgBdu5hCgg8",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "strengthSave"
+      },
+      {
+        "_id": "kMwMnHFnyrcnC5oMs",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "constitutionSave"
+      },
+      {
+        "_id": "oa4NZj9KGorjzDDNJ",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "LRDqcuefn25BF6Zsn",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "7m7LzrT46a6vYGsSJ",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      }
+    ],
+    "spellLists": [],
+    "spells": [],
+    "temporaryHitPoints": [],
+    "items": [
+      {
+        "_id": "r32nzkCFXH5CMSRtt",
+        "name": "Gold piece",
+        "plural": "Gold pieces",
+        "charId": "AMs2D43e73ksyWHQN",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 1,
+        "color": "n",
+        "parent": {
+          "id": "HcRtZcLCmKt6nbqyN",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "xRkGQSFuxpJBDJETf",
+        "name": "Silver piece",
+        "plural": "Silver pieces",
+        "charId": "AMs2D43e73ksyWHQN",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.1,
+        "color": "q",
+        "parent": {
+          "id": "HcRtZcLCmKt6nbqyN",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "NrZZgWWubWxQB5G3P",
+        "name": "Copper piece",
+        "plural": "Copper pieces",
+        "charId": "AMs2D43e73ksyWHQN",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.01,
+        "color": "s",
+        "parent": {
+          "id": "HcRtZcLCmKt6nbqyN",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "FTnKLJ3JFzkbKgnJw",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "AMs2D43e73ksyWHQN",
+          "collection": "Characters"
+        },
+        "name": "Javelin",
+        "quantity": 4,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": true,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "a",
+        "plural": "Javelins"
+      },
+      {
+        "_id": "LcBaHZTHcqogExLjm",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "d9DT2iQFCMEk52xDP",
+          "collection": "Containers"
+        },
+        "name": "Bedroll",
+        "quantity": 1,
+        "weight": 7,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n",
+        "plural": "Bedrolls"
+      },
+      {
+        "_id": "D9x4xtJbzgRMAhih6",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "d9DT2iQFCMEk52xDP",
+          "collection": "Containers"
+        },
+        "name": "Mess kit",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl.",
+        "plural": "Mess kits"
+      },
+      {
+        "_id": "6xGNGYzrYGR64Minq",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "d9DT2iQFCMEk52xDP",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "RJcGMJSdemmwWNjgZ",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "d9DT2iQFCMEk52xDP",
+          "collection": "Containers"
+        },
+        "name": "Torch",
+        "quantity": 10,
+        "weight": 1,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+        "plural": "Torches"
+      },
+      {
+        "_id": "JkQDb3mudnZwNbi7M",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "d9DT2iQFCMEk52xDP",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 10,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "zB7Wbih6j48PeoS8x",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "d9DT2iQFCMEk52xDP",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "Py7kxnqrh8GR5ADmS",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "d9DT2iQFCMEk52xDP",
+          "collection": "Containers"
+        },
+        "name": "Rope, hempen (50 feet)",
+        "quantity": 1,
+        "weight": 10,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+        "plural": "Ropes, hempen (50 feet)"
+      },
+      {
+        "_id": "6mPrjb8SKhtq32piL",
+        "charId": "AMs2D43e73ksyWHQN",
+        "parent": {
+          "id": "d9DT2iQFCMEk52xDP",
+          "collection": "Containers"
+        },
+        "name": "Oil (flask)",
+        "quantity": 2,
+        "weight": 1,
+        "value": 0.1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "Oil usually comes in a clay flask that holds 1 pint. As an action, you can splash the oil in this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. Make a ranged attack against a target creature or object, treating the oil as an improvised weapon. On a hit, the target is covered in oil. If the target takes any fire damage before the oil dries (after 1 minute), the target takes an additional 5 fire damage from the burning oil. You can also pour a flask of oil on the ground to cover a 5-foot-square area, provided that the surface is level. If lit, the oil burns for 2 rounds and deals 5 fire damage to any creature that enters the area or ends its turn in the area. A creature can take this damage only once per turn.",
+        "plural": "Oil (flasks)"
+      }
+    ],
+    "containers": [
+      {
+        "_id": "HcRtZcLCmKt6nbqyN",
+        "name": "Coin Pouch",
+        "charId": "AMs2D43e73ksyWHQN",
+        "isCarried": true,
+        "description": "A sturdy pouch for coins",
+        "color": "n",
+        "weight": 0,
+        "value": 0
+      },
+      {
+        "_id": "d9DT2iQFCMEk52xDP",
+        "name": "Backpack",
+        "isCarried": true,
+        "charId": "AMs2D43e73ksyWHQN",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Explorer's Pack"
+      }
+    ]
+  }
+}
