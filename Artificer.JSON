@@ -455,7 +455,7 @@
       },
       {
         "_id": "AZhasJYLpckGeYTi6",
-        "attackBonus": "Con save",
+        "attackBonus": "Con save DC",
         "details": "range 10 feet",
         "damage": "{floor((Level+1)/6)+1}d12",
         "damageType": "poison",
@@ -542,6 +542,35 @@
         "color": "q",
         "enabled": false,
         "details": "15-foot Cone"
+      },
+      {
+        "_id": "p6HrzpznbRXhbHFxm",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "B9NTmurGksG4cZMrx",
+          "collection": "Spells"
+        },
+        "attackBonus": "Con save DC",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "thunder",
+        "name": "Thunderclap",
+        "color": "q",
+        "enabled": false
+      },
+      {
+        "_id": "4pJTnhQoL63kjx8xz",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "Y9XmevBWFAgAcJQJN",
+          "collection": "Spells"
+        },
+        "attackBonus": "attackBonus",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "piercing",
+        "name": "Thorn Whip",
+        "color": "q",
+        "enabled": false,
+        "details": "you can pull it up to 10 feet closer to you."
       }
     ],
     "buffs": [],
@@ -629,7 +658,7 @@
         "lifeTime": {
           "total": 0
         },
-        "description": "You touch a creature. The target’s speed increases by **10 feet** until the spell ends.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st."
+        "description": "You touch a creature. The target’s speed increases by **10 feet** until the spell ends.\n\n***Using a Higher-Level Spell Slot.*** You can target **one additional** creature for each spell slot level above 1."
       },
       {
         "_id": "L8LB4rv3YNYTQug9n",
@@ -1075,6 +1104,18 @@
         "enabled": false,
         "stat": "speed",
         "value": 2
+      },
+      {
+        "_id": "YjaL4ZGPYspxQdqDe",
+        "charId": "3chT8tu5kHLRPzztj",
+        "parent": {
+          "id": "dv7dawMX4sMx7qhao",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "speed",
+        "value": 10
       }
     ],
     "experience": [],
@@ -1342,7 +1383,7 @@
       {
         "_id": "Fpj3K2QWukxnwaXHi",
         "castingTime": "action",
-        "description": "A creature you touch regains a number of **Hit Points** equal to **2d8** plus your spellcasting ability modifier.\n\n***Using a Higher-Level Spell Slot.*** The healing increases by **2d8** for each spell slot level above 1.",
+        "description": "A creature you touch regains a number of **Hit Points** equal to **2d8** plus your **spellcasting ability modifier**.\n\n***Using a Higher-Level Spell Slot.*** The healing increases by **2d8** for each spell slot level above 1.",
         "duration": "Instantaneous",
         "level": 1,
         "range": "Touch",
@@ -1388,7 +1429,7 @@
       {
         "_id": "nW9DADnuTAcMqsztN",
         "castingTime": "action",
-        "description": "You make yourself—including your clothing, armor, weapons, and other belongings on your person—look different until the spell ends. You can seem **1 foot shorter or taller** and can appear **heavier** or **lighter**. You must adopt a form that has the same basic arrangement of limbs as you have. Otherwise, the extent of the illusion is up to you.\n\nThe changes wrought by this spell fail to hold up to physical inspection. For example, if you use this spell to add a hat to your outfit, objects pass through the hat, and anyone who touches it would feel nothing.\n\nTo discern that you are disguised, a creature must take the **Study** action to inspect your appearance and succeed on an **Intelligence (Investigation)** check against your spell save **{DC}**.",
+        "description": "You make yourself—including your **clothing**, **armor**, **weapons**, and other belongings on your person—look different until the spell ends. You can seem **1 foot shorter or taller** and can appear **heavier** or **lighter**. You must adopt a form that has the same basic arrangement of limbs as you have. Otherwise, the extent of the illusion is up to you.\n\nThe changes wrought by this spell fail to hold up to physical inspection. For example, if you use this spell to add a hat to your outfit, objects pass through the hat, and anyone who touches it would feel nothing.\n\nTo discern that you are disguised, a creature must take the **Study** action to inspect your appearance and succeed on an **Intelligence (Investigation)** check against your spell save **{DC}**.",
         "duration": "1 hour",
         "level": 1,
         "range": "Self",
@@ -1529,7 +1570,7 @@
       {
         "_id": "hmfdpgTSXeyuFoNsh",
         "castingTime": "1 minute",
-        "description": "You touch an object throughout the spell's casting. If the object is a magic item or some other magical object, you learn its properties and how to use them, whether it requires **Attunement**, and how many **charges** it has, if any. You learn whether any ongoing spells are affecting the item and what they are. If the item was created by a spell, you learn that spell's name.\n\nIf you instead touch a creature throughout the casting, you learn which ongoing spells, if any, are currently affecting it.",
+        "description": "You touch an object throughout the spell's casting. If the object is a **magic item** or some other magical object, you learn its **properties** and **how to use them**, whether it requires **Attunement**, and how many **charges** it has, if any. You learn whether any ongoing spells are affecting the item and what they are. If the item was **created** by a **spell**, you learn that **spell's name**.\n\nIf you instead touch a **creature** throughout the casting, you learn which **ongoing spells**, if any, are currently affecting it.",
         "duration": "Instantaneous",
         "level": 1,
         "range": "Touch",
@@ -1577,7 +1618,7 @@
       {
         "_id": "2MkEDfsHgpHqTh22y",
         "castingTime": "action",
-        "description": "You touch a creature. The target’s speed increases by **10 feet** until the spell ends.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 2nd level or higher, you can target **one additional** creature for each slot level above 1st.",
+        "description": "You touch a creature. The target’s speed increases by **10 feet** until the spell ends.\n\n***Using a Higher-Level Spell Slot.*** You can target **one additional** creature for each spell slot level above 1.",
         "duration": "1 hour",
         "level": 1,
         "range": "Touch",
@@ -1885,7 +1926,7 @@
       {
         "_id": "M85T4DL9hrbT68MBN",
         "castingTime": "action",
-        "description": "For the duration, the spell enlarges or reduces a creature or an object you can see within range (see the chosen effect below). A targeted object must be neither worn nor carried. If the target is an unwilling creature, it can make a Constitution saving throw. On a successful save, the spell has no effect.\n\nEverything that a targeted creature is wearing and carrying changes size with it. Any item it drops returns to normal size at once. A thrown weapon or piece of ammunition returns to normal size immediately after it hits or misses a target.\n\n***Enlarge.*** The target's size increases by one category—from Medium to Large, for example. The target also has **Advantage** on **Strength checks** and **Strength saving throws**. The target's attacks with its enlarged weapons or **Unarmed Strikes** deal an extra **1d4** damage on a hit.\n\n***Reduce.*** The target's size decreases by one category—from **Medium** to **Small**, for example. The target also has **Disadvantage** on **Strength checks** and **Strength saving throws**. The target's attacks with its reduced weapons or **Unarmed Strikes** deal **1d4 less damage** on a hit (this can't reduce the damage below 1).",
+        "description": "For the duration, the spell enlarges or reduces a creature or an object you can see within range (see the chosen effect below). A targeted object must be neither worn nor carried. If the target is an unwilling creature, it can make a **Constitution saving** throw. On a successful save, the spell has no effect.\n\nEverything that a targeted creature is wearing and carrying changes size with it. Any item it drops returns to normal size at once. A thrown weapon or piece of ammunition returns to normal size immediately after it hits or misses a target.\n\n***Enlarge.*** The target's size increases by one category—from Medium to Large, for example. The target also has **Advantage** on **Strength checks** and **Strength saving throws**. The target's attacks with its enlarged weapons or **Unarmed Strikes** deal an extra **1d4** damage on a hit.\n\n***Reduce.*** The target's size decreases by one category—from **Medium** to **Small**, for example. The target also has **Disadvantage** on **Strength checks** and **Strength saving throws**. The target's attacks with its reduced weapons or **Unarmed Strikes** deal **1d4 less damage** on a hit (this can't reduce the damage below 1).",
         "duration": "Concentration, up to 1 minute",
         "level": 2,
         "range": "30 feet",
@@ -1933,7 +1974,7 @@
       {
         "_id": "cpxoKzRihRyGXGY7g",
         "castingTime": "action",
-        "description": "A creature you touch has the ***Invisible*** condition until the spell ends. The spell ends early immediately after the target makes an ***attack rol***l, ***deals damage***, or ***casts a spell***.\n\n***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 2.",
+        "description": "A creature you touch has the **Invisible** condition until the spell ends. The spell ends early immediately after the target makes an **attack roll**, **deals damage**, or **casts a spell**.\n\n***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 2.",
         "duration": "Concentration, up to 1 hour",
         "level": 2,
         "range": "Touch",
@@ -1979,7 +2020,7 @@
       },
       {
         "_id": "AbxGg5zwFN8oDfRCb",
-        "castingTime": "action",
+        "castingTime": "bonus action",
         "description": "You touch a creature and can end either one **disease** or one condition afflicting it. The condition can be **blinded**, **deafened**, **paralyzed**, or **poisoned**.",
         "duration": "Instantaneous",
         "level": 2,
@@ -2027,7 +2068,7 @@
       {
         "_id": "W55f3SW4LjPTZ5FiH",
         "castingTime": "1 minute",
-        "description": "You **implant** a **message** within an object in range—a message that is uttered when a trigger condition is met. Choose an **object** that you can see and that isn't being worn or carried by another creature. Then speak the message, which must be **25 words** or fewer, though it can be delivered over as long as **10 minutes**. Finally, determine the circumstance that will trigger the spell to deliver your message.\n\nWhen that trigger occurs, a magical mouth appears on the object and recites the message in your voice and at the same volume you spoke. If the object you chose has a mouth or something that looks like a mouth (for example, the mouth of a statue), the magical mouth appears there, so the words appear to come from the object's mouth. When you cast this spell, you can have the spell end after it delivers its message, or it can remain and repeat its message whenever the trigger occurs.\n\nThe trigger can be as general or as detailed as you like, though it must be based on visual or audible conditions that occur within 30 feet of the object. For example, you could instruct the mouth to speak when any creature moves within 30 feet of the object or when a silver bell rings within **30 feet** of it.",
+        "description": "You **implant** a **message** within an object in range—a message that is uttered when a trigger condition is met. Choose an **object** that you can see and that isn't being worn or carried by another creature. Then speak the message, which must be **25 words** or fewer, though it can be delivered over as long as **10 minutes**. Finally, determine the circumstance that will trigger the spell to deliver your message.\n\nWhen that trigger occurs, a magical mouth appears on the object and recites the message in your voice and at the same volume you spoke. If the object you chose has a mouth or something that looks like a mouth (for example, the mouth of a statue), the magical mouth appears there, so the words appear to come from the object's mouth. When you cast this spell, you can have the spell end after it delivers its message, or it can remain and repeat its message whenever the trigger occurs.\n\nThe trigger can be as general or as detailed as you like, though it must be based on visual or audible conditions that occur within **30 feet** of the object. For example, you could instruct the mouth to speak when any creature moves within **30 feet** of the object or when a silver bell rings within **30 feet** of it.",
         "duration": "Until dispelled",
         "level": 2,
         "range": "30 feet",
@@ -2894,7 +2935,7 @@
         "school": "Conjuration",
         "color": "k",
         "range": "90 feet",
-        "description": "You call forth the spirit of a construct. It manifests in an unoccupied space that you can see within range. This corporeal form uses the Construct Spirit stat block. When you cast the spell, choose a material: Clay, Metal, or Stone. The creature resembles a golem or a modron (your choice) made of the chosen material, which determines certain traits in its stat block. The creature disappears when it drops to 0 hit points or when the spell ends.\n\nThe creature is an ally to you and your companions. In combat, the creature shares your initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its move to avoid danger.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 4th level or higher, use the higher level wherever the spell's level appears in the stat block."
+        "description": "You call forth the spirit of a construct. It manifests in an unoccupied space that you can see within range. This corporeal form uses the **<font color=\"blue\">[Construct Spirit](https://5e.tools/spells.html#summon%20construct_xphb)</font>** stat block. When you cast the spell, choose a material: **Clay**, **Metal**, or **Stone**. The creature resembles a **golem** or a **modron** (your choice) made of the chosen material, which determines certain traits in its stat block. The creature disappears when it drops to 0 hit points or when the spell ends.\n\nThe creature is an **ally** to you and your companions. In combat, the creature **shares** your **initiative count**, but it takes its **turn** **immediately after yours**. It obeys your **verbal commands** (**no action** required by you). If you don't issue any, it takes the **Dodge action** and uses its move to avoid danger.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 4th level or higher, use the higher level wherever the spell's level appears in the stat block."
       },
       {
         "_id": "3xjxkYtB9KsceHtwc",
@@ -3065,7 +3106,7 @@
       {
         "_id": "DhNwabZpdNebmQyd4",
         "castingTime": "1 minute",
-        "description": "This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin. As long as the break or tear is no larger than 1 foot in any dimension, you mend it, leaving no trace of the former damage.\n\nThis spell can physically repair a magic item, but it can't restore magic to such an object.",
+        "description": "This spell **repairs** a **single** break or tear in an **object** you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin. **As long** as the **break** or **tear** is no larger than **1 foot** in **any** dimension, you **mend it**, leaving **no trace** of the former **damage**.\n\nThis spell can **physically repair** a **magic item**, **but** it **can't restore magic** to such an object.",
         "duration": "Instantaneous",
         "level": 0,
         "range": "Touch",
@@ -3481,7 +3522,7 @@
           "collection": "SpellLists"
         },
         "prepared": "unprepared",
-        "color": "h"
+        "color": "f"
       },
       {
         "_id": "T7xL7g4Bx85KtCKCH",
@@ -3578,7 +3619,7 @@
       {
         "_id": "NYffp77MrrhgmQs2G",
         "castingTime": "action",
-        "description": "You point toward a creature within range and whisper a message. The target (and only the target) hears the message and can reply in a whisper that only you can hear.\n\nYou can cast this spell through solid objects if you are familiar with the target and know it is beyond the barrier. Magical silence; 1 foot of stone, metal, or wood; or a thin sheet of lead blocks the spell.",
+        "description": "You **point** toward a creature within range and **whisper** a message. The target (and **only the target**) **hears** the message and **can** reply in a **whisper** that **only you can hear**.\n\nYou can cast this spell **through solid** objects **if** you are **familiar** with the target and know it is beyond the barrier. **Magical silence**; 1 foot of stone, metal, or wood; or a thin sheet of lead **blocks** the spell.",
         "duration": "1 round",
         "level": 0,
         "range": "120 feet",

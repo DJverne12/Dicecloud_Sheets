@@ -1,0 +1,1593 @@
+{
+  "character": {
+    "_id": "Dvzmb4cQFEsgRSqrr",
+    "alignment": "",
+    "color": "r",
+    "gender": "Basic",
+    "name": "Rogue",
+    "owner": "4uds9Fz5vxJ5zjMwd",
+    "picture": "https://wa-cdn.nyc3.digitaloceanspaces.com/user-data/production/d2b323fa-6a97-4a28-965a-8821817ff5d4/uploads/images/67c586bbfc2cc896320c3abfa676e603.webp",
+    "race": "Basic",
+    "readers": [],
+    "urlName": "Rogue",
+    "writers": [
+      "w9LLoTf8adrCutRH7",
+      "3N7YvA3BNS7w5TvCk",
+      "jmvMnFhdhp9Y6zdim",
+      "XHqbHoBYQqmd5QYLc",
+      "qNM2CS3d8StGvCi2B",
+      "Ynhfe7Rbq2Pk3t9nz",
+      "yWJ5DCTJbM6kMzCxT",
+      "hWZJYcTgBTWfTwxtn",
+      "ANpzwjqRmGoMuhztv",
+      "3QaqztMzJHCrkfCHe",
+      "GznwTYBjaLusJh5pc"
+    ],
+    "description": "",
+    "personality": "",
+    "ideals": "",
+    "bonds": "",
+    "flaws": "",
+    "backstory": "",
+    "strengthSave": {
+      "ability": "strength"
+    },
+    "dexteritySave": {
+      "ability": "dexterity"
+    },
+    "constitutionSave": {
+      "ability": "constitution"
+    },
+    "intelligenceSave": {
+      "ability": "intelligence"
+    },
+    "wisdomSave": {
+      "ability": "wisdom"
+    },
+    "charismaSave": {
+      "ability": "charisma"
+    },
+    "acrobatics": {
+      "ability": "dexterity"
+    },
+    "animalHandling": {
+      "ability": "wisdom"
+    },
+    "arcana": {
+      "ability": "intelligence"
+    },
+    "athletics": {
+      "ability": "strength"
+    },
+    "deception": {
+      "ability": "charisma"
+    },
+    "history": {
+      "ability": "intelligence"
+    },
+    "insight": {
+      "ability": "wisdom"
+    },
+    "intimidation": {
+      "ability": "charisma"
+    },
+    "investigation": {
+      "ability": "intelligence"
+    },
+    "medicine": {
+      "ability": "wisdom"
+    },
+    "nature": {
+      "ability": "intelligence"
+    },
+    "perception": {
+      "ability": "wisdom"
+    },
+    "performance": {
+      "ability": "charisma"
+    },
+    "persuasion": {
+      "ability": "charisma"
+    },
+    "religion": {
+      "ability": "intelligence"
+    },
+    "sleightOfHand": {
+      "ability": "dexterity"
+    },
+    "stealth": {
+      "ability": "dexterity"
+    },
+    "survival": {
+      "ability": "wisdom"
+    },
+    "initiative": {
+      "ability": "dexterity"
+    },
+    "dexterityArmor": {
+      "ability": "dexterity"
+    },
+    "settings": {
+      "experiencesInc": 20,
+      "useVariantEncumbrance": false,
+      "useStandardEncumbrance": true,
+      "hideSpellcasting": true,
+      "viewPermission": "whitelist",
+      "swapStatAndModifier": false,
+      "exportFeatures": true,
+      "exportAttacks": true,
+      "exportDescription": true
+    },
+    "strength": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "dexterity": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "constitution": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "intelligence": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "wisdom": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "charisma": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "hitPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "tempHP": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "experience": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "proficiencyBonus": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "speed": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "weight": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "age": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ageRate": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "armor": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "carryMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level1SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level2SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level3SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level4SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level5SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level6SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level7SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level8SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level9SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ki": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "sorceryPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rages": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "superiorityDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "expertiseDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rageDamage": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d6HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d8HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d10HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d12HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "acidMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "bludgeoningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "coldMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "fireMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "forceMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "lightningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "necroticMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "piercingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "poisonMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "psychicMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "radiantMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "slashingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "thunderMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "deathSave": {
+      "pass": 0,
+      "fail": 0,
+      "canDeathSave": true,
+      "stable": false
+    }
+  },
+  "collections": {
+    "actions": [],
+    "attacks": [
+      {
+        "_id": "db5wbZbRRdDR9cpNk",
+        "attackBonus": "max(strengthMod, dexterityMod) + proficiencyBonus",
+        "damage": "1d4 + {max(strengthMod, dexterityMod)}",
+        "details": "Finesse, light, thrown (range 20/60)",
+        "damageType": "piercing",
+        "name": "Dagger",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "3Ryt444pdaJKsn9iu",
+          "collection": "Items"
+        },
+        "color": "q",
+        "enabled": false
+      },
+      {
+        "_id": "fTJDj4MppR6JFaiby",
+        "attackBonus": "max(strengthMod, dexterityMod) + proficiencyBonus",
+        "damage": "1d4 + {max(strengthMod, dexterityMod)}",
+        "details": "Finesse, light, thrown (range 20/60)",
+        "damageType": "piercing",
+        "name": "Dagger",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "cf9rdB3hethWKvKJx",
+          "collection": "Items"
+        },
+        "color": "q",
+        "enabled": false
+      }
+    ],
+    "buffs": [],
+    "classes": [
+      {
+        "_id": "8vY9ew7Gprg2joyx8",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "name": "Rogue",
+        "level": 1,
+        "createdAt": "2022-01-22T11:32:11.804Z",
+        "color": "r"
+      }
+    ],
+    "conditions": [],
+    "customBuffs": [],
+    "effects": [
+      {
+        "_id": "FEJh4XQZbqq6TzKPi",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "name": "Constitution modifier for each level",
+        "stat": "hitPoints",
+        "operation": "add",
+        "calculation": "level * constitutionMod",
+        "parent": {
+          "id": "Dvzmb4cQFEsgRSqrr",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "aMGeuKD4ChGNDFPvo",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "name": "Proficiency bonus by level",
+        "stat": "proficiencyBonus",
+        "operation": "add",
+        "calculation": "floor(level / 4 + 1.75)",
+        "parent": {
+          "id": "Dvzmb4cQFEsgRSqrr",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "MbcB7iXsFebh3CWMW",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "name": "Dexterity Armor Bonus",
+        "stat": "armor",
+        "operation": "add",
+        "calculation": "dexterityArmor",
+        "parent": {
+          "id": "Dvzmb4cQFEsgRSqrr",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "QTmqKhuAqyEmnkg6v",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "name": "Natural Armor",
+        "stat": "armor",
+        "operation": "base",
+        "value": 10,
+        "parent": {
+          "id": "Dvzmb4cQFEsgRSqrr",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "sZTNufmcvBQ4caPBt",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "name": "Natural Carrying Capacity",
+        "stat": "carryMultiplier",
+        "operation": "base",
+        "value": 1,
+        "parent": {
+          "id": "Dvzmb4cQFEsgRSqrr",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "fSqZr27RgRhBvhHfy",
+        "stat": "strength",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "zhbJ6zxu4bE7Xa8Wt",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "2mNpxmu6xvFosDsFC",
+        "stat": "dexterity",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "zhbJ6zxu4bE7Xa8Wt",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "Qnq76J5FxkyJksuSQ",
+        "stat": "constitution",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "zhbJ6zxu4bE7Xa8Wt",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "EBB7ZCofqL9FATbjq",
+        "stat": "intelligence",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "zhbJ6zxu4bE7Xa8Wt",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "Qd8SoY5Ltx7nfBw9e",
+        "stat": "wisdom",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "zhbJ6zxu4bE7Xa8Wt",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "ext4TKJ2nrNeRE5Qb",
+        "stat": "charisma",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "zhbJ6zxu4bE7Xa8Wt",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "nhtTpwawyYKBN7y8A",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "hitPoints",
+        "calculation": "8 + (max(RogueLevel - 1, 0) * 5)"
+      },
+      {
+        "_id": "AnBzC7jB9LjNNyuRZ",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "operation": "add",
+        "enabled": true,
+        "stat": "d8HitDice",
+        "calculation": "RogueLevel"
+      },
+      {
+        "_id": "XdmHwCLkY6X2MBhEf",
+        "operation": "base",
+        "value": 11,
+        "stat": "armor",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "ntkFPoC8DQ6yrYN93",
+          "collection": "Items"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "9H9dG4bxBfvcGrExu",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Dvzmb4cQFEsgRSqrr",
+          "collection": "Characters",
+          "group": "racial"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "speed"
+      }
+    ],
+    "experience": [],
+    "features": [
+      {
+        "_id": "zhbJ6zxu4bE7Xa8Wt",
+        "name": "Base Ability Scores",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "q"
+      },
+      {
+        "_id": "F5GiJYQh2S82kX7GD",
+        "name": "Expertise",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "r",
+        "description": "You gain **Expertise** in **two** of your **skill proficiencies** of your choice.\n\n---\nAt 6th level, you can choose two more of your proficiencies (in skills or with thieves' tools) to gain this benefit."
+      },
+      {
+        "_id": "RsZjkfS6s7aMd4752",
+        "name": "Sneak Attack",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "r",
+        "description": "Extra Damage: **{ceil(RogueLevel/2)}d6**  \n\nYou know how to strike subtly and exploit a foe's distraction. **Once per turn**, you can deal an extra **{ceil(RogueLevel/2)}d6** damage to one creature you hit with an attack roll if you have **Advantage** on the roll and the attack uses a **Finesse** or a **Ranged weapon**. The extra damage's type is the same as the weapon's type.\n\nYou don't need **Advantage** on the **attack roll** if at least **one** of your **allies** is within **5 feet** of the target, the ally doesn't have the Incapacitated condition, and you don't have **Disadvantage** on the attack roll.\n\n---\n\nThe extra damage increases as you gain Rogue levels, as shown in the Sneak Attack column of the Rogue Features table."
+      },
+      {
+        "_id": "wtyhbMrFSLZc57BfE",
+        "name": "Thieves' Cant",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "r",
+        "description": "You picked up various languages in the communities where you plied your roguish talents. You know **Thieves' Cant** and one other language of your choice, which you choose from the language tables in chapter 2."
+      },
+      {
+        "_id": "YrfhSeuYYp3oGe2XL",
+        "name": "Weapon Mastery",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "r",
+        "description": "Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have **proficiency**, such as **Daggers** and **Shortbows**.\n\n- Weapon 1;\n- Weapon 2;\n\n---\n\nWhenever you finish a **Long Rest**, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of **Scimitars** and **Shortswords**."
+      }
+    ],
+    "notes": [
+      {
+        "_id": "7jTD2NufQDArX5qHC",
+        "name": "Things you need to choose",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "color": "r",
+        "description": "<h3>Proficiencies</h3>\n4 Skills: Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Performance, Persuasion, Sleight of Hand, and Stealth.\n<h3>Starting equipment</h3>\n- a rapier, shortsword or a Scimitar\n- a shortbow and quiver of 20 arrows or a shortsword\n- a burglar's pack, a dungeoneer's pack, or an explorer's pack\n\nOr remove all other equipment in inventory and add 100 GP"
+      }
+    ],
+    "proficiencies": [
+      {
+        "_id": "7m9hf9YSyFKnb3e6A",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Light Armor"
+      },
+      {
+        "_id": "EvdpRadwX3oc8XyXW",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Simple Weapons"
+      },
+      {
+        "_id": "6hEgmdoGRGNNQQasp",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Martial weapons that have the Finesse or Light property"
+      },
+      {
+        "_id": "K5Ad7fGFpPKZtwNkk",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Longswords",
+        "removed": true,
+        "removedAt": "2026-09-11T21:20:25.001Z",
+        "removedBy": "4uds9Fz5vxJ5zjMwd"
+      },
+      {
+        "_id": "fbNvGRxurNGJuMS92",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Rapiers",
+        "removed": true,
+        "removedAt": "2026-09-11T21:20:25.486Z",
+        "removedBy": "4uds9Fz5vxJ5zjMwd"
+      },
+      {
+        "_id": "KkkEN2kQfGa4h7uvW",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Scimitar",
+        "removed": true,
+        "removedAt": "2026-09-11T21:20:25.928Z",
+        "removedBy": "4uds9Fz5vxJ5zjMwd"
+      },
+      {
+        "_id": "LmoLHiqdzXkY8c9oo",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "F5GiJYQh2S82kX7GD",
+          "collection": "Features"
+        },
+        "enabled": true,
+        "value": 2,
+        "type": "skill"
+      },
+      {
+        "_id": "7vXEbNitN9k75gfYP",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "F5GiJYQh2S82kX7GD",
+          "collection": "Features"
+        },
+        "enabled": true,
+        "value": 2,
+        "type": "skill"
+      },
+      {
+        "_id": "2QxeuiZKexbX29tPK",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "wtyhbMrFSLZc57BfE",
+          "collection": "Features"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "language",
+        "name": "Thieves' Cant"
+      },
+      {
+        "_id": "s4D37CPaHtwjPqt9m",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Shortsword",
+        "removed": true,
+        "removedAt": "2026-09-11T21:20:26.467Z",
+        "removedBy": "4uds9Fz5vxJ5zjMwd"
+      },
+      {
+        "_id": "2rsst88nW9ibs6E8o",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Whip",
+        "removed": true,
+        "removedAt": "2026-09-11T21:20:27.212Z",
+        "removedBy": "4uds9Fz5vxJ5zjMwd"
+      },
+      {
+        "_id": "K7XfGRfRjvAQn24sK",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "tool",
+        "name": "Thieves' Tools"
+      },
+      {
+        "_id": "W94oteHvRFjLusRvx",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "dexteritySave"
+      },
+      {
+        "_id": "Fvdyfd6K7tFL4ieqN",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "intelligenceSave"
+      },
+      {
+        "_id": "2kes3G3raWbeaYe2M",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "2ztrjYqFxhWP89uHC",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "wMoLswFSsii6wzDDX",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "DHCLfB6ptNNyJnxeF",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "8vY9ew7Gprg2joyx8",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "3eXhSk36qzzGNrMnA",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "wtyhbMrFSLZc57BfE",
+          "collection": "Features"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "language"
+      }
+    ],
+    "spellLists": [],
+    "spells": [],
+    "temporaryHitPoints": [],
+    "items": [
+      {
+        "_id": "jdgivyQFTrTrdTPBq",
+        "name": "Gold piece",
+        "plural": "Gold pieces",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 1,
+        "color": "n",
+        "parent": {
+          "id": "2hSRpQwkNrQw2A3PC",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "pQnpsvtcSQGbiQaGf",
+        "name": "Silver piece",
+        "plural": "Silver pieces",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.1,
+        "color": "q",
+        "parent": {
+          "id": "2hSRpQwkNrQw2A3PC",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "KwraMduCA5yWsmfBJ",
+        "name": "Copper piece",
+        "plural": "Copper pieces",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.01,
+        "color": "s",
+        "parent": {
+          "id": "2hSRpQwkNrQw2A3PC",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "ntkFPoC8DQ6yrYN93",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Dvzmb4cQFEsgRSqrr",
+          "collection": "Characters"
+        },
+        "name": "Leather Armor",
+        "quantity": 1,
+        "weight": 10,
+        "value": 10,
+        "enabled": true,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "c",
+        "description": "The breastplate and shoulder protectors of this armor are made of leather that has been stiffened by being boiled in oil. The rest of the armor is made of softer and more flexible materials."
+      },
+      {
+        "_id": "3Ryt444pdaJKsn9iu",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Dvzmb4cQFEsgRSqrr",
+          "collection": "Characters"
+        },
+        "name": "Dagger",
+        "quantity": 1,
+        "weight": 1,
+        "value": 2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "b",
+        "plural": "Daggers"
+      },
+      {
+        "_id": "cf9rdB3hethWKvKJx",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Dvzmb4cQFEsgRSqrr",
+          "collection": "Characters"
+        },
+        "name": "Dagger",
+        "quantity": 1,
+        "weight": 1,
+        "value": 2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "b"
+      },
+      {
+        "_id": "uLqTmQFzeXHqh8mKH",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Dvzmb4cQFEsgRSqrr",
+          "collection": "Characters"
+        },
+        "name": "Thieves’ tools",
+        "quantity": 1,
+        "weight": 1,
+        "value": 25,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This set of tools includes a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers. Proficiency with these tools lets you add your proficiency bonus to any ability checks you make to disarm traps or open locks.",
+        "plural": "Thieves’ tools"
+      },
+      {
+        "_id": "ng8Q9hNAfRtyKR9L3",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Ball bearings (bag of 1,000)",
+        "quantity": 1,
+        "weight": 2,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "As an action, you can spill these tiny metal balls from their pouch to cover a level, square area that is 10 feet on a side. A creature moving across the covered area must succeed on a DC 10 Dexterity saving throw or fall Prone. A creature moving through the area at half speed doesn’t need to make the save.",
+        "plural": "Ball bearings (bags of 1,000)"
+      },
+      {
+        "_id": "sDHtDMCzYeq2EXovz",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "10 feet of string",
+        "quantity": 1,
+        "weight": 0,
+        "value": 0,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e"
+      },
+      {
+        "_id": "W23cMY5M2PwdZjQsN",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Bell",
+        "quantity": 1,
+        "weight": 0,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n",
+        "plural": "Bells"
+      },
+      {
+        "_id": "SWounMrnrFnX2KT9W",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Candle",
+        "quantity": 5,
+        "weight": 0,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "For 1 hour, a candle sheds bright light in a 5-foot radius and dim light for an additional 5 feet.",
+        "plural": "Candles"
+      },
+      {
+        "_id": "Sna5R3ZMZX3HjtHkT",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Crowbar",
+        "quantity": 1,
+        "weight": 5,
+        "value": 2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Using a crowbar grants advantage to Strength checks where the crowbar’s leverage can be applied.",
+        "plural": "Crowbars"
+      },
+      {
+        "_id": "tehiuucxoC3TZaa28",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Hammer",
+        "quantity": 1,
+        "weight": 3,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "plural": "Hammers"
+      },
+      {
+        "_id": "CBzbHrb6NyrSA9uGo",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Piton",
+        "quantity": 10,
+        "weight": 0.25,
+        "value": 0.05,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "e",
+        "plural": "Pitons"
+      },
+      {
+        "_id": "q252N3krM5cyuHfqw",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Lantern, hooded",
+        "quantity": 1,
+        "weight": 2,
+        "value": 5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "A hooded lantern casts bright light in a 30-foot radius and dim light for an additional 30 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil. As an action, you can lower the hood, reducing the light to dim light in a 5-foot radius.",
+        "plural": "Lanterns, hooded"
+      },
+      {
+        "_id": "NkvhsHEP3adxd2yvm",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Oil (flask)",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Oil usually comes in a clay flask that holds 1 pint. As an action, you can splash the oil in this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. Make a ranged attack against a target creature or object, treating the oil as an improvised weapon. On a hit, the target is covered in oil. If the target takes any fire damage before the oil dries (after 1 minute), the target takes an additional 5 fire damage from the burning oil. You can also pour a flask of oil on the ground to cover a 5-foot-square area, provided that the surface is level. If lit, the oil burns for 2 rounds and deals 5 fire damage to any creature that enters the area or ends its turn in the area. A creature can take this damage only once per turn.",
+        "plural": "Oil (flasks)"
+      },
+      {
+        "_id": "5DEbffvwYppcjWCbB",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 5,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "fF8LJPQgKdEG2SmDb",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "wk2Xmgn3ZeEDSrwGt",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "jiNnEtjMDhByHmCAj",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "Nq5qtPej5DruGZk8E",
+          "collection": "Containers"
+        },
+        "name": "Rope, hempen (50 feet)",
+        "quantity": 1,
+        "weight": 10,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+        "plural": "Ropes, hempen (50 feet)"
+      },
+      {
+        "_id": "Ey4EozcLB5q7CqSmv",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "hSgrgtM2b69ctEh5A",
+          "collection": "Containers"
+        },
+        "name": "Crowbar",
+        "quantity": 1,
+        "weight": 5,
+        "value": 2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Using a crowbar grants advantage to Strength checks where the crowbar’s leverage can be applied.",
+        "plural": "Crowbars"
+      },
+      {
+        "_id": "tGQ4eMP7CtSL3Zgnb",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "hSgrgtM2b69ctEh5A",
+          "collection": "Containers"
+        },
+        "name": "Hammer",
+        "quantity": 1,
+        "weight": 3,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "plural": "Hammers"
+      },
+      {
+        "_id": "An2eBhdDg59xbZw3h",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "hSgrgtM2b69ctEh5A",
+          "collection": "Containers"
+        },
+        "name": "Piton",
+        "quantity": 10,
+        "weight": 0.25,
+        "value": 0.05,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "e",
+        "plural": "Pitons"
+      },
+      {
+        "_id": "ffJgeDQziWom842di",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "hSgrgtM2b69ctEh5A",
+          "collection": "Containers"
+        },
+        "name": "Torch",
+        "quantity": 10,
+        "weight": 1,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+        "plural": "Torches"
+      },
+      {
+        "_id": "3EbNoyj5zpMwjHXne",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "hSgrgtM2b69ctEh5A",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "CJ2WpRmEkLQKfiFpG",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "hSgrgtM2b69ctEh5A",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 10,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "3kegsnMtisPJKMB7g",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "hSgrgtM2b69ctEh5A",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "3JBDZx3CztjBn5mEY",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "hSgrgtM2b69ctEh5A",
+          "collection": "Containers"
+        },
+        "name": "Rope, silk (50 feet)",
+        "quantity": 1,
+        "weight": 5,
+        "value": 10,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+        "plural": "Ropes, silk (50 feet)"
+      },
+      {
+        "_id": "pMszxATGok7P8He7P",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "6Wi9pS2kudSqsG9RH",
+          "collection": "Containers"
+        },
+        "name": "Bedroll",
+        "quantity": 1,
+        "weight": 7,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n",
+        "plural": "Bedrolls"
+      },
+      {
+        "_id": "2yyhe9rA7zAqGsZ93",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "6Wi9pS2kudSqsG9RH",
+          "collection": "Containers"
+        },
+        "name": "Mess kit",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl.",
+        "plural": "Mess kits"
+      },
+      {
+        "_id": "vqiDA9cqDSHeQySMQ",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "6Wi9pS2kudSqsG9RH",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "EjcJFLb3FY25CAvef",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "6Wi9pS2kudSqsG9RH",
+          "collection": "Containers"
+        },
+        "name": "Torch",
+        "quantity": 10,
+        "weight": 1,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+        "plural": "Torches"
+      },
+      {
+        "_id": "qHmNkaq3t48vkwoAM",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "6Wi9pS2kudSqsG9RH",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 10,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "Ckz8eX54dhtzcWi4T",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "6Wi9pS2kudSqsG9RH",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "Rypyk3WPnfdE4GKqN",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "parent": {
+          "id": "6Wi9pS2kudSqsG9RH",
+          "collection": "Containers"
+        },
+        "name": "Rope, hempen (50 feet)",
+        "quantity": 1,
+        "weight": 10,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+        "plural": "Ropes, hempen (50 feet)"
+      }
+    ],
+    "containers": [
+      {
+        "_id": "2hSRpQwkNrQw2A3PC",
+        "name": "Coin Pouch",
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "isCarried": true,
+        "description": "A sturdy pouch for coins",
+        "color": "n",
+        "weight": 0,
+        "value": 0
+      },
+      {
+        "_id": "Nq5qtPej5DruGZk8E",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Burglar's Pack"
+      },
+      {
+        "_id": "6Wi9pS2kudSqsG9RH",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Explorer's Pack"
+      },
+      {
+        "_id": "hSgrgtM2b69ctEh5A",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "Dvzmb4cQFEsgRSqrr",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Dungeoneer's Pack"
+      }
+    ]
+  }
+}
