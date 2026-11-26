@@ -342,7 +342,7 @@
           "id": "hkJx3JyoKqBusdqDA",
           "collection": "Spells"
         },
-        "attackBonus": "Dex save DC",
+        "attackBonus": "Dex: DC",
         "damage": "{floor((Level+1)/6)+1}d6",
         "damageType": "fire",
         "name": "Create Bonfire",
@@ -357,17 +357,17 @@
           "id": "xS9RvxCzpXBiaZ6Y9",
           "collection": "Spells"
         },
-        "attackBonus": "Dex save DC",
+        "attackBonus": "Dex: DC",
         "damage": "{floor((Level+1)/6)+1}d6",
         "damageType": "force",
         "name": "Sword Burst",
         "color": "q",
         "enabled": false,
-        "details": "(5-foot radius)"
+        "details": "5-foot radius"
       },
       {
         "_id": "8NkXo3xz9rpgfTXGQ",
-        "attackBonus": "Dex save DC",
+        "attackBonus": "Dex: DC",
         "damage": "{floor((Level+1)/6)+1}d6",
         "damageType": "acid",
         "name": "Acid Splash",
@@ -401,7 +401,7 @@
           "id": "HBHm6xuTv7qCy5hEB",
           "collection": "Spells"
         },
-        "attackBonus": "Con save DC",
+        "attackBonus": "Con: DC",
         "damage": "{floor((Level+1)/6)+1}d6",
         "damageType": "cold",
         "name": "Frostbite",
@@ -415,9 +415,9 @@
           "id": "gS62dgbut8sgXZt5e",
           "collection": "Spells"
         },
-        "attackBonus": "Str save DC",
+        "attackBonus": "Str: DC",
         "damage": "{floor((Level+1)/6)+1}d8",
-        "damageType": "fire",
+        "damageType": "lightning",
         "name": "Lightning Lure",
         "color": "q",
         "enabled": false,
@@ -455,7 +455,7 @@
       },
       {
         "_id": "AZhasJYLpckGeYTi6",
-        "attackBonus": "Con save DC",
+        "attackBonus": "Con: DC",
         "details": "range 10 feet",
         "damage": "{floor((Level+1)/6)+1}d12",
         "damageType": "poison",
@@ -550,7 +550,7 @@
           "id": "B9NTmurGksG4cZMrx",
           "collection": "Spells"
         },
-        "attackBonus": "Con save DC",
+        "attackBonus": "Con: DC",
         "damage": "{floor((Level+1)/6)+1}d6",
         "damageType": "thunder",
         "name": "Thunderclap",
@@ -638,7 +638,7 @@
           "id": "ek6HakYiCeoWG4sb3",
           "collection": "Spells"
         },
-        "target": "self",
+        "target": "both",
         "enabled": false,
         "lifeTime": {
           "total": 0
@@ -2583,7 +2583,7 @@
       {
         "_id": "pvw7Zckm9LM52DwkA",
         "castingTime": "action",
-        "description": "\nYou touch a creature that has died within the **last minute**. That creature revives with **1 Hit Point**. This spell can't revive a creature that has died of **old age**, nor does it restore any missing body parts.",
+        "description": "You touch a creature that has died within the **last minute**. That creature revives with **1 Hit Point**. This spell can't revive a creature that has died of **old age**, nor does it restore any missing body parts.",
         "duration": "Instantaneous",
         "level": 3,
         "range": "Touch",
@@ -2896,7 +2896,7 @@
         "duration": "Concentration, up to 1 hour",
         "level": 4,
         "range": "Touch",
-        "school": "Abjuration",
+        "school": "Transmutation",
         "ritual": false,
         "name": "Stoneskin",
         "components": {
@@ -2933,7 +2933,7 @@
         "ritual": false,
         "level": 4,
         "school": "Conjuration",
-        "color": "k",
+        "color": "b",
         "range": "90 feet",
         "description": "You call forth the spirit of a construct. It manifests in an unoccupied space that you can see within range. This corporeal form uses the **<font color=\"blue\">[Construct Spirit](https://5e.tools/spells.html#summon%20construct_xphb)</font>** stat block. When you cast the spell, choose a material: **Clay**, **Metal**, or **Stone**. The creature resembles a **golem** or a **modron** (your choice) made of the chosen material, which determines certain traits in its stat block. The creature disappears when it drops to 0 hit points or when the spell ends.\n\nThe creature is an **ally** to you and your companions. In combat, the creature **shares** your **initiative count**, but it takes its **turn** **immediately after yours**. It obeys your **verbal commands** (**no action** required by you). If you don't issue any, it takes the **Dodge action** and uses its move to avoid danger.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 4th level or higher, use the higher level wherever the spell's level appears in the stat block."
       },
@@ -3288,7 +3288,7 @@
           "collection": "SpellLists"
         },
         "prepared": "unprepared",
-        "color": "b"
+        "color": "a"
       },
       {
         "_id": "N5pzezHvvSWp6z4n6",
@@ -3339,7 +3339,7 @@
       },
       {
         "_id": "HBHm6xuTv7qCy5hEB",
-        "name": " Frostbite",
+        "name": "Frostbite",
         "charId": "3chT8tu5kHLRPzztj",
         "parent": {
           "id": "9GDKK5AQZugD8XJET",
@@ -3627,7 +3627,7 @@
         "ritual": false,
         "name": "Message",
         "components": {
-          "verbal": true,
+          "verbal": false,
           "somatic": true,
           "concentration": false,
           "material": "a short piece of copper wire"

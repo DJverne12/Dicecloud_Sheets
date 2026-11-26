@@ -660,51 +660,6 @@
         "name": "Martial weapons that have the Finesse or Light property"
       },
       {
-        "_id": "K5Ad7fGFpPKZtwNkk",
-        "charId": "Dvzmb4cQFEsgRSqrr",
-        "parent": {
-          "id": "8vY9ew7Gprg2joyx8",
-          "collection": "Classes"
-        },
-        "enabled": true,
-        "value": 1,
-        "type": "weapon",
-        "name": "Longswords",
-        "removed": true,
-        "removedAt": "2026-09-11T21:20:25.001Z",
-        "removedBy": "4uds9Fz5vxJ5zjMwd"
-      },
-      {
-        "_id": "fbNvGRxurNGJuMS92",
-        "charId": "Dvzmb4cQFEsgRSqrr",
-        "parent": {
-          "id": "8vY9ew7Gprg2joyx8",
-          "collection": "Classes"
-        },
-        "enabled": true,
-        "value": 1,
-        "type": "weapon",
-        "name": "Rapiers",
-        "removed": true,
-        "removedAt": "2026-09-11T21:20:25.486Z",
-        "removedBy": "4uds9Fz5vxJ5zjMwd"
-      },
-      {
-        "_id": "KkkEN2kQfGa4h7uvW",
-        "charId": "Dvzmb4cQFEsgRSqrr",
-        "parent": {
-          "id": "8vY9ew7Gprg2joyx8",
-          "collection": "Classes"
-        },
-        "enabled": true,
-        "value": 1,
-        "type": "weapon",
-        "name": "Scimitar",
-        "removed": true,
-        "removedAt": "2026-09-11T21:20:25.928Z",
-        "removedBy": "4uds9Fz5vxJ5zjMwd"
-      },
-      {
         "_id": "LmoLHiqdzXkY8c9oo",
         "charId": "Dvzmb4cQFEsgRSqrr",
         "parent": {
@@ -737,36 +692,6 @@
         "value": 1,
         "type": "language",
         "name": "Thieves' Cant"
-      },
-      {
-        "_id": "s4D37CPaHtwjPqt9m",
-        "charId": "Dvzmb4cQFEsgRSqrr",
-        "parent": {
-          "id": "8vY9ew7Gprg2joyx8",
-          "collection": "Classes"
-        },
-        "enabled": true,
-        "value": 1,
-        "type": "weapon",
-        "name": "Shortsword",
-        "removed": true,
-        "removedAt": "2026-09-11T21:20:26.467Z",
-        "removedBy": "4uds9Fz5vxJ5zjMwd"
-      },
-      {
-        "_id": "2rsst88nW9ibs6E8o",
-        "charId": "Dvzmb4cQFEsgRSqrr",
-        "parent": {
-          "id": "8vY9ew7Gprg2joyx8",
-          "collection": "Classes"
-        },
-        "enabled": true,
-        "value": 1,
-        "type": "weapon",
-        "name": "Whip",
-        "removed": true,
-        "removedAt": "2026-09-11T21:20:27.212Z",
-        "removedBy": "4uds9Fz5vxJ5zjMwd"
       },
       {
         "_id": "K7XfGRfRjvAQn24sK",

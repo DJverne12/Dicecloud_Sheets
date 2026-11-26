@@ -1,0 +1,2822 @@
+{
+  "character": {
+    "_id": "TdND9wTEpwpfHcP4t",
+    "alignment": "",
+    "color": "b",
+    "gender": "Basic",
+    "name": "Paladin",
+    "owner": "4uds9Fz5vxJ5zjMwd",
+    "picture": "https://www.dndbeyond.com/avatars/thumbnails/6/365/420/618/636272701937419552.png",
+    "race": "Basic",
+    "readers": [],
+    "urlName": "Paladin",
+    "writers": [
+      "w9LLoTf8adrCutRH7",
+      "3N7YvA3BNS7w5TvCk",
+      "jmvMnFhdhp9Y6zdim",
+      "XHqbHoBYQqmd5QYLc",
+      "qNM2CS3d8StGvCi2B",
+      "Ynhfe7Rbq2Pk3t9nz",
+      "yWJ5DCTJbM6kMzCxT",
+      "hWZJYcTgBTWfTwxtn",
+      "3QaqztMzJHCrkfCHe",
+      "GznwTYBjaLusJh5pc"
+    ],
+    "description": "",
+    "personality": "",
+    "ideals": "",
+    "bonds": "",
+    "flaws": "",
+    "backstory": "",
+    "strengthSave": {
+      "ability": "strength"
+    },
+    "dexteritySave": {
+      "ability": "dexterity"
+    },
+    "constitutionSave": {
+      "ability": "constitution"
+    },
+    "intelligenceSave": {
+      "ability": "intelligence"
+    },
+    "wisdomSave": {
+      "ability": "wisdom"
+    },
+    "charismaSave": {
+      "ability": "charisma"
+    },
+    "acrobatics": {
+      "ability": "dexterity"
+    },
+    "animalHandling": {
+      "ability": "wisdom"
+    },
+    "arcana": {
+      "ability": "intelligence"
+    },
+    "athletics": {
+      "ability": "strength"
+    },
+    "deception": {
+      "ability": "charisma"
+    },
+    "history": {
+      "ability": "intelligence"
+    },
+    "insight": {
+      "ability": "wisdom"
+    },
+    "intimidation": {
+      "ability": "charisma"
+    },
+    "investigation": {
+      "ability": "intelligence"
+    },
+    "medicine": {
+      "ability": "wisdom"
+    },
+    "nature": {
+      "ability": "intelligence"
+    },
+    "perception": {
+      "ability": "wisdom"
+    },
+    "performance": {
+      "ability": "charisma"
+    },
+    "persuasion": {
+      "ability": "charisma"
+    },
+    "religion": {
+      "ability": "intelligence"
+    },
+    "sleightOfHand": {
+      "ability": "dexterity"
+    },
+    "stealth": {
+      "ability": "dexterity"
+    },
+    "survival": {
+      "ability": "wisdom"
+    },
+    "initiative": {
+      "ability": "dexterity"
+    },
+    "dexterityArmor": {
+      "ability": "dexterity"
+    },
+    "settings": {
+      "experiencesInc": 20,
+      "useVariantEncumbrance": false,
+      "useStandardEncumbrance": true,
+      "hideSpellcasting": false,
+      "viewPermission": "whitelist",
+      "swapStatAndModifier": false,
+      "exportFeatures": true,
+      "exportAttacks": true,
+      "exportDescription": true
+    },
+    "strength": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "dexterity": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "constitution": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "intelligence": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "wisdom": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "charisma": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "hitPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "tempHP": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "experience": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "proficiencyBonus": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "speed": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "weight": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "age": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ageRate": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "armor": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "carryMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level1SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level2SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level3SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level4SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level5SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level6SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level7SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level8SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level9SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ki": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "sorceryPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rages": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "superiorityDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "expertiseDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rageDamage": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d6HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d8HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d10HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d12HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "acidMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "bludgeoningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "coldMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "fireMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "forceMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "lightningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "necroticMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "piercingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "poisonMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "psychicMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "radiantMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "slashingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "thunderMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "deathSave": {
+      "pass": 0,
+      "fail": 0,
+      "canDeathSave": true,
+      "stable": false
+    }
+  },
+  "collections": {
+    "actions": [],
+    "attacks": [],
+    "buffs": [],
+    "classes": [
+      {
+        "_id": "Nd5zDF3MX6gMtipQR",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "name": "Paladin",
+        "level": 1,
+        "createdAt": "2022-01-16T14:13:51.336Z",
+        "color": "b"
+      }
+    ],
+    "conditions": [],
+    "customBuffs": [
+      {
+        "_id": "iDQEFgSAYo2jY9TNN",
+        "name": "Shield of Faith",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "o6ByT6jsamj5MSL79",
+          "collection": "Spells"
+        },
+        "target": "both",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "A shimmering field appears and surrounds a creature of your choice within range, granting it a +2 bonus to AC for the duration."
+      },
+      {
+        "_id": "nJhp3dzB6C2nvMvLZ",
+        "name": "Aid",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "GBwncshn33ECvqmEZ",
+          "collection": "Spells"
+        },
+        "target": "both",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "Your spell bolsters your allies with toughness and resolve. Choose up to **three creatures** within range. Each target’s **hit point maximum** and **current hit points** increase by **5** for the duration. "
+      },
+      {
+        "_id": "suWdgjb4aJDFHmEy5",
+        "name": "Protection from Poison",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "aTwCeHShGdKqmNQNT",
+          "collection": "Spells"
+        },
+        "target": "both",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "For the duration, the target has **advantage** on **saving throws** against being **poisoned**, and it has **resistance to poison damage**."
+      },
+      {
+        "_id": "zwLkdh2cpzStuahD4",
+        "name": "Warding Bond",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Rzeuk2HC7sZ9fBTav",
+          "collection": "Spells"
+        },
+        "target": "others",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "This spell wards a willing creature you touch and creates a mystic connection between you and the target until the spell ends. While the target is within **60 feet** of you, it gains a **+1 bonus to AC** and **saving throws**, and it has **resistance to all damage**. Also, each time it takes damage, you take the same amount of damage. The spell ends if you drop to 0 hit points or if you and the target become separated by more than **60 feet**. It also ends if the spell is cast again on either of the connected creatures. You can also dismiss the spell as an action."
+      },
+      {
+        "_id": "HiubrxtAQWd5qZoan",
+        "name": "Aura of Life",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "SuM5yabMjGh3jyu7w",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "Life-preserving energy radiates from you in an aura with a **30-foot radius**. Until the spell ends, the aura moves with you, centered on you. Each nonhostile creature in the aura (including you) has **resistance** to **necrotic damage**, and its **hit point maximum** can't be reduced. In addition, a nonhostile, living creature regains 1 hit point when it starts its turn in the aura with 0 hit points."
+      }
+    ],
+    "effects": [
+      {
+        "_id": "9YjMWwHFoW9jJDY4y",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "name": "Constitution modifier for each level",
+        "stat": "hitPoints",
+        "operation": "add",
+        "calculation": "level * constitutionMod",
+        "parent": {
+          "id": "TdND9wTEpwpfHcP4t",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "zYDoboCHyJXQRGZB2",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "name": "Proficiency bonus by level",
+        "stat": "proficiencyBonus",
+        "operation": "add",
+        "calculation": "floor(level / 4 + 1.75)",
+        "parent": {
+          "id": "TdND9wTEpwpfHcP4t",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "Xe4E9p5etvTzFJxXm",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "name": "Dexterity Armor Bonus",
+        "stat": "armor",
+        "operation": "add",
+        "calculation": "dexterityArmor",
+        "parent": {
+          "id": "TdND9wTEpwpfHcP4t",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "eumWxCQBX2XboHoBQ",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "name": "Natural Armor",
+        "stat": "armor",
+        "operation": "base",
+        "value": 10,
+        "parent": {
+          "id": "TdND9wTEpwpfHcP4t",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "DZHSbXtcXHa5YdzNv",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "name": "Natural Carrying Capacity",
+        "stat": "carryMultiplier",
+        "operation": "base",
+        "value": 1,
+        "parent": {
+          "id": "TdND9wTEpwpfHcP4t",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "gt2LQSMhLTaKcFu8H",
+        "stat": "strength",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Ctdq6Ld34isqcB3Pk",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "p7SzTjJoiEgKuZxpD",
+        "stat": "dexterity",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Ctdq6Ld34isqcB3Pk",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "WhKxJMRf9XfCnjNFt",
+        "stat": "constitution",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Ctdq6Ld34isqcB3Pk",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "3tivL2DPiharBg3yt",
+        "stat": "intelligence",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Ctdq6Ld34isqcB3Pk",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "ue9WHgGENQJJgDeE5",
+        "stat": "wisdom",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Ctdq6Ld34isqcB3Pk",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "dmRW682E6irHui3Cf",
+        "stat": "charisma",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Ctdq6Ld34isqcB3Pk",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "wwCHjzRgbAy5rc4G3",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "hitPoints",
+        "calculation": "10 + (max(PaladinLevel - 1, 0) * 6)"
+      },
+      {
+        "_id": "zzfGZePM8ZP8BDWmg",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "operation": "add",
+        "enabled": true,
+        "stat": "d10HitDice",
+        "calculation": "PaladinLevel"
+      },
+      {
+        "_id": "esBKfKt9jpTrqetHy",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level1SpellSlots",
+        "calculation": "(min(floor(PaladinLevel/2),1) * 2) + min(floor(PaladinLevel/3),1) + min(floor(PaladinLevel/5),1)"
+      },
+      {
+        "_id": "HMJ3ip352CNrJwWWe",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level2SpellSlots",
+        "calculation": "(min(floor(PaladinLevel/5),1) * 2) + min(floor(PaladinLevel/7),1)"
+      },
+      {
+        "_id": "k2hextikYruj352HT",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level3SpellSlots",
+        "calculation": "(min(floor(PaladinLevel/9),1) * 2) + min(floor(PaladinLevel/11),1)"
+      },
+      {
+        "_id": "Xi4mdMqt4QDYyp6LF",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level4SpellSlots",
+        "calculation": "min(floor(PaladinLevel/13),1) + min(floor(PaladinLevel/15),1) + min(floor(PaladinLevel/17),1)"
+      },
+      {
+        "_id": "KJ4o2Ttqqjz7GSxKm",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level5SpellSlots",
+        "calculation": "min(floor(PaladinLevel/17),1) + min(floor(PaladinLevel/19),1)"
+      },
+      {
+        "_id": "Nvu47oxMKFuiADYwt",
+        "operation": "base",
+        "value": 16,
+        "stat": "armor",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Swf3SAj96A3Ti4JS4",
+          "collection": "Items"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "oGgBKo3gC82vtRco6",
+        "operation": "mul",
+        "value": 0,
+        "stat": "dexterityArmor",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Swf3SAj96A3Ti4JS4",
+          "collection": "Items"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "vYfhKeMcEB7qskPTS",
+        "operation": "disadvantage",
+        "stat": "stealth",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Swf3SAj96A3Ti4JS4",
+          "collection": "Items"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "MChMPiJPbNETRN5y8",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "iDQEFgSAYo2jY9TNN",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "armor",
+        "value": 2
+      },
+      {
+        "_id": "EuZZC4FpuMu2FrWKZ",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "nJhp3dzB6C2nvMvLZ",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "hitPoints",
+        "value": 5
+      },
+      {
+        "_id": "592KcXFYHsudPGCoq",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "suWdgjb4aJDFHmEy5",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "poisonMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "db9ABDYMJAfSEvjn2",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "armor",
+        "value": 1
+      },
+      {
+        "_id": "TrZtgnWBXFHXZHsnN",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "strengthSave",
+        "value": 1
+      },
+      {
+        "_id": "ECKTud6R766QKc4Tu",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "dexteritySave",
+        "value": 1
+      },
+      {
+        "_id": "NTFugiPND84k76gxv",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "constitutionSave",
+        "value": 3
+      },
+      {
+        "_id": "HtR9im86Ke3JibMgk",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "intelligenceSave",
+        "value": 1
+      },
+      {
+        "_id": "kutZFfecGBhhsJ2KD",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "wisdomSave",
+        "value": 1
+      },
+      {
+        "_id": "nDqenGRHrY2q7gbby",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "charismaSave",
+        "value": 1
+      },
+      {
+        "_id": "g88pEvgr3JvqgHXQa",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "fireMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "jSSaB8gqD7JzZabsX",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "bludgeoningMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "vsSpQLzyoTXw8GyPG",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "coldMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "TBDbEt3T9b3oEtDmg",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "acidMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "rgSxt2fXRmccs7SaY",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "forceMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "oc7MFKQAhmSD3LyGY",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "lightningMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "NvN3w3thrgTWBM6ST",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "necroticMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "k6tvRco7CkFhGGCeK",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "piercingMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "KYaN8RrMY3bEGCAK3",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "poisonMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "ENPpgge2DoufGKc2T",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "psychicMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "BP9aHTeZ8hHat2Kkj",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "radiantMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "HyjnBWm9H7vPhvcYW",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "slashingMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "DL5LKD8wSJwWpL94E",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "zwLkdh2cpzStuahD4",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "thunderMultiplier",
+        "value": 0.5
+      },
+      {
+        "_id": "6JruLAa35aTqNEmyA",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "HiubrxtAQWd5qZoan",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "necroticMultiplier",
+        "value": 0.5
+      }
+    ],
+    "experience": [],
+    "features": [
+      {
+        "_id": "Ctdq6Ld34isqcB3Pk",
+        "name": "Base Ability Scores",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "q"
+      },
+      {
+        "_id": "sipbd3SG2W6hZ2yKj",
+        "name": "Divine Sense",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "b",
+        "description": "The presence of strong evil registers on your senses like a noxious odor, and powerful good rings like heavenly music in your ears. \n---\nAs an action, you can open your awareness to detect such forces. Until the end of your next turn, you know the location of any celestial, fiend, or undead within 60 feet of you that is not behind total cover. You know the type (celestial, fiend, or undead) of any being whose presence you sense, but not its identity (the vampire Count Strahd von Zarovich, for instance). Within the same radius, you also detect the presence of any place or object that has been consecrated or desecrated, as with the hallow spell.\n\nYou can use this feature a number of times equal to 1 + your Charisma modifier. When you finish a long rest, you regain all expended uses.",
+        "uses": "1 +charismaMod"
+      },
+      {
+        "_id": "vira38hXbxcEYkwKW",
+        "name": "Lay on Hands",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "b",
+        "description": "Healing pool: **{PaladinLevel * 5}**  \n---\nYour blessed touch can heal wounds. You have a pool of healing power that replenishes when you finish a **Long Rest**. With that pool, you can restore a total number of **Hit Points** equal to **five** times your **Paladin level**.\n\nAs a **Bonus Action**, you can touch a creature (which could be yourself) and draw power from the pool of healing to restore a number of Hit Points to that creature, up to the maximum amount remaining in the pool.\n\nYou can also expend **5 Hit Points** from the pool of healing power to remove the **Poisoned** condition from the creature; those points don't also restore Hit Points to the creature.",
+        "uses": "PaladinLevel * 5"
+      },
+      {
+        "_id": "ax3c38uLBLy4Josnr",
+        "name": "Weapon Mastery",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "b",
+        "description": "Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Longswords and Javelins.\n\n- Weapon 1\n- Weapon 2\n\n---\n\nWhenever you finish a **Long Rest**, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of **Halberds** and **Flails**."
+      },
+      {
+        "_id": "xLoebaGdRfvYjpEBx",
+        "name": "Spellcasting",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "b",
+        "description": "You have learned to cast spells through prayer and meditation. See chapter 7 for the rules on spellcasting. The information below details how you use those rules with Paladin spells, which appear in the Paladin spell list later in the class's description.\n\n---\n\n**Spell Slots**. The Paladin Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.\n\n**Prepared Spells of Level 1+**. You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Paladin spells. Heroism and Searing Smite are recommended.\n\nThe number of spells on your list increases as you gain Paladin levels, as shown in the Prepared Spells column of the Paladin Features table. Whenever that number increases, choose additional Paladin spells until the number of spells on your list matches the number in the Paladin Features table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 5 Paladin, your list of prepared spells can include six Paladin spells of level 1 or 2 in any combination.\n\nIf another Paladin feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Paladin spells for you.\n\n**Changing Your Prepared Spells**. Whenever you finish a Long Rest, you can replace one spell on your list with another Paladin spell for which you have spell slots.\n\n**Spellcasting Ability**. Charisma is your spellcasting ability for your Paladin spells.\n\n**Spellcasting Focus**. You can use a Holy Symbol as a Spellcasting Focus for your Paladin spells."
+      }
+    ],
+    "notes": [
+      {
+        "_id": "H5wMuwF4CFoge4bDQ",
+        "name": "Things you need to choose",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "color": "b",
+        "description": "<h3>Proficiencies</h3>\n2 Skills: Athletics, Insight, Intimidation, Medicine, Persuasion, and Religion.\n<h3>Starting equipment</h3>\n- a martial weapon and a shield or two martial weapons  \n- Five javelins or any simple melee weapon  \n- a priest's pack or an explorer's pack  \n- a holy symbol  "
+      }
+    ],
+    "proficiencies": [
+      {
+        "_id": "PASGzr7oRp9pAzzPk",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Light Armor"
+      },
+      {
+        "_id": "DeCYfirMxBwToEPLQ",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Medium Armor"
+      },
+      {
+        "_id": "H36MCsSNpWo6M2RQz",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Heavy Armor"
+      },
+      {
+        "_id": "PAntCccPioTaebaNM",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Shields"
+      },
+      {
+        "_id": "cALcecPX8MrM9gyMf",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Simple Weapons"
+      },
+      {
+        "_id": "h9HdSYTzsdJWpoG9v",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Martial Weapons"
+      },
+      {
+        "_id": "X4ikpySKifBSumfyJ",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "wisdomSave"
+      },
+      {
+        "_id": "JbEvnfNf3J8va5AX3",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "charismaSave"
+      },
+      {
+        "_id": "Gvfwz4GC6S86LjK7S",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "rZBoeKEoEP4vwub3d",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Nd5zDF3MX6gMtipQR",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      }
+    ],
+    "spellLists": [
+      {
+        "_id": "Y763XyEkt6TR68x4m",
+        "name": "Paladin Spells",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "saveDC": "8 + charismaMod + proficiencyBonus",
+        "attackBonus": "charismaMod + proficiencyBonus",
+        "color": "b",
+        "settings": {
+          "showUnprepared": true
+        },
+        "maxPrepared": "if(PaladinLevel >= 2, (max((charismaMod + floor(PaladinLevel / 2)),1)),0)"
+      }
+    ],
+    "spells": [
+      {
+        "_id": "sX7mufoKAyXEem7b3",
+        "castingTime": "action",
+        "description": "You bless up to **three creatures** of your choice within range. Whenever a target makes an **attack roll** or a **saving throw** before the spell ends, the target can roll a **d4** and add the number rolled to the attack roll or saving throw.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 1,
+        "range": "30 feet",
+        "school": "Enchantment",
+        "ritual": false,
+        "name": "Bless",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a sprinkling of holy water"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "c"
+      },
+      {
+        "_id": "Re54rneCHdSqk6mv3",
+        "name": "Ceremony",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 hour",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "25 gp worth of powdered silver, which the spell consumes"
+        },
+        "ritual": true,
+        "level": 1,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Touch",
+        "description": "You perform one of several religious ceremonies. When you cast the spell, choose one of the following ceremonies, the target of which must be within 10 feet of you throughout the casting.\n\n**Atonement**. You touch one willing creature whose alignment has changed, and you make a DC 20 Wisdom (Insight) check. On a successful check, you restore the target to its original alignment.\n\n**Bless Water**. You touch one vial of water and cause it to become holy water.\n\n**Coming of Age**. You touch one humanoid who is a young adult. For the next 24 hours, whenever the target makes an ability check, it can roll a d4 and add the number rolled to the ability check. A creature can benefit from this rite only once.\n\n**Dedication**. You touch one humanoid who wishes to be dedicated to your god’s service. For the next 24 hours, whenever the target makes a saving throw, it can roll a d4 and add the number rolled to the save. A creature can benefit from this rite only once.\n\n**Funeral Rite**. You touch one corpse, and for the next 7 days, the target can’t become undead by any means short of a Wish spell.\n\n**Wedding**. You touch adult humanoids willing to be bonded together in marriage. For the next 7 days, each target gains a +2 bonus to AC while they are within 30 feet of each other. A creature can benefit from this rite again only if widowed."
+      },
+      {
+        "_id": "ogPBAed6FYkgTKkWQ",
+        "castingTime": "action",
+        "description": "You speak a one-word command to a creature you can see within range. The target must succeed on a **DC {DC} Wisdom saving throw** or follow the command on its **next turn**. The spell has no effect if the target is **undead**, if it doesn’t understand your language, or if your command is directly harmful to it.\n\nSome typical commands and their effects follow. You might issue a command other than one described here. If you do so, the DM determines how the target behaves. If the target can’t follow your command, the spell ends.\n\n**Approach**. The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you.\n\n**Drop**. The target drops whatever it is holding and then ends its turn.\n\n**Flee**. The target spends its turn moving away from you by the fastest available means.\n\n**Grovel**. The target falls prone and then ends its turn.\n\n**Halt**. The target doesn’t move and takes no actions. A flying creature stays aloft, provided that it is able to do so. If it must move to stay aloft, it flies the minimum distance needed to remain in the air.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.",
+        "duration": "1 round",
+        "level": 1,
+        "range": "60 feet",
+        "school": "Enchantment",
+        "ritual": false,
+        "name": "Command",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "c"
+      },
+      {
+        "_id": "Stg7kzoG3eYTgqQoZ",
+        "name": "Compelled Duel",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Enchantment",
+        "color": "c",
+        "range": "30 feet",
+        "description": "You attempt to compel a creature into a duel. One creature that you can see within range must make a **Wisdom saving throw**. On a failed save, the creature is drawn to you, compelled by your divine demand. For the duration, it has **disadvantage** on **attack rolls** against creatures other than you, and must make a **Wisdom saving throw** each time it attempts to move to a space that is more than **30 feet away** from you; if it succeeds on this saving throw, this spell doesn't restrict the target's movement for that turn.\n\nThe spell ends if you attack any other creature, if you cast a spell that targets a hostile creature other than the target, if a creature friendly to you damages the target or casts a harmful spell on it, or if you end your turn more than 30 feet away from the target."
+      },
+      {
+        "_id": "PA9sfrkhZXLK2CfCt",
+        "castingTime": "action",
+        "description": "A creature you touch regains a number of hit points equal to **1d8 + {charismaMod}**. This spell has no effect on **undead** or **constructs**.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d8 for each slot level above 1st.",
+        "duration": "Instantaneous",
+        "level": 1,
+        "range": "Touch",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Cure Wounds",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "aLos58z9TkSdHcMAS",
+        "castingTime": "action",
+        "description": "For the duration, you know if there is an **aberration**, **celestial**, **elemental**, **fey**, **fiend**, or **undead** within **30 feet** of you, as well as where the creature is located. Similarly, you know if there is a place or object within 30 feet of you that has been magically consecrated or desecrated.\n\nThe spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.",
+        "duration": "Concentration, up to 10 minutes",
+        "level": 1,
+        "range": "Self",
+        "school": "Divination",
+        "ritual": false,
+        "name": "Detect Evil and Good",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "EkGYWzfrfi2rpqAZ7",
+        "castingTime": "action",
+        "description": "For the duration, you sense the presence of magic within **30 feet** of you. If you sense magic in this way, you can use your **action** to see a faint aura around any visible creature or object in the area that bears magic, and you learn its school of magic, if any. The spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.",
+        "duration": "Concentration, up to 10 minutes",
+        "level": 1,
+        "range": "Self",
+        "school": "Divination",
+        "ritual": true,
+        "name": "Detect Magic",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "souv2f69JsYXj934b",
+        "castingTime": "action",
+        "description": "For the duration, you can sense the presence and location of poisons, poisonous creatures, and diseases within 30 feet of you. You also identify the kind of poison, poisonous creature, or disease in each case.\n\nThe spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.",
+        "duration": "Concentration, up to 10 minutes",
+        "level": 1,
+        "range": "Self",
+        "school": "Divination",
+        "ritual": true,
+        "name": "Detect Poison and Disease",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a yew leaf"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "KbEh8rC8nd4jon4TW",
+        "castingTime": "bonus action",
+        "description": "Your prayer empowers you with divine radiance. Until the spell ends, your **weapon attacks** deal an extra **1d4 radiant** damage on a hit.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 1,
+        "range": "Self",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Divine Favor",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "3Nagc9BJCLpNyGvzt",
+        "castingTime": "action",
+        "description": "A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to being **frightened** and gains **temporary hit points** equal to (charismaMod) at the **start** of each of its turns. When the spell ends, the target loses any remaining temporary hit points from this spell.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 1,
+        "range": "Touch",
+        "school": "Enchantment",
+        "ritual": false,
+        "name": "Heroism",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "c"
+      },
+      {
+        "_id": "Hiv2uW4aB2xwPeNpo",
+        "castingTime": "action",
+        "description": "Until the spell ends, one willing creature you touch is protected against certain types of creatures: **aberrations**, **celestiais**, **elementals**, **fey**, **fiends**, and **undead**.\n\nThe protection grants several benefits. Creatures of those types have **disadvantage** on **attack rolls** against the target. The target also can’t be **charmed**, **frightened**, or **possessed** by them. If the target is already charmed, frightened, or possessed by such a creature, the target has **advantage** on any new **saving throw** against the relevant effect.",
+        "duration": "Concentration, up to 10 minutes",
+        "level": 1,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Protection from Evil and Good",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "holy water or powdered silver and iron, which the spell consumes"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "YcdhPzRfoHm8tkSNL",
+        "castingTime": "action",
+        "description": "All nonmagical food and drink within a 5-foot-radius sphere centered on a point of your choice within range is purified and rendered free of poison and disease.",
+        "duration": "Instantaneous",
+        "level": 1,
+        "range": "10 feet",
+        "school": "Transmutation",
+        "ritual": true,
+        "name": "Purify Food and Drink",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "pwNuMhr8TcbgCi6Zj",
+        "name": "Searing Smite",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self",
+        "description": "The next time you hit a creature with a melee weapon attack during the spell's duration, your weapon flares with white-hot intensity, and the attack deals an extra **1d6 fire damage** to the target and causes the target to ignite in flames. At the **start** of each of its turns until the spell ends, the target must make a **Constitution saving throw**. On a failed save, it takes **1d6 fire damage**. On a successful save, the spell ends. If the target or a creature within 5 feet of it uses an action to put out the flames, or if some other effect douses the flames (such as the target being submerged in water), the spell ends.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 2nd level or higher, the initial extra damage dealt by the attack increases by 1d6 for each slot level above 1st."
+      },
+      {
+        "_id": "o6ByT6jsamj5MSL79",
+        "castingTime": "bonus action",
+        "description": "A shimmering field appears and surrounds a creature of your choice within range, granting it a **+2 bonus to AC** for the duration.",
+        "duration": "Concentration, up to 10 minutes",
+        "level": 1,
+        "range": "60 feet",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Shield of Faith",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a small parchment with a bit of holy text written on it"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "dsiwYFw2boa8r2oyv",
+        "name": "Thunderous Smite",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self",
+        "description": "The first time you hit with a **melee weapon attack** during this spell's duration, your weapon rings with thunder that is audible within **300 feet** of you, and the attack deals an extra **2d6 thunder damage** to the target. Additionally, if the target is a creature, it must succeed on a **Strength saving throw** or be **pushed 10 feet** away from you and knocked **prone**."
+      },
+      {
+        "_id": "hMCrngFHFvKRH7XkL",
+        "name": "Wrathful Smite",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self",
+        "description": "The next time you hit with a **melee weapon attack** during this spell's duration, your attack deals an extra **1d6 psychic damage**. Additionally, if the target is a creature, it must make a **Wisdom saving throw** or be **frightened** of you until the spell ends. As an **action**, the creature can make a **Wisdom check** against your spell save DC to steel its resolve and end this spell."
+      },
+      {
+        "_id": "GBwncshn33ECvqmEZ",
+        "castingTime": "action",
+        "description": "Your spell bolsters your allies with toughness and resolve. Choose up to **three creatures** within range. Each target’s **hit point maximum** and **current hit points** increase by **5** for the duration. \n\n***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, a target’s hit points increase by an additional 5 for each slot level above 2nd.",
+        "duration": "8 hours",
+        "level": 2,
+        "range": "30 feet",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Aid",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a tiny strip of white cloth"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "9BrB223ypmuZsBMjA",
+        "name": "Branding Smite",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 2,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self",
+        "description": "The next time you hit a creature with a weapon attack before this spell ends, the weapon gleams with astral radiance as you strike. The attack deals an extra **2d6 radiant damage** to the target, which becomes **visible** if it's **invisible**, and the target sheds dim light in a **5-foot radius** and can't become invisible until the spell ends.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 3rd level or higher, the extra damage increases by 1d6 for each slot level above 2nd."
+      },
+      {
+        "_id": "Te3hzYsHnLr5B4cY5",
+        "castingTime": "10 minutes",
+        "description": "You summon a spirit that assumes the form of an unusually intelligent, strong, and loyal steed, creating a long-lasting bond with it. Appearing in an unoccupied space within range, the steed takes on a form that you choose, such as a **warhorse**, a **pony**, a **camel**, an **elk**, or a **mastiff**. (Your DM might allow other animals to be summoned as steeds.) The steed has the statistics of the chosen form, though it is a **celestial**, **fey**, or **fiend** (your choice) instead of its normal type. Additionally, if your steed has an **Intelligence** of **5 or less**, its Intelligence becomes **6**, and it gains the ability to understand **one language** of your choice that you speak.\n\nYour steed serves you as a mount, both in combat and out, and you have an instinctive bond with it that allows you to fight as a seamless unit. While mounted on your steed, you can make any spell you cast that targets only you also target your steed.\n\nWhen the steed drops to 0 hit points, it disappears, leaving behind no physical form. You can also dismiss your steed at any time as an action, causing it to disappear. In either case, casting this spell again summons the same steed, restored to its hit point maximum.\n\nWhile your steed is within 1 mile of you, you can communicate with it telepathically.\n\nYou can’t have more than one steed bonded by this spell at a time. As an action, you can release the steed from its bond at any time, causing it to disappear.",
+        "duration": "Instantaneous",
+        "level": 2,
+        "range": "30 feet",
+        "school": "Conjuration",
+        "ritual": false,
+        "name": "Find Steed",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "b"
+      },
+      {
+        "_id": "9XxpN7R9FW9eXsHvr",
+        "castingTime": "action",
+        "description": "You touch a corpse or other remains. For the duration, the target is protected from decay and can’t become **undead**. The spell also effectively extends the time limit on raising the target from the dead, since days spent under the influence of this spell don’t count against the time limit of spells such as raise dead.",
+        "duration": "10 days",
+        "level": 2,
+        "range": "Touch",
+        "school": "Necromancy",
+        "ritual": true,
+        "name": "Gentle Repose",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a pinch of salt and one copper piece placed on each of the corpse’s eyes, which must remain there for the duration"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "d"
+      },
+      {
+        "_id": "BmrmQEvBrEtGENHeK",
+        "castingTime": "action",
+        "description": "You touch a creature and can end either one disease or one condition afflicting it. The condition can be **blinded**, **deafened**, **paralyzed**, or **poisoned**.",
+        "duration": "Instantaneous",
+        "level": 2,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Lesser Restoration",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "R6HugtpwzGqugwBSZ",
+        "castingTime": "action",
+        "description": "Describe or name an object that is familiar to you. You sense the direction to the object’s location, as lang as that object is within **1,000 feet** of you. If the object is in motion, you know the direction of its movement.\n\nThe spell can locate a specific object known to you, as long as you have seen it up close-within 30 feet-at least once. Alternatively, the spell can locate the nearest object of a particular kind, such as a certain kind of apparel, jewelry, furniture, tool, or weapon.\n\nThis spell can’t locate an object if any thickness of lead, even a thin sheet, blocks a direct path between you and the object.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 2,
+        "range": "Self",
+        "school": "Divination",
+        "ritual": false,
+        "name": "Locate Object",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a forked twig"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "NFbzGjGzRZijgertW",
+        "castingTime": "bonus action",
+        "description": "You touch a nonmagical weapon. Until the spell ends, that weapon becomes a magic weapon with a **+1 bonus** to attack rolls and damage rolls.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 4th level or higher, the bonus increases to +2. When you use a spell slot of 6th level or higher, the bonus increases to +3.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 2,
+        "range": "Touch",
+        "school": "Transmutation",
+        "ritual": false,
+        "name": "Magic Weapon",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "m"
+      },
+      {
+        "_id": "JoNm5ZKowX7BPnBWM",
+        "castingTime": "10 minutes",
+        "description": "Up to **six creatures** of your choice that you can see within range each regain hit points equal to **2d8 + {charismaMod}**. This spell has no effect on **undead** or **constructs**.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the healing increases by 1d8 for each slot level above 2nd.",
+        "duration": "Instantaneous",
+        "level": 2,
+        "range": "30 feet",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Prayer of Healing",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "aTwCeHShGdKqmNQNT",
+        "castingTime": "action",
+        "description": "You touch a creature.If it is **poisoned**, you neutralize the poison. If more than one poison afflicts the target, you neutralize one poison that you know is present, or you neutralize one at random.\n\nFor the duration, the target has **advantage** on **saving throws** against being **poisoned**, and it has **resistance to poison damage**.",
+        "duration": "1 hour",
+        "level": 2,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Protection from Poison",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "Rzeuk2HC7sZ9fBTav",
+        "castingTime": "action",
+        "description": "This spell wards a willing creature you touch and creates a mystic connection between you and the target until the spell ends. While the target is within **60 feet** of you, it gains a **+1 bonus to AC** and **saving throws**, and it has **resistance to all damage**. Also, each time it takes damage, you take the same amount of damage. The spell ends if you drop to 0 hit points or if you and the target become separated by more than **60 feet**. It also ends if the spell is cast again on either of the connected creatures. You can also dismiss the spell as an action.",
+        "duration": "1 hour",
+        "level": 2,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Warding Bond",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a pair of platinum rings worth at least 50 gp each, which you and the target must wear for the duration"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "Fpw6qtzdrLwmnBqKA",
+        "castingTime": "action",
+        "description": "You create a magical zone that guards against deception in a **15-foot-radius sphere** centered on a point of your choice within range. Until the spell ends, a creature that enters the spell’s area for the first time on a turn or starts its turn there must make a DC {DC} **Charisma saving throw**. On a failed save, a creature can’t speak a deliberate lie while in the radius. You know whether each creature succeeds or fails on its saving throw.\n\nAn affected creature is aware of the spell and can thus avoid answering questions to which it would normally respond with a lie. Such a creature can be evasive in its answers as long as it remains within the boundaries of the truth.",
+        "duration": "10 minutes",
+        "level": 2,
+        "range": "60 feet",
+        "school": "Enchantment",
+        "ritual": false,
+        "name": "Zone of Truth",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "c"
+      },
+      {
+        "_id": "JfXqePofKnAPYrNzo",
+        "name": "Aura of Vitality",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self (30-foot radius)",
+        "description": "Healing energy radiates from you in an aura with a **30-foot radius**. Until the spell ends, the aura moves with you, centered on you. You can use a **bonus action** to cause one creature in the aura (including you) to regain **2d6 hit points**."
+      },
+      {
+        "_id": "eMCPeZbSZ2k6qHSpH",
+        "name": "Blinding Smite",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self",
+        "description": "The next time you hit a creature with a **melee weapon attack** during this spell's duration, your weapon flares with bright light, and the attack deals an extra **3d8 radiant damage** to the target. Additionally, the target must succeed on a **Constitution saving throw** or be **blinded** until the spell ends.\n\nA creature blinded by this spell makes another **Constitution saving throw** at the end of each of its turns. On a successful save, it is no longer blinded."
+      },
+      {
+        "_id": "6DypHTQcRq49AijrL",
+        "castingTime": "action",
+        "description": "You create **45 pounds of food** and **30 gallons of water** on the ground or in containers within range, enough to sustain up to fifteen humanoids or five steeds for **24 hours**. The food is bland but nourishing, and spoils if uneaten after 24 hours. The water is clean and doesn’t go bad.",
+        "duration": "Instantaneous",
+        "level": 3,
+        "range": "30 feet",
+        "school": "Conjuration",
+        "ritual": false,
+        "name": "Create Food and Water",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "b"
+      },
+      {
+        "_id": "cE85t7AyJC3FFgiqf",
+        "name": "Crusader's Mantle",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self (30-foot radius)",
+        "description": "Holy power radiates from you in an aura with a **30-foot radius**, awakening boldness in friendly creatures. Until the spell ends, the aura moves with you, centered on you. While in the aura, each nonhostile creature in the aura (including you) deals an extra **1d4 radiant damage** when it hits with a weapon attack."
+      },
+      {
+        "_id": "ueAhhgN6a3RXtKhp5",
+        "castingTime": "action",
+        "description": "A **60-foot-radius sphere** of light spreads out from a point you choose within range. The sphere is **bright light** and sheds **dim light** for an additional **60 feet**.\n\nIf you chose a point on an object you are holding or one that isn’t being worn or carried, the light shines from the object and moves with it. Completely covering the affected object with an opaque object, such as a bowl or a helm, blocks the light.\n\nIf any of this spell’s area overlaps with an area of darkness created by a spell of 3rd level or lower, the spell that created the darkness is dispelled.",
+        "duration": "8 hours",
+        "level": 3,
+        "range": "Touch",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Daylight",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "564WgPXgA6hbrHAfg",
+        "castingTime": "action",
+        "description": "Choose one creature, object, or magical effect within range. Any spell of 3rd level or lower on the target ends. For each spell of 4th level or higher on the target, make an **ability check** using your spellcasting ability. The **DC equals 10 + the spell’s leve**l. On a successful check, the spell ends. \n\n***At Higher Levels.*** When you cast this spell using a spell slot of 4th level or higher, you automatically end the effects of a spell on the target if the spell’s level is equal to or less than the level of the spell slot you used.",
+        "duration": "Instantaneous",
+        "level": 3,
+        "range": "120 feet",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Dispel Magic",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "8jTczwzvCFP8bf4wa",
+        "name": "Elemental Weapon",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Touch",
+        "description": "A nonmagical weapon you touch becomes a magic weapon. Choose one of the following damage types: **acid**, **cold**, **fire**, **lightning**, or **thunder**. For the duration, the weapon has a **+1 bonus** to attack rolls and deals an extra **1d4 damage** of the chosen type when it hits.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 5th or 6th level, the bonus to attack rolls increases to +2 and the extra damage increases to 2d4. When you use a spell slot of 7th level or higher, the bonus increases to +3 and the extra damage increases to 3d4."
+      },
+      {
+        "_id": "vDoo2bkMZoc68bK9S",
+        "castingTime": "1 minute",
+        "description": "You create a **10-foot-radius**, **20-foot-tall cylinder** of magical energy centered on a point on the ground that you can see within range. Glowing runes appear wherever the cylinder intersects with the floor or other surface.\n\nChoose one or more of the following types of creatures: **celestials**, **elementals**, **fey**, **fiends**, or **undead**. The circle affects a creature of the chosen type in the following ways:\n\n- The creature can’t willingly enter the cylinder by nonmagical means. If the creature tries to use teleportation or interplanar travel to do so, it must first succeed on a **DC {DC} Charisma saving throw**.\n- The creature has **disadvantage** on **attack rolls** against targets within the cylinder.\n- Targets within the cylinder can’t be **charmed**, **frightened**, or **possessed** by the creature.\n\nWhen you cast this spell, you can elect to cause its magic to operate in the reverse direction, preventing a creature of the specified type from leaving the cylinder and protecting targets outside it.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 4th level or higher, the duration increases by 1 hour for each slot level above 3rd.",
+        "duration": "1 hour",
+        "level": 3,
+        "range": "10 feet",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Magic Circle",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "holy water or powdered silver and iron worth at least 100 gp, which the spell consumes"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "rq9dezhF9ZzahWiPC",
+        "castingTime": "action",
+        "description": "At your touch, all curses affecting one creature or object end. If the object is a cursed magic item, its curse remains, but the spell breaks its owner’s attunement to the object so it can be removed or discarded.",
+        "duration": "Instantaneous",
+        "level": 3,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Remove Curse",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "egfWGwfSdfjXcKCCB",
+        "castingTime": "action",
+        "description": "You touch a creature that has died within the last minute. That creature returns to life with 1 hit point. This spell can’t return to life a creature that has died of old age, nor can it restore any missing body parts.",
+        "duration": "Instantaneous",
+        "level": 3,
+        "range": "Touch",
+        "school": "Necromancy",
+        "ritual": false,
+        "name": "Revivify",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "diamonds worth 300 gp, which the spell consumes"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "d"
+      },
+      {
+        "_id": "dEfQfTagYei4QLsxg",
+        "name": "Spirit Shroud",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 3,
+        "school": "Necromancy",
+        "color": "d",
+        "range": "Self",
+        "description": "You call forth spirits of the dead, which flit around you for the spell's duration. The spirits are intangible and invulnerable.\n\nUntil the spell ends, any attack you make deals **1d8 extra damage** when you hit a creature within **10 feet of you**. This damage is **radiant**, **necrotic**, or **cold** (your choice when you cast the spell). Any creature that takes this damage **can't regain hit points** until the start of your next turn.\n\nIn addition, any creature of your choice that you can see that starts its turn within **10 feet** of you has its speed reduced by **10 feet** until the start of your next turn.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d8 for every two slot levels above 3rd."
+      },
+      {
+        "_id": "SuM5yabMjGh3jyu7w",
+        "name": "Aura of Life",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 10 minutes",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Self (30-foot radius)",
+        "description": "Life-preserving energy radiates from you in an aura with a **30-foot radius**. Until the spell ends, the aura moves with you, centered on you. Each nonhostile creature in the aura (including you) has **resistance** to **necrotic damage**, and its **hit point maximum** can't be reduced. In addition, a nonhostile, living creature regains 1 hit point when it starts its turn in the aura with 0 hit points."
+      },
+      {
+        "_id": "TfftcanaRp4oaEeh2",
+        "name": "Aura of Purity",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 10 minutes",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Self (30-foot radius)",
+        "description": "Purifying energy radiates from you in an aura with a **30-foot radius**. Until the spell ends, the aura moves with you, centered on you. Each nonhostile creature in the aura (including you) can't become diseased, has **resistance to poison damage**, and has **advantage** on **saving throws** against effects that cause any of the following conditions: **blinded**, **charmed**, **deafened**, **frightened**, **paralyzed**, **poisoned**, and **stunned**."
+      },
+      {
+        "_id": "PMau8ovae9YkQSoFG",
+        "castingTime": "action",
+        "description": "You attempt to send one creature that you can see within range to another plane of existence. The target must succeed on a **DC {DC} Charisma saving throw** or be banished.   \n\nIf the target is native to the plane of existence you’re on, you banish the target to a harmless demiplane. While there, the target is incapacitated. The target remains there until the spell ends, at which point the target reappears in the space it left or in the nearest unoccupied space if that space is occupied.\n\nIf the target is native to a different plane of existence than the one you’re on, the target is banished with a faint popping noise, returning to its home plane. If the spell ends before 1 minute has passed, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied. Otherwise, the target doesn’t return.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 5th level or higher, you can target one additional creature for each slot level above 4th.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 4,
+        "range": "60 feet",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Banishment",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "an item distasteful to the target"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "MeYN6cifpWvPtgXfL",
+        "castingTime": "action",
+        "description": "You touch a creature and grant it a measure of protection from death.\n\nThe first time the target would drop to 0 hit points as a result of taking damage, the target instead drops to 1 hit point, and the spell ends.\n\nIf the spell is still in effect when the target is subjected to an effect that would kill it instantaneously without dealing damage, that effect is instead negated against the target, and the spell ends.",
+        "duration": "8 hours",
+        "level": 4,
+        "range": "Touch",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Death Ward",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "vaWv5Aw9D6fcyR69J",
+        "name": "Find Greater Steed",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "10 minutes",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "30 feet",
+        "description": "You summon a spirit that assumes the form of a loyal, majestic mount. Appearing in an unoccupied space within range, the spirit takes on a form you choose: a **griffon**, a **pegasus**, a **peryton**, a **dire wolf**, a **rhinoceros**, or a **saber-toothed tiger**. The creature has the statistics provided in the Monster Manual for the chosen form, though it is a **celestial**, a **fey**, or a **fiend** (your choice) instead of its normal creature type. Additionally, if it has an **Intelligence** score of **5** or lower, its **Intelligence becomes 6**, and it gains the ability to understand one language of your choice that you speak.\n\nYou control the mount in combat. While the mount is within **1 mile of you**, you can communicate with it telepathically. While mounted on it, you can make any spell you cast that targets only you also target the mount.\n\nThe mount disappears temporarily when it drops to 0 hit points or when you dismiss it as an action. Casting this spell again re-summons the bonded mount, with all its hit points restored and any conditions removed.\n\nYou can't have more than one mount bonded by this spell or find steed at the same time. As an action, you can release a mount from its bond, causing it to disappear permanently.\n\nWhenever the mount disappears, it leaves behind any objects it was wearing or carrying."
+      },
+      {
+        "_id": "AcD3WCNJurYpPD8RK",
+        "castingTime": "action",
+        "description": "Describe or name a creature that is familiar to you. You sense the direction to the creature’s location, as long as that creature is within **1,000 feet** of you. If the creature is moving, you know the direction of its movement. \n\nThe spell can locate a specific creature known to you, or the nearest creature of a specific kind (such as a human or a unicorn), so long as you have seen such a creature up close—within 30 feet—at least once. If the creature you described or named is in a different form, such as being under the effects of a polymorph spell, this spell doesn’t locate the creature.\n\nThis spell can’t locate a creature if running water at least 10 feet wide blocks a direct path between you and the creature.",
+        "duration": "Concentration, up to 1 hour",
+        "level": 4,
+        "range": "Self",
+        "school": "Divination",
+        "ritual": false,
+        "name": "Locate Creature",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a bit of fur from a bloodhound"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "h"
+      },
+      {
+        "_id": "cLKKcuBZrJhRfpCf9",
+        "name": "Staggering Smite",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 4,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self",
+        "description": "The next time you hit a creature with a **melee weapon attack** during this spell's duration, your weapon pierces both body and mind, and the attack deals an extra **4d6 psychic damage** to the target. The target must make a **Wisdom saving throw**. On a failed save, it has **disadvantage** on **attack rolls** and **ability checks**, and can't take **reactions**, until the end of its next turn."
+      },
+      {
+        "_id": "NXHXdZpXqo22ATXhL",
+        "name": "Banishing Smite",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Self",
+        "description": "The next time you hit a creature with a weapon attack before this spell ends, your weapon crackles with force, and the attack deals an extra **5d10 force damage** to the target. Additionally, if this attack reduces the target to **50 hit points or fewer**, you banish it. If the target is native to a different plane of existence than the one you're on, the target disappears, returning to its home plane. If the target is native to the plane you're on, the creature vanishes into a harmless demiplane. While there, the target is incapacitated. It remains there until the spell ends, at which point the target reappears in the space it left or in the nearest unoccupied space if that space is occupied."
+      },
+      {
+        "_id": "WfowQ5CJeF6F2nH6n",
+        "name": "Circle of Power",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 10 minutes",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Self (30-foot radius)",
+        "description": "Divine energy radiates from you, distorting and diffusing magical energy within **30 feet** of you. Until the spell ends, the sphere moves with you, centered on you. For the duration, each friendly creature in the area (including you) has **advantage** on **saving throws** against spells and other magical effects. Additionally, when an affected creature succeeds on a saving throw made against a spell or magical effect that allows it to make a saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw."
+      },
+      {
+        "_id": "j4jBuTMypa4RJ5A2S",
+        "name": "Destructive Wave",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Self (30-foot radius)",
+        "description": "You strike the ground, creating a burst of divine energy that ripples outward from you. Each creature you choose within **30 feet** of you must succeed on a **Constitution saving throw** or take **5d6 thunder damage**, as well as **5d6 radiant** or **necrotic damage** (your choice), and be knocked **prone**. A creature that succeeds on its saving throw takes half as much damage and isn't knocked prone."
+      },
+      {
+        "_id": "CKzvaz44wGb58hJiS",
+        "castingTime": "action",
+        "description": "Shimmering energy surrounds and protects you from fey, undead, and creatures originating from beyond the Material Plane. For the duration, celestials, elementals, fey, fiends, and undead have disadvantage on attack rolls against you.\n\nYou can end the spell early by using either of the following special functions.\n\nBreak Enchantment. As your action, you touch a creature you can reach that is charmed, frightened, or possessed by a celestial, an elemental, a fey, a fiend, or an undead. The creature you touch is no longer charmed, frightened, or possessed by such creatures.\n\nDismissal. As your action, make a melee spell attack against a celestial, an elemental, a fey, a fiend, or an undead you can reach. On a hit, you attempt to drive the creature back to its home plane. The creature must succeed on a DC {DC} Charisma saving throw or be sent back to its home plane (if it isn’t there already). If they aren’t on their home plane, undead are sent to the Shadowfell, and fey are sent to the Feywild.",
+        "duration": "Concentration, up to 1 minute",
+        "level": 5,
+        "range": "Self",
+        "school": "Abjuration",
+        "ritual": false,
+        "name": "Dispel Evil and Good",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "holy water or powdered silver and iron"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "k"
+      },
+      {
+        "_id": "wXjPX5SoK9Q8KaRch",
+        "castingTime": "1 minute",
+        "description": "You place a magical command on a creature that you can see within range, forcing it to carry out some service or refrain from some action or course of activity as you decide. If the creature can understand you, it must succeed on a DC {DC} Wisdom saving throw or become charmed by you for the duration. While the creature is charmed by you, it takes 5d10 psychic damage each time it acts in a manner directly counter to your instructions, but no more than once each day. A creature that can’t understand you is unaffected by the spell.\n\nYou can issue any command you choose, short of an activity that would result in certain death. Should you issue a suicidal command, the spell ends.\n\nYou can end the spell early by using an action to dismiss it. A remove curse, greater restoration, or wish spell also ends it.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 7th or 8th level, the duration is 1 year. When you cast this spell using a spell slot of 9th level, the spell lasts until it is ended by one of the spells mentioned above.",
+        "duration": "30 days",
+        "level": 5,
+        "range": "60 feet",
+        "school": "Enchantment",
+        "ritual": false,
+        "name": "Geas",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "c"
+      },
+      {
+        "_id": "s9h36Twce4dQ29Q98",
+        "name": "Holy Weapon",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "bonus action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Touch",
+        "description": "You imbue a weapon you touch with holy power. Until the spell ends, the weapon emits **bright light** in a **30-foot radius** and **dim light** for an additional **30 feet**. In addition, weapon attacks made with it deal an extra **2d8 radiant damage** on a hit. If the weapon isn't already a magic weapon, it becomes one for the duration.\n\nAs a **bonus action** on your turn, you can dismiss this spell and cause the weapon to emit a burst of radiance. Each creature of your choice that you can see within **30 feet** of the weapon must make a **Constitution saving throw**. On a failed save, a creature takes **4d8 radiant damage**, and it is **blinded** for **1 minute**. On a successful save, a creature takes half as much damage and isn't blinded. At the end of each of its turns, a blinded creature can make a Constitution saving throw, ending the effect on itself on a success."
+      },
+      {
+        "_id": "xBrr7SAf2MdKFyddq",
+        "castingTime": "1 hour",
+        "description": "You return a dead creature you touch to life, provided that it has been dead no longer than 10 days. If the creature’s soul is both willing and at liberty to rejoin the body, the creature returns to life with 1 hit point.\n\nThis spell also neutralizes any poisons and cures nonmagical diseases that affected the creature at the time it died. This spell doesn’t, however, remove magical diseases, curses, or similar effects; if these aren’t first removed prior to casting the spell, they take effect when the creature returns to life. The spell can’t return an undead creature to life. \n\nThis spell closes all mortal wounds, but it doesn’t restore missing body parts. If the creature is lacking body parts or organs integral for its survival—its head, for instance—the spell automatically fails. Coming back from the dead is an ordeal. The target takes a −4 penalty to all attack rolls, saving throws, and ability checks. Every time the target finishes a long rest, the penalty is reduced by 1 until it disappears.",
+        "duration": "Instantaneous",
+        "level": 5,
+        "range": "Touch",
+        "school": "Necromancy",
+        "ritual": false,
+        "name": "Raise Dead",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a diamond worth at least 500 gp, which the spell consumes"
+        },
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "d"
+      },
+      {
+        "_id": "tzQrzPeHooPS9AWRQ",
+        "name": "Summon Celestial",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "Y763XyEkt6TR68x4m",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a golden reliquary worth at least 500 gp"
+        },
+        "ritual": false,
+        "level": 5,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "90 feet",
+        "description": "You call forth a celestial spirit. It manifests in an angelic form in an unoccupied space that you can see within range. This corporeal form uses the Celestial Spirit stat block. When you cast the spell, choose **Avenger** or **Defender**. Your choice determines the creature's attack in its stat block. The creature disappears when it drops to 0 hit points or when the spell ends.\n\nThe creature is an ally to you and your companions. In combat, the creature shares your initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its move to avoid danger.\n\n***At Higher Levels***. When you cast this spell using a spell slot of 6th level or higher, use the higher level wherever the spell's level appears in the stat block."
+      }
+    ],
+    "temporaryHitPoints": [],
+    "items": [
+      {
+        "_id": "9ydBQYGfTSP3s7KaH",
+        "name": "Gold piece",
+        "plural": "Gold pieces",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 1,
+        "color": "n",
+        "parent": {
+          "id": "EcxyfyTizooPM4MgQ",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "e8QkQud4E5gRTFEgM",
+        "name": "Silver piece",
+        "plural": "Silver pieces",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.1,
+        "color": "q",
+        "parent": {
+          "id": "EcxyfyTizooPM4MgQ",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "LSkL4QA8AHZotCwgr",
+        "name": "Copper piece",
+        "plural": "Copper pieces",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.01,
+        "color": "s",
+        "parent": {
+          "id": "EcxyfyTizooPM4MgQ",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "Swf3SAj96A3Ti4JS4",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "TdND9wTEpwpfHcP4t",
+          "collection": "Characters"
+        },
+        "name": "Chain mail",
+        "quantity": 1,
+        "weight": 55,
+        "value": 75,
+        "enabled": true,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "c",
+        "description": "Made of interlocking metal rings, chain mail includes a layer of quilted fabric worn underneath the mail to prevent chafing and to cushion the impact of blows. The suit includes gauntlets."
+      },
+      {
+        "_id": "DxyhnojphtiPFiLgu",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "tZW8Lmi6ELNWiiP4k",
+          "collection": "Containers"
+        },
+        "name": "Blanket",
+        "quantity": 1,
+        "weight": 3,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n",
+        "plural": "Blankets"
+      },
+      {
+        "_id": "Csubb7AxtoPjf3vRd",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "tZW8Lmi6ELNWiiP4k",
+          "collection": "Containers"
+        },
+        "name": "Candle",
+        "quantity": 10,
+        "weight": 0,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "For 1 hour, a candle sheds bright light in a 5-foot radius and dim light for an additional 5 feet.",
+        "plural": "Candles"
+      },
+      {
+        "_id": "8DW6q8cx4abcQo6SL",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "tZW8Lmi6ELNWiiP4k",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "qR4ttgw5q3fwDmPLj",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "tZW8Lmi6ELNWiiP4k",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 2,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "tAh7AMcKMLAyKnZgp",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "tZW8Lmi6ELNWiiP4k",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "xHCZXNTSnsdsyD7dS",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "tZW8Lmi6ELNWiiP4k",
+          "collection": "Containers"
+        },
+        "name": "Alms box",
+        "quantity": 1,
+        "weight": 0,
+        "value": 0,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n"
+      },
+      {
+        "_id": "Hb4Rjqv6F8HAaJyJG",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "tZW8Lmi6ELNWiiP4k",
+          "collection": "Containers"
+        },
+        "name": "Block of Incense",
+        "quantity": 2,
+        "weight": 0,
+        "value": 0,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "n",
+        "plural": "Blocks of Incense"
+      },
+      {
+        "_id": "tGocT7HticyZ5pBGb",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "tZW8Lmi6ELNWiiP4k",
+          "collection": "Containers"
+        },
+        "name": "Censer",
+        "quantity": 1,
+        "weight": 0,
+        "value": 0,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n"
+      },
+      {
+        "_id": "Lf8KdLPZN8MyGokHT",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "tZW8Lmi6ELNWiiP4k",
+          "collection": "Containers"
+        },
+        "name": "Vestments",
+        "quantity": 1,
+        "weight": 0,
+        "value": 0,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "h"
+      },
+      {
+        "_id": "dSnKaafFisdXXiiKM",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "QYJYGECA3Z9KmMSma",
+          "collection": "Containers"
+        },
+        "name": "Bedroll",
+        "quantity": 1,
+        "weight": 7,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n",
+        "plural": "Bedrolls"
+      },
+      {
+        "_id": "SyZTdS3hoDD5ATiCx",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "QYJYGECA3Z9KmMSma",
+          "collection": "Containers"
+        },
+        "name": "Mess kit",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl.",
+        "plural": "Mess kits"
+      },
+      {
+        "_id": "qZ6ia2W6HNj6GMxdK",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "QYJYGECA3Z9KmMSma",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "Ln863nXQQySNMKLsH",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "QYJYGECA3Z9KmMSma",
+          "collection": "Containers"
+        },
+        "name": "Torch",
+        "quantity": 10,
+        "weight": 1,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+        "plural": "Torches"
+      },
+      {
+        "_id": "6b9hYpg3FXmdQusWg",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "QYJYGECA3Z9KmMSma",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 10,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "QJAJjxmhHQzoRFRTp",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "QYJYGECA3Z9KmMSma",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "9Aq29MDoabqBF5pPB",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "parent": {
+          "id": "QYJYGECA3Z9KmMSma",
+          "collection": "Containers"
+        },
+        "name": "Rope, hempen (50 feet)",
+        "quantity": 1,
+        "weight": 10,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+        "plural": "Ropes, hempen (50 feet)"
+      }
+    ],
+    "containers": [
+      {
+        "_id": "EcxyfyTizooPM4MgQ",
+        "name": "Coin Pouch",
+        "charId": "TdND9wTEpwpfHcP4t",
+        "isCarried": true,
+        "description": "A sturdy pouch for coins",
+        "color": "n",
+        "weight": 0,
+        "value": 0
+      },
+      {
+        "_id": "tZW8Lmi6ELNWiiP4k",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "TdND9wTEpwpfHcP4t",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Priest's pack"
+      },
+      {
+        "_id": "QYJYGECA3Z9KmMSma",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "TdND9wTEpwpfHcP4t",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Explorer's pack"
+      }
+    ]
+  }
+}

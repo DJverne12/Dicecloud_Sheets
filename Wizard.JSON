@@ -1,0 +1,2078 @@
+{
+  "character": {
+    "_id": "pyxKFdyQXpHyTs37v",
+    "alignment": "",
+    "color": "d",
+    "gender": "Basic",
+    "name": "Wizard",
+    "owner": "4uds9Fz5vxJ5zjMwd",
+    "picture": "https://wa-cdn.nyc3.digitaloceanspaces.com/user-data/production/d2b323fa-6a97-4a28-965a-8821817ff5d4/uploads/images/915e396d2330adbbb1d6c87c395333b9.webp",
+    "race": "Basic",
+    "readers": [],
+    "urlName": "Wizard",
+    "writers": [
+      "3N7YvA3BNS7w5TvCk",
+      "w9LLoTf8adrCutRH7",
+      "jmvMnFhdhp9Y6zdim",
+      "XHqbHoBYQqmd5QYLc",
+      "qNM2CS3d8StGvCi2B",
+      "yWJ5DCTJbM6kMzCxT",
+      "Ynhfe7Rbq2Pk3t9nz",
+      "hWZJYcTgBTWfTwxtn",
+      "3QaqztMzJHCrkfCHe",
+      "GznwTYBjaLusJh5pc"
+    ],
+    "description": "",
+    "personality": "",
+    "ideals": "",
+    "bonds": "",
+    "flaws": "",
+    "backstory": "",
+    "strengthSave": {
+      "ability": "strength"
+    },
+    "dexteritySave": {
+      "ability": "dexterity"
+    },
+    "constitutionSave": {
+      "ability": "constitution"
+    },
+    "intelligenceSave": {
+      "ability": "intelligence"
+    },
+    "wisdomSave": {
+      "ability": "wisdom"
+    },
+    "charismaSave": {
+      "ability": "charisma"
+    },
+    "acrobatics": {
+      "ability": "dexterity"
+    },
+    "animalHandling": {
+      "ability": "wisdom"
+    },
+    "arcana": {
+      "ability": "intelligence"
+    },
+    "athletics": {
+      "ability": "strength"
+    },
+    "deception": {
+      "ability": "charisma"
+    },
+    "history": {
+      "ability": "intelligence"
+    },
+    "insight": {
+      "ability": "wisdom"
+    },
+    "intimidation": {
+      "ability": "charisma"
+    },
+    "investigation": {
+      "ability": "intelligence"
+    },
+    "medicine": {
+      "ability": "wisdom"
+    },
+    "nature": {
+      "ability": "intelligence"
+    },
+    "perception": {
+      "ability": "wisdom"
+    },
+    "performance": {
+      "ability": "charisma"
+    },
+    "persuasion": {
+      "ability": "charisma"
+    },
+    "religion": {
+      "ability": "intelligence"
+    },
+    "sleightOfHand": {
+      "ability": "dexterity"
+    },
+    "stealth": {
+      "ability": "dexterity"
+    },
+    "survival": {
+      "ability": "wisdom"
+    },
+    "initiative": {
+      "ability": "dexterity"
+    },
+    "dexterityArmor": {
+      "ability": "dexterity"
+    },
+    "settings": {
+      "experiencesInc": 20,
+      "useVariantEncumbrance": false,
+      "useStandardEncumbrance": true,
+      "hideSpellcasting": false,
+      "viewPermission": "whitelist",
+      "swapStatAndModifier": false,
+      "exportFeatures": true,
+      "exportAttacks": true,
+      "exportDescription": true
+    },
+    "strength": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "dexterity": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "constitution": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "intelligence": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "wisdom": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "charisma": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "hitPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "tempHP": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "experience": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "proficiencyBonus": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "speed": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "weight": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "age": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ageRate": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "armor": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "carryMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level1SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level2SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level3SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level4SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level5SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level6SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level7SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level8SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level9SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ki": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "sorceryPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rages": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "superiorityDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "expertiseDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rageDamage": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d6HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d8HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d10HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d12HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "acidMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "bludgeoningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "coldMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "fireMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "forceMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "lightningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "necroticMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "piercingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "poisonMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "psychicMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "radiantMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "slashingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "thunderMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "deathSave": {
+      "pass": 0,
+      "fail": 0,
+      "canDeathSave": true,
+      "stable": false
+    }
+  },
+  "collections": {
+    "actions": [],
+    "attacks": [
+      {
+        "_id": "XHx9qBni6HwSjo2Hn",
+        "attackBonus": "DC Dex save",
+        "details": "range 60 feet, 2 targets within 5 feet",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "acid",
+        "name": "Acid Splash",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Z6v2zAfkvMBsxDF2c",
+          "collection": "Spells"
+        },
+        "color": "q",
+        "enabled": false
+      },
+      {
+        "_id": "tsjftrE2nRfAyTd29",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "SMBGcbvdyvieDW8Pv",
+          "collection": "Spells"
+        },
+        "attackBonus": "attackBonus",
+        "damage": "{floor((Level+1)/6)+1}d10",
+        "damageType": "necrotic",
+        "name": "Chill Touch",
+        "color": "q",
+        "enabled": false,
+        "details": "and it can't regain Hit Points until the end of your next turn."
+      },
+      {
+        "_id": "gwfT9mP2Rm5iMFpJw",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cjLBmoJRfPwoeYQvp",
+          "collection": "Spells"
+        },
+        "attackBonus": "DC Dex save",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "fire",
+        "name": "Create Bonfire",
+        "color": "q",
+        "enabled": false,
+        "details": "5-foot cube"
+      },
+      {
+        "_id": "HyyEcm3j4kavcuwxx",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "siAz5DuNKX3b4jZq9",
+          "collection": "Spells"
+        },
+        "attackBonus": "attackBonus",
+        "damage": "1d10",
+        "damageType": "fire",
+        "name": "Fire Bolt",
+        "color": "q",
+        "enabled": false,
+        "details": "A flammable object hit by this spell starts burning if it isn't being worn or carried."
+      },
+      {
+        "_id": "L9fnWz2yqPyfubMuM",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "yCryebELHF4aD8sgm",
+          "collection": "Spells"
+        },
+        "attackBonus": "Con save DC",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "cold",
+        "name": "Frostbite",
+        "color": "q",
+        "enabled": false,
+        "details": "it has disadvantage on the next weapon attack roll it makes before the end of its next turn."
+      },
+      {
+        "_id": "Lo5E5SB4tcmS9o3Fa",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "sL5WLKtEsGaaqPMkR",
+          "collection": "Spells"
+        },
+        "attackBonus": "DC Con save",
+        "damage": "{floor((Level+1)/6)+1}d10",
+        "damageType": "fire",
+        "name": "Infestation",
+        "color": "q",
+        "enabled": false,
+        "details": "Roll a d4 for the direction: 1, north; 2, south; 3, east; or 4, west. This movement doesn't provoke opportunity attacks, and if the direction rolled is blocked, the target doesn't move."
+      },
+      {
+        "_id": "REDzF2i7pobkxsraZ",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "mYNLT58DeTy7NMrgu",
+          "collection": "Spells"
+        },
+        "attackBonus": "DC Str save",
+        "damage": "{floor((Level+1)/6)+1}d8",
+        "damageType": "lightning",
+        "name": "Lightning Lure",
+        "color": "q",
+        "enabled": false,
+        "details": "if ends within 5 feet"
+      },
+      {
+        "_id": "cXyp4oeg5sRwzRRqr",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "rX9QvJiydzw3ZWKPm",
+          "collection": "Spells"
+        },
+        "attackBonus": "Int: DC",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "psychic",
+        "name": "Mind Sliver",
+        "color": "q",
+        "enabled": false,
+        "details": "subtract 1d4 from the next saving throw it makes before the end of your next turn."
+      },
+      {
+        "_id": "iCs7FdA98MZnxjLfR",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "6dPyab5SSBZqmkjqf",
+          "collection": "Spells"
+        },
+        "attackBonus": "DC Con save",
+        "damage": "{floor((Level+1)/6)+1}d12",
+        "damageType": "poison",
+        "name": "Poison Spray",
+        "color": "q",
+        "enabled": false
+      },
+      {
+        "_id": "wL584qh4vvPPJMRa4",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "sEpuy36WdkSwHcXtz",
+          "collection": "Spells"
+        },
+        "attackBonus": "attackBonus",
+        "damage": "{floor((Level+1)/6)+1}d8",
+        "damageType": "cold",
+        "name": "Ray of Frost",
+        "color": "q",
+        "enabled": false,
+        "details": "range 60 feet, target speed reduced by 10ft on hit"
+      },
+      {
+        "_id": "K6SKb7X8NrhMGkPgn",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "aWoZw2KFvHHEj6jhD",
+          "collection": "Spells"
+        },
+        "attackBonus": "attackBonus",
+        "damage": "{floor((Level+1)/6)+1}d8",
+        "damageType": "lightning",
+        "name": "Shocking Grasp",
+        "color": "q",
+        "enabled": false,
+        "details": "it can't make Opportunity Attacks until the start of its next turn."
+      },
+      {
+        "_id": "N6EheLcYbm2oFb72N",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "6STLX7c5vxdraN6DW",
+          "collection": "Spells"
+        },
+        "attackBonus": "DC Dex save",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "force",
+        "name": "Sword Burst",
+        "color": "q",
+        "enabled": false,
+        "details": "(5-foot radius)"
+      },
+      {
+        "_id": "x6b3xCE43TFDYseAE",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "NJTmmntrnsQ9eC9p6",
+          "collection": "Spells"
+        },
+        "attackBonus": "DC Con save",
+        "damage": "{floor((Level+1)/6)+1}d6",
+        "damageType": "thunder",
+        "name": "Thunderclap",
+        "color": "q",
+        "enabled": false,
+        "details": "Self (5-foot emanation)"
+      },
+      {
+        "_id": "Mu9QTkrsuWRCoxCyR",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "EMD3b2JnYojm5kC8B",
+          "collection": "Spells"
+        },
+        "attackBonus": "DC Wis save",
+        "damage": "{floor((Level+1)/6)+1}d8",
+        "damageType": "necrotic",
+        "name": "Toll the Dead",
+        "color": "q",
+        "enabled": false,
+        "details": "If the target is missing any of its Hit Points, it instead takes 1d12 Necrotic damage."
+      },
+      {
+        "_id": "7qFkzqztzzHGCDLRm",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cjcHuwbb5APYEN5tm",
+          "collection": "Spells"
+        },
+        "attackBonus": "attackBonus",
+        "damage": "1d10",
+        "damageType": "fire",
+        "name": "True Strike",
+        "color": "q",
+        "enabled": false
+      }
+    ],
+    "buffs": [],
+    "classes": [
+      {
+        "_id": "Xp79W2pvjmEWSpreN",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "name": "Wizard",
+        "level": 1,
+        "createdAt": "2021-12-14T15:39:59.936Z",
+        "color": "d"
+      }
+    ],
+    "conditions": [],
+    "customBuffs": [],
+    "effects": [
+      {
+        "_id": "4TpYLBQh5TWrPjbtk",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "name": "Constitution modifier for each level",
+        "stat": "hitPoints",
+        "operation": "add",
+        "calculation": "level * constitutionMod",
+        "parent": {
+          "id": "pyxKFdyQXpHyTs37v",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "nz3w2ayHpLA5rkNrk",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "name": "Proficiency bonus by level",
+        "stat": "proficiencyBonus",
+        "operation": "add",
+        "calculation": "floor(level / 4 + 1.75)",
+        "parent": {
+          "id": "pyxKFdyQXpHyTs37v",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "Jr8GNKHehrMATAf5p",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "name": "Dexterity Armor Bonus",
+        "stat": "armor",
+        "operation": "add",
+        "calculation": "dexterityArmor",
+        "parent": {
+          "id": "pyxKFdyQXpHyTs37v",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "dEAd5umTSwe3umAXG",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "name": "Natural Armor",
+        "stat": "armor",
+        "operation": "base",
+        "value": 10,
+        "parent": {
+          "id": "pyxKFdyQXpHyTs37v",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "ju4mQvZn2ZNnXwuSQ",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "name": "Natural Carrying Capacity",
+        "stat": "carryMultiplier",
+        "operation": "base",
+        "value": 1,
+        "parent": {
+          "id": "pyxKFdyQXpHyTs37v",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "QeQqNcCG8DKLKxRbk",
+        "stat": "strength",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "mfcbCML7sBwenBxGb",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "Eiv4BRGf3AtoD4kFT",
+        "stat": "dexterity",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "mfcbCML7sBwenBxGb",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "BJzZiguLDeFJpyo3J",
+        "stat": "constitution",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "mfcbCML7sBwenBxGb",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "LQQZ9zhJo96bjuNLg",
+        "stat": "intelligence",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "mfcbCML7sBwenBxGb",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "k9AmcQkBJhKTEuAnM",
+        "stat": "wisdom",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "mfcbCML7sBwenBxGb",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "oyh2b9TkuuFvRS6nT",
+        "stat": "charisma",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "mfcbCML7sBwenBxGb",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "oxikke3m5n5ZL9nww",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "hitPoints",
+        "calculation": "6 + (max(WizardLevel - 1, 0) *4)"
+      },
+      {
+        "_id": "eoLTX7hZ3SGAQ48sD",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "add",
+        "enabled": true,
+        "stat": "d6HitDice",
+        "calculation": "WizardLevel"
+      },
+      {
+        "_id": "KgNsD9uB3nyaSZjp4",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level1SpellSlots",
+        "calculation": "2 + min(WizardLevel-1, 2)"
+      },
+      {
+        "_id": "cZnbuvMP6r6Y8MeLb",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level2SpellSlots",
+        "calculation": "min(max(WizardLevel-(3-1), 0), 1)*2 + min(max(WizardLevel-(4-1), 0), 1)"
+      },
+      {
+        "_id": "tXNHDfEQQb4dGw4fA",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level3SpellSlots",
+        "calculation": "min(max(WizardLevel-(5-1), 0), 1)*2 + min(max(WizardLevel-(6-1), 0), 1)"
+      },
+      {
+        "_id": "RvQpahkLvM5vqywJ9",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level4SpellSlots",
+        "calculation": "min(max(WizardLevel-(7-1), 0), 3)"
+      },
+      {
+        "_id": "bbgKZTFtF7FEkghKm",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level5SpellSlots",
+        "calculation": "min(max(WizardLevel-(9-1), 0), 2) + min(max(WizardLevel-(18-1), 0), 1)"
+      },
+      {
+        "_id": "Xcti3viZdurxWd74N",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level6SpellSlots",
+        "calculation": "min(max(WizardLevel-(11-1), 0), 1) + min(max(WizardLevel-(19-1), 0), 1)"
+      },
+      {
+        "_id": "avL4NEGhKmQPdvCeX",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level7SpellSlots",
+        "calculation": "min(max(WizardLevel-(13-1), 0), 1) + min(max(WizardLevel-(20-1), 0), 1)"
+      },
+      {
+        "_id": "X7Doc4osTRMg8EGao",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level8SpellSlots",
+        "calculation": "min(max(WizardLevel-(15-1), 0), 1)"
+      },
+      {
+        "_id": "Z4Tm3CnnvzBX3z5pH",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level9SpellSlots",
+        "calculation": "min(max(WizardLevel-(17-1), 0), 1)"
+      },
+      {
+        "_id": "5XAD7NgiHxvxybR3Q",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "pyxKFdyQXpHyTs37v",
+          "collection": "Characters",
+          "group": "racial"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "speed"
+      }
+    ],
+    "experience": [],
+    "features": [
+      {
+        "_id": "mfcbCML7sBwenBxGb",
+        "name": "Base Ability Scores",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "q"
+      },
+      {
+        "_id": "6Z9vsRiXfx8vB2FNf",
+        "name": "Arcane Recovery",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "d",
+        "description": "Recover {ceil(WizardLevel / 2)} Spell Slot{if(WizardLevel<4,\"\",\"s\" )} up to 5th  \n---\nYou have learned to regain some of your magical energy by studying your spellbook. Once per day when you finish a **short rest**, you can choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your wizard level (rounded up), and none of the slots can be 6th level or higher.\n\nFor example, if you're a 4th-level wizard, you can recover up to two levels worth of spell slots.\n\nYou can recover either a 2nd-level spell slot or two 1st-level spell slots.",
+        "uses": "1"
+      },
+      {
+        "_id": "4NHw6YGko6acMwirw",
+        "name": "Spellcasting",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "d",
+        "description": "As a student of arcane magic, you have a spellbook containing spells that show the first glimmerings of your true power.\n\n---\n<h3>**Cantrips**</h3>\nYou know **{3 + min(floor(WizardLevel/4),1)+ min(floor(WizardLevel/10),1)} cantrips.**  \nYou know three Wizard cantrips of your choice. Whenever you finish a **Long Rest**, you can replace one of your cantrips from this feature with another Wizard cantrip of your choice.\n\n\n<h3>**Spellbook**</h3>\n Your wizardly apprenticeship culminated in the creation of a unique book: your spellbook. It is a Tiny object that weighs 3 pounds, contains 100 pages, and can be read only by you or someone casting Identify. You determine the book's appearance and materials, such as a gilt-edged tome or a collection of vellum bound with twine.\n\nThe book contains the level 1+ spells you know. It starts with six level 1 Wizard spells of your choice. \n\nWhenever you gain a Wizard level after 1, add **two Wizard spells** of your choice to your spellbook. Each of these spells must be of a level for which you have spell slots, as shown in the Wizard Features table. The spells are the culmination of arcane research you do regularly.\n\n<h3>**Spell Slots**</h3> \nThe Wizard Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.\n\n<h3>**Prepared Spells of Level 1+**</h3>\nYou prepare the list of wizard spells that are available for you to cast. To do so, choose a number of wizard spells from your spellbook equal to **({if(WizardLevel>=20,25,if(WizardLevel>=19,24,if(WizardLevel>=18,23,if(WizardLevel>=17,22,if(WizardLevel>=16,21,if(WizardLevel>=15,19,if(WizardLevel>=14,18,if(WizardLevel>=13,17,if(WizardLevel>=12,16,if(WizardLevel>=11,16,if(WizardLevel>=10,15,if(WizardLevel>=9,14,if(WizardLevel>=8,12,if(WizardLevel>=7,11,if(WizardLevel>=6,10,if(WizardLevel>=5,9,if(WizardLevel>=4,7,if(WizardLevel>=3,6,if(WizardLevel>=2,5,4)))))))))))))))))))})** The spells must be of a level for which you have spell slots.\n\nIf another Wizard feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Wizard spells for you.\n\n<h3>**Changing Your Prepared Spells**</h3> \nYou can change your list of prepared spells when you finish a long rest. Preparing a new list of wizard spells requires time spent studying your spellbook and memorizing the incantations and gestures you must make to cast the spell: at least 1 minute per spell level for each spell on your list.\n\n<h3>**Spellcasting Ability**</h3> \nIntelligence is your spellcasting ability for your Wizard spells.<br>\n**Spell save DC** = 8 + your proficiency bonus + your Intelligence modifier **({8 + proficiencyBonus + intelligenceMod})**  <br>\n**Spell attack modifier** = your proficiency bonus + your Intelligence modifier **({ proficiencyBonus + intelligenceMod})**\n\n<h3>**Spellcasting Focus**</h3> \nYou can use an Arcane Focus or your spellbook as a Spellcasting Focus for your Wizard spells."
+      },
+      {
+        "_id": "t9MbvcCAoMaDv4AFn",
+        "name": "Ritual Adept",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "d",
+        "description": "You can cast any spell as a **Ritual** if that spell has the Ritual tag and the spell is in your spellbook. You **needn't** have the spell prepared, but you must read from the book to cast a spell in this way."
+      }
+    ],
+    "notes": [
+      {
+        "_id": "ngcAzcpZTm8hGKvDh",
+        "name": "Things you need to choose",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "color": "d",
+        "description": "<h3>Proficiencies</h3>\n2 Skills: Arcana, History, Insight, Investigation, Medicine, Nature, and Religion.\n<h3>Starting equipment</h3>\n- a quarterstaff or a dagger  \n- a component pouch or an arcane focus  \n- a scholar's pack or an explorer's pack  "
+      }
+    ],
+    "proficiencies": [
+      {
+        "_id": "RQoiSdit3erSEvp3p",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Simple Weapons"
+      },
+      {
+        "_id": "iTuduEWx3ehhki9cM",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "intelligenceSave"
+      },
+      {
+        "_id": "ciKSNMZAJyQ2GBW8p",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "wisdomSave"
+      },
+      {
+        "_id": "FnJe8csNZKRge4sDi",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "Mi2DRkbnWrcPyHi4p",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "Xp79W2pvjmEWSpreN",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      }
+    ],
+    "spellLists": [
+      {
+        "_id": "cDsngvdtJPs9iSmgo",
+        "name": "Wizard Spells",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "saveDC": "8 + intelligenceMod + proficiencyBonus",
+        "attackBonus": "intelligenceMod + proficiencyBonus",
+        "color": "d",
+        "settings": {
+          "showUnprepared": true
+        },
+        "maxPrepared": "if(WizardLevel>=20,25,if(WizardLevel>=19,24,if(WizardLevel>=18,23,if(WizardLevel>=17,22,if(WizardLevel>=16,21,if(WizardLevel>=15,19,if(WizardLevel>=14,18,if(WizardLevel>=13,17,if(WizardLevel>=12,16,if(WizardLevel>=11,16,if(WizardLevel>=10,15,if(WizardLevel>=9,14,if(WizardLevel>=8,12,if(WizardLevel>=7,11,if(WizardLevel>=6,10,if(WizardLevel>=5,9,if(WizardLevel>=4,7,if(WizardLevel>=3,6,if(WizardLevel>=2,5,4)))))))))))))))))))",
+        "description": "<h3>Your Spellbook</h3>\nThe spells that you add to your spellbook as you gain levels reflect the arcane research you conduct on your own, as well as intellectual breakthroughs you have had about the nature of the multiverse. You might find other spells during your adventures. You could discover a spell recorded on a scroll in an evil wizard's chest, for example, or in a dusty tome in an ancient library.\n\nA spellbook doesn't contain cantrips.\n\nThe spells you add to your spellbook as you gain levels reflect your ongoing magical research, but you might find other spells during your adventures that you can add to the book. You could discover a Wizard spell on a Spell Scroll, for example, and then copy it into your spellbook.\n\n**Copying a Spell into the Book.** When you find a level 1+ Wizard spell, you can copy it into your spellbook if it's of a level you can prepare and if you have time to copy it. For each level of the spell, the transcription takes 2 hours and costs 50 GP. Afterward you can prepare the spell like the other spells in your spellbook.\n\n**Copying the Book.** You can copy a spell from your spellbook into another book. This is like copying a new spell into your spellbook but faster, since you already know how to cast the spell. You need spend only 1 hour and 10 GP for each level of the copied spell.\n\nIf you lose your spellbook, you can use the same procedure to transcribe the Wizard spells that you have prepared into a new spellbook. Filling out the remainder of the new book requires you to find new spells to do so. For this reason, many wizards keep a backup spellbook.\n\n**The Book's Appearance.** Your spellbook is a unique compilation of spells, with its own decorative flourishes and margin notes. It might be a plain, functional leather volume that you received as a gift from your master, a finely bound gilt-edged tome you found in an ancient library, or even a loose collection of notes scrounged together after you lost your previous spellbook in a mishap."
+      },
+      {
+        "_id": "Jf2GQE6bhhmm8YFPt",
+        "name": "All spells (Remove after spells chosen)",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "saveDC": "0",
+        "attackBonus": "0",
+        "color": "q",
+        "settings": {
+          "showUnprepared": true
+        },
+        "maxPrepared": "0"
+      }
+    ],
+    "spells": [
+      {
+        "_id": "Z6v2zAfkvMBsxDF2c",
+        "castingTime": "action",
+        "description": "You create an acidic bubble at a point within range, where it explodes in a **5-foot-radius Sphere**. Each creature in that Sphere must succeed on a Dexterity saving throw **({DC})** or take **{floor((Level+1)/6)+1}d6 Acid** damage.\n\n***Cantrip Upgrade***. The damage **increases** by **1d6** when you reach levels **5** (2d6), **11** (3d6), and **17** (4d6).",
+        "duration": "Instantaneous",
+        "level": 0,
+        "range": "60 feet",
+        "school": "Evocation",
+        "ritual": false,
+        "name": "Acid Splash",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "color": "a"
+      },
+      {
+        "_id": "zyqgXPnd6fCFpwsoC",
+        "name": "Blade Ward",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Abjuration",
+        "color": "j",
+        "description": "Whenever **a creature** makes an **attack roll** against you **before** the spell **ends**, the attacker subtracts **1d4** from the **attack roll**.",
+        "range": "Self"
+      },
+      {
+        "_id": "tjJXXDo3q2QERLmMG",
+        "name": "Booming Blade",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "1 round",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "(a melee weapon worth at least 1 sp)"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "description": "You brandish the weapon used in the spell's casting and make a melee attack with it against one creature within **5 feet of you**. On a hit, the target suffers the **weapon attack's** normal effects and then becomes sheathed in booming energy until the **start** of your next turn. If the target willingly moves **5 feet** or more before then, the target takes **1d8 thunder damage**, and the spell ends.\n\n***Cantrip Upgrade.*** This spell's damage increases when you reach certain levels. At 5th level, the melee attack deals an extra **1d8 thunder damage** to the target on a hit, and the damage the target takes for moving increases to **2d8**. Both damage rolls increase by **1d8** at 11th level (**2d8** and **3d8**) and again at 17th level (**3d8** and **4d8**).",
+        "range": "Self (5-foot radius)"
+      },
+      {
+        "_id": "SMBGcbvdyvieDW8Pv",
+        "name": "Chill Touch",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Necromancy",
+        "color": "d",
+        "description": "Channeling the chill of the grave, make a **melee spell attack** against a target within reach. On a hit, the target takes **{floor((Level+1)/6)+1}d10** Necrotic damage, **and** it **can't regain Hit Points** until the end of **your next turn**.\n\n***Cantrip Upgrade***. The damage increases by **1d10** when you reach levels **5** (2d10), **11** (3d10), and **17** (4d10).",
+        "range": "Touch"
+      },
+      {
+        "_id": "RBQBYdQtnGRqRBE6R",
+        "name": "Control Flames",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous or 1 hour (see below)",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "description": "You choose **nonmagical flame** that you can see within range and that fits within a **5-foot cube**. You affect it in one of the following ways:\n\n- You **instantaneously** expand the flame **5 feet** in one direction, provided that wood or other **fuel is present** in the new location.\n- You instantaneously **extinguish** the flames within the cube.\n- You **double or halve** the area of **bright** light and **dim* light cast by the flame, **change** its **color**, or **both**. The change lasts for **1 hour**.\n- You cause **simple shapes**—such as the vague form of a creature, an inanimate object, or a location—to appear **within** the flames and animate **as you like**. The shapes last for **1 hour**.<br>\n\nIf you cast this spell **multiple times**, you can have **up to three** non-instantaneous effects created by it active **at a time**, and you can **dismiss** such an effect as an **action**.",
+        "range": "60 feet"
+      },
+      {
+        "_id": "cjLBmoJRfPwoeYQvp",
+        "name": "Create Bonfire",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Conjuration",
+        "color": "b",
+        "description": "You create a bonfire on ground that you can see within range. Until the spell ends, the magic bonfire fills a **5-foot cube**. Any creature in the bonfire's space when you cast the spell must succeed on a **Dexterity saving throw** or take **1d8 fire** damage. A creature must also make the **saving throw** when it moves into the bonfire's space for the **first time** on a turn or **ends** its turn there.\n\nThe bonfire ignites flammable objects in its area that aren't being worn or carried.\n\n***Cantrip Upgrade.*** The damage increases by **1d8** when you reach 5th level (**2d8**), 11th level (**3d8**), and 17th level (**4d8**).",
+        "range": "60 feet"
+      },
+      {
+        "_id": "2NzJzctMjHdWNA2qT",
+        "name": "Dancing Lights",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a bit of phosphorus or wychwood, or a glowworm"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Illusion",
+        "color": "f",
+        "description": "You create up to **four torch-size lights** within **range**, making them appear as torches, lanterns, or glowing orbs that hover for the duration. Alternatively, you combine the four lights into one glowing **Medium** form that is vaguely **humanlike**. Whichever form you choose, each light sheds **Dim Light** in a **10-foot radius**.\n\nAs a **Bonus Action**, you can move the lights up to **60 feet** to a space within range. A light must be within **20 feet** of another light created by this spell, and a light vanishes if it exceeds the spell's range.",
+        "range": "120 feet"
+      },
+      {
+        "_id": "mCXN9u3g5oyq3CoYi",
+        "name": "Elementalism",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "description": "You exert control over the elements, creating one of the following effects within range.\n\n***Beckon Air.*** You create a breeze strong enough to ripple cloth, stir dust, rustle leaves, and close open doors and shutters, all in a **5-foot Cube**. Doors and shutters being held open by someone or something aren't affected.\n\n***Beckon Earth.*** You create a thin shroud of dust or sand that covers surfaces in a **5-foot-square area**, or you cause a single word to appear in your handwriting in a patch of dirt or sand.\n\n***Beckon Fire.*** You create a thin cloud of harmless embers and colored, scented smoke in a **5-foot Cube**. You choose the color and scent, and the embers can light candles, torches, or lamps in that area. The smoke's scent lingers for 1 minute.\n\n***Beckon Water.*** You create a spray of cool mist that lightly dampens creatures and objects in a **5-foot Cube**. Alternatively, you create **1 cup of clean water** either in an open container or on a surface, and the water evaporates in **1 minute**.\n\n***Sculpt Element.*** You cause dirt, sand, fire, smoke, mist, or water that can fit in a **1-foot Cube** to assume a crude shape (such as that of a creature) for **1 hour**.",
+        "range": "30 feet"
+      },
+      {
+        "_id": "siAz5DuNKX3b4jZq9",
+        "name": "Fire Bolt",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "description": "You hurl a mote of fire at a creature or an object within range. Make a ranged spell attack against the target. On a hit, the target takes **1d10 Fire damage**. A flammable object hit by this spell starts **burning** if it isn't being worn or carried.\n\n***Cantrip Upgrade.*** The damage increases by **1d10** when you reach levels 5 (**2d10**), 11 (**3d10**), and 17 (**4d10**).",
+        "range": "120 feet"
+      },
+      {
+        "_id": "aWATX2PrrcWuJ4gKe",
+        "name": "Friends",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": true,
+          "material": "some makeup"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Enchantment",
+        "color": "c",
+        "description": "You magically emanate a **sense of friendship** toward **one** creature you can **see** within range. The target must succeed on a **Wisdom saving throw ({DC})**or have the **Charmed** condition for the duration. The target **succeeds automatically** if it **isn't** a **Humanoid**, if you're **fighting** it, or if you have **cast this spell** on **it** within the past **24 hours**.\n\nThe spell **ends** early if the target takes **damage** or if you make an **attack roll**, deal **damage**, or **force** anyone to make a **saving throw**. When the spell **ends**, the target **knows** it was **Charmed** by you.",
+        "range": "10 feet"
+      },
+      {
+        "_id": "yCryebELHF4aD8sgm",
+        "name": "Frostbite",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "description": "You cause numbing frost to form on one creature that you can see within range. The target must make a **Constitution saving throw ({DC})**. On a **failed save**, the target takes **1d6 cold damage**, and it has **disadvantage** on the next **weapon attack** roll it makes before the end of its next turn.\n\n***Cantrip Upgrade.*** The spell's damage increases by **1d6** when you reach 5th level (**2d6**), 11th level (**3d6**), and 17th level (**4d6**).",
+        "range": "60 feet"
+      },
+      {
+        "_id": "4veroYRstSnpQKDaQ",
+        "name": "Green-Flame Blade",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "a melee weapon worth at least 1 sp"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "description": "You brandish the weapon used in the spell's casting and make a melee attack with it against one creature within **5 feet** of you. On a hit, the target suffers the weapon **attack's normal effects**, and you can cause green fire to leap from the target to a different creature of your choice that you can see within **5 feet** of it. The second creature takes **fire damage** equal to your **spellcasting ability modifier**.\n\n***Cantrip Upgrade.*** This spell's damage increases when you reach certain levels. At 5th level, the melee attack deals an extra **1d8 fire damage** to the target on a hit, and the **fire damage** to the second creature **increases** to **1d8 + your spellcasting ability modifier**. Both damage rolls increase by **1d8** at 11th level (**2d8** and **2d8**) and 17th level (**3d8** and **3d8**).",
+        "range": "Self (5-foot radius)"
+      },
+      {
+        "_id": "JRDtrrK87Rshh67WK",
+        "name": "Gust",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "description": "You seize the air and compel it to create **one** of the following **effects** at a point you can **see** within range:\n\n- One **Medium or smaller** creature that you choose must succeed on a **Strength saving throw ({DC})** or be **pushed** up to **5 feet** away from you.\n- You create a small blast of air capable of **moving** one **object** that is **neither held** nor carried** and that **weighs** no more than **5 pounds**. The object is **pushed** up to **10 feet** away from you. It **isn't** pushed with **enough force** to cause **damage**.\n- You **create** a **harmless** sensory **effect** using air, **such** as causing **leaves** to **rustle**, **wind** to **slam shutters closed**, or **your clothing** to **ripple** in a breeze.",
+        "range": "30 feet"
+      },
+      {
+        "_id": "sL5WLKtEsGaaqPMkR",
+        "name": "Infestation",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a living flea"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Conjuration",
+        "color": "b",
+        "description": "You cause a cloud of mites, fleas, and other parasites to appear momentarily on **one creature** you can **see** within range. The target must **succeed on a Constitution saving throw ({DC})**, or it takes **{floor((Level+1)/6)+1}d6 poison damage** and **moves** 5 feet in a **random** direction if it can move and its speed is at least 5 feet. Roll a **d4** for the direction: **1**, **north**; **2**, **south**; **3**, **east**; or **4**, **west**. This movement **doesn't** provoke **opportunity attacks**, and if the direction rolled is **blocked**, the target **doesn't move**.\n\n***The spell's damage increases*** by **1d6** when you reach **5th** level (2d6), **11th** level (3d6), and **17th** level (4d6).",
+        "range": "30 feet"
+      },
+      {
+        "_id": "gw8ckiZwRhpMroGjx",
+        "name": "Light",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false,
+          "material": "a firefly or phosphorescent moss"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "description": "You touch one Large or smaller object that isn't being worn or carried by someone else. Until the spell ends, the object sheds **Bright Light** in a **20-foot radius** and **Dim Light** for an additional **20 feet**. The light can be colored as you like.\n\nCovering the object with something opaque blocks the light. The spell ends if you cast it again.",
+        "range": "Touch"
+      },
+      {
+        "_id": "mYNLT58DeTy7NMrgu",
+        "name": "Lightning Lure",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "description": "You create a lash of lightning energy that strikes at one creature of your choice that you can see within **15 feet** of you. The target must succeed on a **Strength saving throw ({DC})** or be pulled up to **10 feet** in a straight line toward you and then take **{floor((Level+1)/6)+1}d8 lightning damage** if it is within **5 feet** of you.\n\n***Cantrip Upgrade.*** This spell's damage increases by **1d8** when you reach 5th level (**2d8**), 11th level (**3d8**), and 17th level (**4d8**).",
+        "range": "Self (15-foot radius)"
+      },
+      {
+        "_id": "zNr7FzhxmBXfxG584",
+        "name": "Mage Hand",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Conjuration",
+        "color": "b",
+        "description": "A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration. The hand vanishes if it is ever more than **30 feet** away from you or if you cast this spell again.\n\nWhen you cast the spell, you can use the hand to **manipulate** an **object**, **open** an **unlocked door** or **container**, **stow** or **retrieve** an **item** from an **open container**, or pour the contents out of a **vial**.\n\nAs a **Magic action** on your later turns, you can control the hand thus again. As part of that **action**, you can move the hand up to **30 feet**.\n\nThe hand **can't attack**, **activate magic items**, or **carry** more than **10 pounds**.",
+        "range": "30 feet"
+      },
+      {
+        "_id": "aoR5HHwq9nFjrW2xz",
+        "name": "Mending",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 minute",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "two lodestones"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "description": "This spell **repairs** a **single** break or tear in an **object** you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin. **As long** as the **break** or **tear** is no larger than **1 foot** in **any** dimension, you **mend it**, leaving **no trace** of the former **damage**.\n\nThis spell can **physically repair** a **magic item**, **but** it **can't restore magic** to such an object.",
+        "range": "Touch"
+      },
+      {
+        "_id": "CdtGPvaNmHvDtZfPv",
+        "name": "Message",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "1 round",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "a short piece of copper wire"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "description": "You **point** toward a creature within range and **whisper** a message. The target (and **only the target**) **hears** the message and **can** reply in a **whisper** that **only you can hear**.\n\nYou can cast this spell **through solid** objects **if** you are **familiar** with the target and know it is beyond the barrier. **Magical silence**; 1 foot of stone, metal, or wood; or a thin sheet of lead **blocks** the spell.",
+        "range": "120 feet"
+      },
+      {
+        "_id": "rX9QvJiydzw3ZWKPm",
+        "name": "Mind Sliver",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Enchantment",
+        "color": "c",
+        "description": "You try to temporarily sliver the mind of one creature you can **see** within range. The target must succeed on an **Intelligence saving throw ({DC}) ** or take {floor((Level+1)/6)+1}d6 Psychic damage and subtract **1d4** from the **next saving throw** it makes before the **end** of **your next turn**.\n\n***Cantrip Upgrade***. The damage increases by **1d6** when you reach levels **5** (2d6), **11** (3d6), and **17** (4d6).",
+        "range": "60 feet"
+      },
+      {
+        "_id": "v9MgTe7YprrtLMkd9",
+        "name": "Minor Illusion",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "1 minute",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "a bit of fleece"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Illusion",
+        "color": "f",
+        "description": "You create a **sound** or an **image** of an object within range that lasts for the duration. See the descriptions below for the effects of each. The illusion ends if you cast this spell again.\n\nIf a creature takes a **Study action** to examine the sound or image, the creature can determine that it is an illusion with a successful **Intelligence (Investigation)** check against your spell save **({DC})**. If a creature **discerns** the illusion for what it is, the illusion becomes **faint** to the creature.\n\n**Sound.** If you **create** a sound, its **volume** can range from a **whisper to a scream**. It can be your voice, someone else's voice, a lion's roar, a beating of drums, or **any** other **sound** you choose. The sound **continues** unabated throughout the **duration**, or you can make **discrete** sounds at **different times** before the spell ends.\n\n**Image.** If you **create** an **image** of an **object**—such as a chair, muddy footprints, or a small chest—it must be no larger than a **5-foot Cube**. The image **can't** create sound, light, smell, or any other **sensory effect**. **Physical interaction** with the **image** reveals it to be an **illusion**, since things **can** pass through it.",
+        "range": "30 feet"
+      },
+      {
+        "_id": "S5wBEPTtC8gta7g3q",
+        "name": "Mold Earth",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous or 1 hour (see below)",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "description": "You choose a portion of dirt or stone that you can see within range and that fits within a **5-foot cube**. You manipulate it in one of the following ways:\n\n- If you **target** an area of **loose earth**, you can **instantaneously excavate** it, move it along the ground, and deposit it up to **5 feet away**. This movement **doesn't** involve **enough force** to cause **damage**.\n- You cause **shapes, colors, or both** to appear on the dirt or stone, spelling out **words**, creating **images**, or shaping **patterns**. The changes last for **1 hour**.\n- If the **dirt or stone** you target is on the ground, you cause it to **become difficult terrain**. **Alternatively**, you can cause the ground to become **normal terrain** if it is already **difficult terrain**. This change lasts for **1 hour**.\n\nIf you cast this spell **multiple times**, you can have no more than **two** of its non-instantaneous effects active at a **time**, and you can **dismiss** such an effect as an **action**.",
+        "range": "30 feet"
+      },
+      {
+        "_id": "6dPyab5SSBZqmkjqf",
+        "name": "Poison Spray",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Necromancy",
+        "color": "d",
+        "description": "You spray toxic mist at a creature within range. Make a **ranged spell attack** against the target. On a hit, the target takes **1d12 Poison damage**.\n\n***Cantrip Upgrade.*** The damage increases by **1d12** when you reach levels 5 (**2d12**), 11 (**3d12**), and 17 (**4d12**).",
+        "range": "30 feet"
+      },
+      {
+        "_id": "fxsDtQaGw9yLzfqL7",
+        "name": "Prestidigitation",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "description": "You create a magical effect within range. Choose the effect from the options below. If you cast this spell **multiple** times, you can have **up** to **three** of its non-instantaneous effects active at a time.\n\n***Sensory Effect.*** You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.\n\n***Fire Play.*** You instantaneously light or snuff out a candle, a torch, or a small campfire.\n\n***Clean or Soil.*** You instantaneously clean or soil an object no larger than 1 cubic foot.\n\n***Minor Sensation.*** You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.\n\n***Magic Mark.*** You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.\n\n***Minor Creation.*** You create a nonmagical trinket or an illusory image that can fit in your hand. It lasts until the end of your next turn. A trinket can deal no damage and has no monetary worth.",
+        "range": "10 feet"
+      },
+      {
+        "_id": "sEpuy36WdkSwHcXtz",
+        "name": "Ray of Frost",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "description": "A frigid beam of blue-white light streaks toward a creature within range. Make a **ranged spell attack** against the target. On a hit, it takes **1d8 Cold damage**, and its **Speed** is reduced by **10 feet** until the **start** of your next turn.\n\n***Cantrip Upgrade.*** The damage increases by **1d8** when you reach levels 5 (**2d8**), 11 (**3d8**), and 17 (**4d8**).",
+        "range": "60 feet"
+      },
+      {
+        "_id": "v5nTQHsMrhHLkfNGa",
+        "name": "Shape Water",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous or 1 hour (see below)",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Transmutation",
+        "color": "m",
+        "description": "You choose an area of water that you can see within range and that fits within a **5-foot cube**. You manipulate it in one of the following ways:\n\n- You **instantaneously** move or **otherwise change** the **flow** of the water as you direct, up to **5 feet** in **any** direction. This movement **doesn't** have **enough force** to cause damage.\n- You cause the water to **form** into **simple** shapes and **animate** at your direction. This change lasts for **1 hour**.\n- You change the water's **color or opacity**. The water **must** be **changed** in the **same** way throughout. This change lasts for **1 hour**.\n- You **freeze** the water, **provided** that there are **no creatures** in it. The water unfreezes in **1 hour**.\n\nIf you cast this spell multiple times, you can have no more than **two** of its non-instantaneous effects active at **a time**, and you can **dismiss** such an effect as an **action**.",
+        "range": "30 feet"
+      },
+      {
+        "_id": "aWoZw2KFvHHEj6jhD",
+        "name": "Shocking Grasp",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "description": "Lightning springs from your hand to deliver a shock to a creature you try to touch. Make a **melee spell attack** against the target. You have **advantage** on the **attack roll** if the target is wearing **armor** made of **metal**. On a hit, the target takes **{floor((Level+1)/6)+1}d8 lightning damage**, and it can't make **Opportunity Attacks** until the **start** of its next turn.\n\n**Cantrip Upgrade.** The spell’s damage increases by **1d8** when you reach 5th level (**2d8**), 11th level (**3d8**), and 17th level (**4d8**).",
+        "range": "Touch"
+      },
+      {
+        "_id": "6STLX7c5vxdraN6DW",
+        "name": "Sword Burst",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Conjuration",
+        "color": "b",
+        "description": "You create a momentary circle of spectral blades that sweep around you. All other creatures within **5 feet** of you must succeed on a **Dexterity saving throw** or take **1d6 force damage**.\n\n***Cantrip Upgrade.*** This spell's damage increases by **1d6** when you reach 5th level (**2d6**), 11th level (**3d6**), and 17th level (**4d6**).",
+        "range": "Self (5-foot radius)"
+      },
+      {
+        "_id": "NJTmmntrnsQ9eC9p6",
+        "name": "Thunderclap",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Evocation",
+        "color": "a",
+        "description": "Each creature in a **5-foot Emanation** originating from you must succeed on a **Constitution saving throw** or take **1d6 Thunder damage**. The spell's thunderous sound can be heard up to **100 feet away**.\n\n***Cantrip Upgrade.*** The damage increases by **1d6** when you reach levels 5 (**2d6**), 11 (**3d6**), and 17 (**4d6**).",
+        "range": "Self"
+      },
+      {
+        "_id": "EMD3b2JnYojm5kC8B",
+        "name": " Toll the Dead",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": false,
+          "somatic": false,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Necromancy",
+        "color": "d",
+        "description": "You point at **one** creature you can see within range, and the single chime of a dolorous bell is **audible** within **10 feet** of the **target**. The target must succeed on a **Wisdom saving throw DC** or take **{floor((Level+1)/6)+1}d8** Necrotic damage. If the **target** is **missing** any of its **Hit Points**, it instead takes **{floor((Level+1)/6)+1}d12** Necrotic damage.\n\n***Cantrip Upgrade***. The damage **increases** by one die when you reach levels **5** (2d8 or 2d12), **11** (3d8 or 3d12), and **17** (4d8 or 4d12)."
+      },
+      {
+        "_id": "cjcHuwbb5APYEN5tm",
+        "name": "True Strike",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "cDsngvdtJPs9iSmgo",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "a weapon with which you have proficiency and that is worth 1+ CP"
+        },
+        "ritual": false,
+        "level": 0,
+        "school": "Divination",
+        "color": "h",
+        "description": "Guided by a flash of magical insight, you make one attack with the weapon used in the spell's casting. The attack uses your **spellcasting ability** for the **attack** and **damage rolls** instead of using **Strength** or **Dexterity**. If the attack deals damage, it can be **Radiant damage** or the weapon's **normal damage** type (your choice).\n\n***Cantrip Upgrade.*** Whether you deal **Radiant damage** or the weapon's **normal damage** type, the attack deals extra **Radiant** damage when you reach levels 5 (**1d6**), 11 (**2d6**), and 17 (**3d6**).",
+        "range": "Self"
+      }
+    ],
+    "temporaryHitPoints": [],
+    "items": [
+      {
+        "_id": "A9Fpyzftb86QESDN4",
+        "name": "Gold piece",
+        "plural": "Gold pieces",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 1,
+        "color": "n",
+        "parent": {
+          "id": "DRgbkDTn33e6f9ksW",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "cr64pc68veRHfCByD",
+        "name": "Silver piece",
+        "plural": "Silver pieces",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.1,
+        "color": "q",
+        "parent": {
+          "id": "DRgbkDTn33e6f9ksW",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "Cs2XPfDJRfpjRujTz",
+        "name": "Copper piece",
+        "plural": "Copper pieces",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.01,
+        "color": "s",
+        "parent": {
+          "id": "DRgbkDTn33e6f9ksW",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "qmGAPR9jhbFm3fpJ3",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "pyxKFdyQXpHyTs37v",
+          "collection": "Characters"
+        },
+        "name": "Spellbook",
+        "quantity": 1,
+        "weight": 3,
+        "value": 50,
+        "enabled": true,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "a",
+        "description": "Essential for wizards, a spellbook is a leather-bound tome with 100 blank vellum pages suitable for recording spells.",
+        "plural": "Spellbooks"
+      },
+      {
+        "_id": "eT26z32NACj9dbj4K",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "h8eyuj4vL2AKBPWNN",
+          "collection": "Containers"
+        },
+        "name": "A book of lore",
+        "quantity": 1,
+        "weight": 5,
+        "value": 25,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "p",
+        "description": "A book might contain poetry, historical accounts, information pertaining to a particular field of lore, diagrams and notes on gnomish contraptions, or just about anything else that can be represented using text or pictures. A book of spells is a spellbook.",
+        "plural": "Books"
+      },
+      {
+        "_id": "R2cwpxH9ct5oAz9k3",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "h8eyuj4vL2AKBPWNN",
+          "collection": "Containers"
+        },
+        "name": "Ink (1 ounce bottle)",
+        "quantity": 1,
+        "weight": 0,
+        "value": 10,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "p",
+        "plural": "Ink (1 ounce bottles)"
+      },
+      {
+        "_id": "u8f7RfzTi43T6KsMF",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "h8eyuj4vL2AKBPWNN",
+          "collection": "Containers"
+        },
+        "name": "Ink pen",
+        "quantity": 1,
+        "weight": 0,
+        "value": 0.02,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "p",
+        "plural": "Ink pens"
+      },
+      {
+        "_id": "pgoYohmZdz4r7yE8Y",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "h8eyuj4vL2AKBPWNN",
+          "collection": "Containers"
+        },
+        "name": "Parchment (one sheet)",
+        "quantity": 10,
+        "weight": 0,
+        "value": 0.1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "p",
+        "plural": "Sheets of parchment"
+      },
+      {
+        "_id": "u9NoFN6274pqj9n3s",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "h8eyuj4vL2AKBPWNN",
+          "collection": "Containers"
+        },
+        "name": "A little bag of sand",
+        "quantity": 1,
+        "weight": 0,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d"
+      },
+      {
+        "_id": "8iXmvNvb32P4BSsyi",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "h8eyuj4vL2AKBPWNN",
+          "collection": "Containers"
+        },
+        "name": "A small knife.",
+        "quantity": 1,
+        "weight": 0,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n"
+      },
+      {
+        "_id": "D4oSMMdADB7GgTgXo",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "wT7EeGaCoGKvKhaBT",
+          "collection": "Containers"
+        },
+        "name": "Bedroll",
+        "quantity": 1,
+        "weight": 7,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "plural": "Bedrolls"
+      },
+      {
+        "_id": "Sj7ePJkJ3DG25YiBQ",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "wT7EeGaCoGKvKhaBT",
+          "collection": "Containers"
+        },
+        "name": "Mess kit",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "h",
+        "description": "This tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl.",
+        "plural": "Mess kits"
+      },
+      {
+        "_id": "thYKazCcsrrLox3EM",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "wT7EeGaCoGKvKhaBT",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "T4f3jmQeKwfauE6g4",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "wT7EeGaCoGKvKhaBT",
+          "collection": "Containers"
+        },
+        "name": "Torch",
+        "quantity": 10,
+        "weight": 1,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "n",
+        "description": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+        "plural": "Torches"
+      },
+      {
+        "_id": "pQFvoJrR2w5mTe6cb",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "wT7EeGaCoGKvKhaBT",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 10,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "A8Myp9kAcAYCNXCJC",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "wT7EeGaCoGKvKhaBT",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "PXPRQfrYpE2SW8ynC",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "parent": {
+          "id": "wT7EeGaCoGKvKhaBT",
+          "collection": "Containers"
+        },
+        "name": "Rope, hempen (50 feet)",
+        "quantity": 1,
+        "weight": 10,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+        "plural": "Ropes, hempen (50 feet)"
+      }
+    ],
+    "containers": [
+      {
+        "_id": "DRgbkDTn33e6f9ksW",
+        "name": "Coin Pouch",
+        "charId": "pyxKFdyQXpHyTs37v",
+        "isCarried": true,
+        "description": "A sturdy pouch for coins",
+        "color": "n",
+        "weight": 0,
+        "value": 0
+      },
+      {
+        "_id": "h8eyuj4vL2AKBPWNN",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "pyxKFdyQXpHyTs37v",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Scholar's Pack"
+      },
+      {
+        "_id": "wT7EeGaCoGKvKhaBT",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "pyxKFdyQXpHyTs37v",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Explorer's Pack"
+      }
+    ]
+  }
+}

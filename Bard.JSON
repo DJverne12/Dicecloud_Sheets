@@ -882,6 +882,21 @@
           "total": 0
         },
         "description": "Until the spell ends, one willing creature you touch has Immunity to Psychic damage and the Charmed condition. The target is also unaffected by anything that would sense its emotions or alignment, read its thoughts, or magically detect its location, and no spell—not even Wish—can gather information about the target, observe it remotely, or control its mind."
+      },
+      {
+        "_id": "F9qt8iTPXtwtCsH8P",
+        "name": "Fount of Moonlight",
+        "charId": "a6QxuxhD2dzuGMwfq",
+        "parent": {
+          "id": "L4TEvrbRbSKNzGpK2",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "A cool light wreathes your body for the duration, emitting **Bright Light** in a **20-foot radius** and **Dim Light** for an additional **20 feet**.\n\nUntil the spell ends, you have **Resistance** to **Radiant damage**, and your **melee attacks** deal an extra **2d6 Radiant** damage on a hit.\n\nIn addition, immediately **after** you take **damage** from a creature you can see within **60 feet** of yourself, you can take a **Reaction** to force the creature to make a **Constitution saving throw**. On a failed save, the creature has the **Blinded condition** until the **end** of your next turn."
       }
     ],
     "effects": [
@@ -1288,6 +1303,18 @@
         "enabled": false,
         "stat": "psychicMultiplier",
         "value": 0
+      },
+      {
+        "_id": "bzwCjtpc7hHwAw3qi",
+        "charId": "a6QxuxhD2dzuGMwfq",
+        "parent": {
+          "id": "F9qt8iTPXtwtCsH8P",
+          "collection": "CustomBuffs"
+        },
+        "operation": "mul",
+        "enabled": false,
+        "stat": "radiantMultiplier",
+        "value": 0.5
       }
     ],
     "experience": [],
@@ -3713,7 +3740,7 @@
           "concentration": false,
           "material": "a pinch of graveyard dirt"
         },
-        "ritual": false,
+        "ritual": true,
         "level": 3,
         "school": "Necromancy",
         "color": "d",

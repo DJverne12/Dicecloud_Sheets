@@ -1,0 +1,1215 @@
+{
+  "character": {
+    "_id": "vFwkmuSA2qXE2ZBEQ",
+    "alignment": "",
+    "color": "t",
+    "gender": "Basic",
+    "name": "Warlock",
+    "owner": "4uds9Fz5vxJ5zjMwd",
+    "picture": "https://www.dndbeyond.com/avatars/thumbnails/6/375/420/618/636272708661726603.png",
+    "race": "Basic",
+    "readers": [],
+    "urlName": "Warlock",
+    "writers": [
+      "w9LLoTf8adrCutRH7",
+      "3N7YvA3BNS7w5TvCk",
+      "jmvMnFhdhp9Y6zdim",
+      "XHqbHoBYQqmd5QYLc",
+      "qNM2CS3d8StGvCi2B",
+      "Ynhfe7Rbq2Pk3t9nz",
+      "yWJ5DCTJbM6kMzCxT",
+      "hWZJYcTgBTWfTwxtn",
+      "3QaqztMzJHCrkfCHe",
+      "GznwTYBjaLusJh5pc"
+    ],
+    "description": "",
+    "personality": "",
+    "ideals": "",
+    "bonds": "",
+    "flaws": "",
+    "backstory": "",
+    "strengthSave": {
+      "ability": "strength"
+    },
+    "dexteritySave": {
+      "ability": "dexterity"
+    },
+    "constitutionSave": {
+      "ability": "constitution"
+    },
+    "intelligenceSave": {
+      "ability": "intelligence"
+    },
+    "wisdomSave": {
+      "ability": "wisdom"
+    },
+    "charismaSave": {
+      "ability": "charisma"
+    },
+    "acrobatics": {
+      "ability": "dexterity"
+    },
+    "animalHandling": {
+      "ability": "wisdom"
+    },
+    "arcana": {
+      "ability": "intelligence"
+    },
+    "athletics": {
+      "ability": "strength"
+    },
+    "deception": {
+      "ability": "charisma"
+    },
+    "history": {
+      "ability": "intelligence"
+    },
+    "insight": {
+      "ability": "wisdom"
+    },
+    "intimidation": {
+      "ability": "charisma"
+    },
+    "investigation": {
+      "ability": "intelligence"
+    },
+    "medicine": {
+      "ability": "wisdom"
+    },
+    "nature": {
+      "ability": "intelligence"
+    },
+    "perception": {
+      "ability": "wisdom"
+    },
+    "performance": {
+      "ability": "charisma"
+    },
+    "persuasion": {
+      "ability": "charisma"
+    },
+    "religion": {
+      "ability": "intelligence"
+    },
+    "sleightOfHand": {
+      "ability": "dexterity"
+    },
+    "stealth": {
+      "ability": "dexterity"
+    },
+    "survival": {
+      "ability": "wisdom"
+    },
+    "initiative": {
+      "ability": "dexterity"
+    },
+    "dexterityArmor": {
+      "ability": "dexterity"
+    },
+    "settings": {
+      "experiencesInc": 20,
+      "useVariantEncumbrance": false,
+      "useStandardEncumbrance": true,
+      "hideSpellcasting": false,
+      "viewPermission": "whitelist",
+      "swapStatAndModifier": false,
+      "exportFeatures": true,
+      "exportAttacks": true,
+      "exportDescription": true
+    },
+    "strength": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "dexterity": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "constitution": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "intelligence": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "wisdom": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "charisma": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "hitPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "tempHP": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "experience": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "proficiencyBonus": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "speed": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "weight": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "age": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ageRate": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "armor": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "carryMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level1SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level2SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level3SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level4SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level5SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level6SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level7SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level8SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level9SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ki": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "sorceryPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rages": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "superiorityDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "expertiseDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rageDamage": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d6HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d8HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d10HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d12HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "acidMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "bludgeoningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "coldMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "fireMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "forceMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "lightningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "necroticMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "piercingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "poisonMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "psychicMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "radiantMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "slashingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "thunderMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "deathSave": {
+      "pass": 0,
+      "fail": 0,
+      "canDeathSave": true,
+      "stable": false
+    }
+  },
+  "collections": {
+    "actions": [],
+    "attacks": [
+      {
+        "_id": "kiysTnHuryyJ5Z23X",
+        "attackBonus": "max(strengthMod, dexterityMod) + proficiencyBonus",
+        "damage": "1d4 + {max(strengthMod, dexterityMod)}",
+        "details": "Finesse, light, thrown (range 20/60)",
+        "damageType": "piercing",
+        "name": "Dagger",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "aE9G8waD5gvjEjRDr",
+          "collection": "Items"
+        },
+        "color": "q",
+        "enabled": false
+      },
+      {
+        "_id": "HBn4Q6LhPkJJPkhJW",
+        "attackBonus": "max(strengthMod, dexterityMod) + proficiencyBonus",
+        "damage": "1d4 + {max(strengthMod, dexterityMod)}",
+        "details": "Finesse, light, thrown (range 20/60)",
+        "damageType": "piercing",
+        "name": "Dagger",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "Njpx7dpTr6bpN8rGW",
+          "collection": "Items"
+        },
+        "color": "q",
+        "enabled": false
+      }
+    ],
+    "buffs": [],
+    "classes": [
+      {
+        "_id": "BsBHfE4Edy2o9zQpx",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "name": "Warlock",
+        "level": 1,
+        "createdAt": "2022-01-16T15:06:13.259Z",
+        "color": "t"
+      }
+    ],
+    "conditions": [],
+    "customBuffs": [],
+    "effects": [
+      {
+        "_id": "Y4LohHfMGrsZ3Z6Mj",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "name": "Constitution modifier for each level",
+        "stat": "hitPoints",
+        "operation": "add",
+        "calculation": "level * constitutionMod",
+        "parent": {
+          "id": "vFwkmuSA2qXE2ZBEQ",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "XFsQtCFjWFaufhYae",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "name": "Proficiency bonus by level",
+        "stat": "proficiencyBonus",
+        "operation": "add",
+        "calculation": "floor(level / 4 + 1.75)",
+        "parent": {
+          "id": "vFwkmuSA2qXE2ZBEQ",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "wRiynfLExKTWeGSH4",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "name": "Dexterity Armor Bonus",
+        "stat": "armor",
+        "operation": "add",
+        "calculation": "dexterityArmor",
+        "parent": {
+          "id": "vFwkmuSA2qXE2ZBEQ",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "SFmzSCY4AaG2rfMz8",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "name": "Natural Armor",
+        "stat": "armor",
+        "operation": "base",
+        "value": 10,
+        "parent": {
+          "id": "vFwkmuSA2qXE2ZBEQ",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "QNbJFrXtpe7NRqbXF",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "name": "Natural Carrying Capacity",
+        "stat": "carryMultiplier",
+        "operation": "base",
+        "value": 1,
+        "parent": {
+          "id": "vFwkmuSA2qXE2ZBEQ",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "CX2SAxCZfQsWKbWHN",
+        "stat": "strength",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "c8S2SZ5BptYi9N9vH",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "AyvCpDYEydhvRmsPP",
+        "stat": "dexterity",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "c8S2SZ5BptYi9N9vH",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "oLS8Zw7b9Sk6NfEqa",
+        "stat": "constitution",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "c8S2SZ5BptYi9N9vH",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "fuRFzpyf2AJRXwAAi",
+        "stat": "intelligence",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "c8S2SZ5BptYi9N9vH",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "XS9uSXKuEoLg3cMMq",
+        "stat": "wisdom",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "c8S2SZ5BptYi9N9vH",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "xsX5zdyeGtmeSAE9a",
+        "stat": "charisma",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "c8S2SZ5BptYi9N9vH",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "iZtwo8oTmKeBjAFze",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "hitPoints",
+        "calculation": "8 + (max(WarlockLevel - 1, 0) * 5)"
+      },
+      {
+        "_id": "F2544nefi5SPERTG4",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "add",
+        "enabled": true,
+        "stat": "d8HitDice",
+        "calculation": "WarlockLevel"
+      },
+      {
+        "_id": "mpYfM5NdxQWMBhmZQ",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level1SpellSlots",
+        "calculation": "if(WarlockLevel<3, WarlockLevel, 0)"
+      },
+      {
+        "_id": "CGahcSioWLzWNDyYt",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level2SpellSlots",
+        "calculation": "if(ceil(WarlockLevel/2)==2, 2, 0)"
+      },
+      {
+        "_id": "epjyXzLaAs698mYCt",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level3SpellSlots",
+        "calculation": "if(ceil(WarlockLevel/2)==3,2,0)"
+      },
+      {
+        "_id": "jqLYX3p2P4i3gAXNE",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level4SpellSlots",
+        "calculation": "if(ceil(WarlockLevel/2)==4,2,0)"
+      },
+      {
+        "_id": "KJ9Sokn9RxfFRx2SN",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level5SpellSlots",
+        "calculation": "if(WarlockLevel>=17, 4, if(WarlockLevel>=11, 3, if(WarlockLevel>=9, 2, 0)))"
+      },
+      {
+        "_id": "CSRiLuW2avo8AZ6rQ",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level6SpellSlots",
+        "calculation": "if(WarlockLevel >= 11, 1, 0)"
+      },
+      {
+        "_id": "rk5JdwcXB7dveXWRi",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level7SpellSlots",
+        "calculation": "if(WarlockLevel >= 13, 1, 0)"
+      },
+      {
+        "_id": "Q9S2iGrZGWm4acwXL",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level8SpellSlots",
+        "calculation": "if(WarlockLevel >= 15, 1, 0)"
+      },
+      {
+        "_id": "Qh3c8mEAZjynNMtYA",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level9SpellSlots",
+        "calculation": "if(WarlockLevel >= 17, 1, 0)"
+      },
+      {
+        "_id": "ZvuGyx5sfmyhfxJPK",
+        "operation": "base",
+        "value": 11,
+        "stat": "armor",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "ADBuDQK9r3RGC6QBg",
+          "collection": "Items"
+        },
+        "enabled": true
+      }
+    ],
+    "experience": [],
+    "features": [
+      {
+        "_id": "c8S2SZ5BptYi9N9vH",
+        "name": "Base Ability Scores",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "q"
+      },
+      {
+        "_id": "fLdR5T9sZt4GPDMHo",
+        "name": " Pact Magic",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "t",
+        "description": "Through occult ceremony, you have formed a pact with a mysterious entity to gain magical powers. The entity is a voice in the shadows—its identity unclear—but its boon to you is concrete: the ability to cast spells.\n---\nSee chapter 10 for the general rules of spellcasting and chapter 11 for the warlock spell list.\n\n<h3>Cantrips</h3>\nYou know: **{(min(floor(WarlockLevel/4),1) + 2) + min(floor(WarlockLevel/10),1)} cantrips.**  \nYou learn additional warlock cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Warlock table.\n\n<h3>Spell Slots</h3>\nThe Warlock table shows how many spell slots you have to cast your warlock spells of 1st through 5th level. The table also shows what the level of those slots is; all of your spell slots are the same level. To cast one of your warlock spells of 1st level or higher, you must expend a spell slot. You regain all expended spell slots when you finish a short or long rest.\n\nFor example, when you are 5th level, you have two 3rd-level spell slots. To cast the 1st-level spell witch bolt, you must spend one of those slots, and you cast it as a 3rd-level spell.\n\n<h3>Spells Known of 1st Level and Higher</h3>\nYou know: **{if(WarlockLevel > 9, floor((WarlockLevel-9)/2) + 10, WarlockLevel + 1)} spells**\n\nThe Spells Known column of the Warlock table shows when you learn more warlock spells of your choice of 1st level and higher. A spell you choose must be of a level no higher than what's shown in the table's Slot Level column for your level. When you reach 6th level, for example, you learn a new warlock spell, which can be 1st, 2nd, or 3rd level.\n\nAdditionally, when you gain a level in this class, you can choose one of the warlock spells you know and replace it with another spell from the warlock spell list, which also must be of a level for which you have spell slots.\n\n<h3>Spellcasting Ability</h3>\nCharisma is your spellcasting ability for your warlock spells, so you use your Charisma whenever a spell refers to your spellcasting ability. In addition, you use your Charisma modifier when setting the saving throw DC for a warlock spell you cast and when making an attack roll with one.\n\n**Spell save DC** = 8 + your proficiency bonus + your Charisma modifier  \n**Spell attack modifier** = your proficiency bonus + your Charisma modifier  \n\n<h3>Spellcasting Focus</h3>\nYou can use an **arcane focus** as a spellcasting focus for your warlock spells."
+      },
+      {
+        "_id": "McbupTKYYtkWcwAr4",
+        "name": "Otherworldly Patron",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "t",
+        "description": "At 1st level, you have struck a bargain with an otherworldly being chosen from the list of available patrons. Your choice grants you features at 1st level and again at 6th, 10th, and 14th level."
+      },
+      {
+        "_id": "zwWJFtNmGe9RxpBuk",
+        "name": "Eldritch Invocations",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "t",
+        "description": "You have unearthed Eldritch Invocations, pieces of forbidden knowledge that imbue you with an abiding magical ability or other lessons. You gain one invocation of your choice, such as Pact of the Tome. Invocations are described in the \"Eldritch Invocation Options\" section later in this class's description. You know **{1 + 2*min(max(floor((WarlockLevel-1)/1),0),1) + 2*min(max(floor((WarlockLevel-4)/1),0),1) + min(max(floor((WarlockLevel-6)/1),0),1) + min(max(floor((WarlockLevel-8)/1),0),1) + min(max(floor((WarlockLevel-11)/1),0),1) + min(max(floor((WarlockLevel-14)/1),0),1) + min(max(floor((WarlockLevel-17)/1),0),1)} Invocations.**\n\n---\n\n**Prerequisites**. If an invocation has a prerequisite, you must meet it to learn that invocation. For example, if an invocation requires you to be a level 5+ Warlock, you can select the invocation once you reach Warlock level 5.\n\n**Replacing and Gaining Invocations.** Whenever you gain a Warlock level, you can replace one of your invocations with another one for which you qualify. You can't replace an invocation if it's a prerequisite for another invocation that you have.\n\nWhen you gain certain Warlock levels, you gain more invocations of your choice, as shown in the Invocations column of the Warlock Features table.\n\nYou can't pick the same invocation more than once unless its description says otherwise."
+      }
+    ],
+    "notes": [
+      {
+        "_id": "458khqNguYvHwdnNf",
+        "name": "Things you need to choose",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "color": "t",
+        "description": "<h3>Proficiencies</h3>\n2 Skills: Arcana, Deception, History, Intimidation, Investigation, Nature, and Religion.\n<h3>Starting equipment</h3>\n- a light crossbow and 20 bolts or any simple weapon\n- a component pouch or an arcane focus\n- a scholar's pack or a dungeoneer's pack\n- any simple weapon"
+      }
+    ],
+    "proficiencies": [
+      {
+        "_id": "DDTR9XStTmjXZRppZ",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Light Armor"
+      },
+      {
+        "_id": "P2zSbPhqrXHoeCcg3",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Simple Weapons"
+      },
+      {
+        "_id": "3Mn7G7zjeZajchBBw",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "wisdomSave"
+      },
+      {
+        "_id": "NEoJmyzfwnPasJ8TN",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "charismaSave"
+      },
+      {
+        "_id": "aSyymAGf5tzsJP5PG",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "rbArccLSKda6pdxBj",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "BsBHfE4Edy2o9zQpx",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      }
+    ],
+    "spellLists": [
+      {
+        "_id": "kTHRRAQ2ftY3F5Qua",
+        "name": "Warlock Spells",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "saveDC": "8 + charismaMod + proficiencyBonus",
+        "attackBonus": "charismaMod + proficiencyBonus",
+        "color": "t",
+        "settings": {
+          "showUnprepared": true
+        },
+        "maxPrepared": "if (WarlockLevel > 9, floor((WarlockLevel-9)/2) + 10, WarlockLevel + 1)"
+      }
+    ],
+    "spells": [],
+    "temporaryHitPoints": [],
+    "items": [
+      {
+        "_id": "YW6auGTqMg7seWTPQ",
+        "name": "Gold piece",
+        "plural": "Gold pieces",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 1,
+        "color": "n",
+        "parent": {
+          "id": "kHb2MzxXWbLBSzbjr",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "vT4bkuNbbnFSudn5D",
+        "name": "Silver piece",
+        "plural": "Silver pieces",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.1,
+        "color": "q",
+        "parent": {
+          "id": "kHb2MzxXWbLBSzbjr",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "5KQ3ZuAjwvb2nzuNT",
+        "name": "Copper piece",
+        "plural": "Copper pieces",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.01,
+        "color": "s",
+        "parent": {
+          "id": "kHb2MzxXWbLBSzbjr",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "ADBuDQK9r3RGC6QBg",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "vFwkmuSA2qXE2ZBEQ",
+          "collection": "Characters"
+        },
+        "name": "Leather Armor",
+        "quantity": 1,
+        "weight": 10,
+        "value": 10,
+        "enabled": true,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "c",
+        "description": "The breastplate and shoulder protectors of this armor are made of leather that has been stiffened by being boiled in oil. The rest of the armor is made of softer and more flexible materials."
+      },
+      {
+        "_id": "aE9G8waD5gvjEjRDr",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "vFwkmuSA2qXE2ZBEQ",
+          "collection": "Characters"
+        },
+        "name": "Dagger",
+        "quantity": 1,
+        "weight": 1,
+        "value": 2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "b",
+        "plural": "Daggers"
+      },
+      {
+        "_id": "RZKeFfGkLbnNdWwr2",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "PjBtTEz5xuQuffRtn",
+          "collection": "Containers"
+        },
+        "name": "Crowbar",
+        "quantity": 1,
+        "weight": 5,
+        "value": 2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Using a crowbar grants advantage to Strength checks where the crowbar’s leverage can be applied.",
+        "plural": "Crowbars"
+      },
+      {
+        "_id": "bPnXxJEao9nn2fZGD",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "PjBtTEz5xuQuffRtn",
+          "collection": "Containers"
+        },
+        "name": "Hammer",
+        "quantity": 1,
+        "weight": 3,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "plural": "Hammers"
+      },
+      {
+        "_id": "x98ahG9XgMaCNBtEs",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "PjBtTEz5xuQuffRtn",
+          "collection": "Containers"
+        },
+        "name": "Piton",
+        "quantity": 10,
+        "weight": 0.25,
+        "value": 0.05,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "e",
+        "plural": "Pitons"
+      },
+      {
+        "_id": "4jboa7wpLmWgXSbsZ",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "PjBtTEz5xuQuffRtn",
+          "collection": "Containers"
+        },
+        "name": "Torch",
+        "quantity": 10,
+        "weight": 1,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+        "plural": "Torches"
+      },
+      {
+        "_id": "LcEc4S4JRsm2Wxdn7",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "PjBtTEz5xuQuffRtn",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "EvjKfhnKDe34HDSa6",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "PjBtTEz5xuQuffRtn",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 10,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "F8jBNfqjxrgndWZnd",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "PjBtTEz5xuQuffRtn",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "ArNLbzgjTBBBm7J7e",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "PjBtTEz5xuQuffRtn",
+          "collection": "Containers"
+        },
+        "name": "Rope, hempen (50 feet)",
+        "quantity": 1,
+        "weight": 10,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+        "plural": "Ropes, hempen (50 feet)"
+      },
+      {
+        "_id": "Njpx7dpTr6bpN8rGW",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "vFwkmuSA2qXE2ZBEQ",
+          "collection": "Characters"
+        },
+        "name": "Dagger",
+        "quantity": 1,
+        "weight": 1,
+        "value": 2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "b"
+      },
+      {
+        "_id": "nvtYfaXMiLfJ9LfMY",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "xCjhpqCGhmQYC4eup",
+          "collection": "Containers"
+        },
+        "name": "A book of lore",
+        "quantity": 1,
+        "weight": 5,
+        "value": 25,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "p",
+        "description": "A book might contain poetry, historical accounts, information pertaining to a particular field of lore, diagrams and notes on gnomish contraptions, or just about anything else that can be represented using text or pictures. A book of spells is a spellbook.",
+        "plural": "Books"
+      },
+      {
+        "_id": "kTkPd4BRJjuWTGugQ",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "xCjhpqCGhmQYC4eup",
+          "collection": "Containers"
+        },
+        "name": "Ink (1 ounce bottle)",
+        "quantity": 1,
+        "weight": 0,
+        "value": 10,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "p",
+        "plural": "Ink (1 ounce bottles)"
+      },
+      {
+        "_id": "xeZp74SdWKdSBrw2Y",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "xCjhpqCGhmQYC4eup",
+          "collection": "Containers"
+        },
+        "name": "Ink pen",
+        "quantity": 1,
+        "weight": 0,
+        "value": 0.02,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "p",
+        "plural": "Ink pens"
+      },
+      {
+        "_id": "t62ffTqn8FfJsB53b",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "xCjhpqCGhmQYC4eup",
+          "collection": "Containers"
+        },
+        "name": "Parchment (one sheet)",
+        "quantity": 10,
+        "weight": 0,
+        "value": 0.1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "p",
+        "plural": "Sheets of parchment"
+      },
+      {
+        "_id": "c9WxmopwuxTybHrn8",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "xCjhpqCGhmQYC4eup",
+          "collection": "Containers"
+        },
+        "name": "Bag of Sand",
+        "quantity": 1,
+        "weight": 0,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d"
+      },
+      {
+        "_id": "s4oSXmc9ST2TrzB8v",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "parent": {
+          "id": "xCjhpqCGhmQYC4eup",
+          "collection": "Containers"
+        },
+        "name": "Small Knife",
+        "quantity": 1,
+        "weight": 0,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n"
+      }
+    ],
+    "containers": [
+      {
+        "_id": "kHb2MzxXWbLBSzbjr",
+        "name": "Coin Pouch",
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "isCarried": true,
+        "description": "A sturdy pouch for coins",
+        "color": "n",
+        "weight": 0,
+        "value": 0
+      },
+      {
+        "_id": "xCjhpqCGhmQYC4eup",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Scholar's Pack"
+      },
+      {
+        "_id": "PjBtTEz5xuQuffRtn",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "vFwkmuSA2qXE2ZBEQ",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Dungeoneer's Pack"
+      }
+    ]
+  }
+}

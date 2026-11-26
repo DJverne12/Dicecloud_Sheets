@@ -1,0 +1,1676 @@
+{
+  "character": {
+    "_id": "aQmqExjF9JsuMBeo9",
+    "alignment": "",
+    "color": "i",
+    "gender": "Basic",
+    "name": "Ranger",
+    "owner": "4uds9Fz5vxJ5zjMwd",
+    "picture": "https://www.dndbeyond.com/avatars/thumbnails/6/367/420/618/636272702826438096.png",
+    "race": "Basic",
+    "readers": [],
+    "urlName": "Ranger",
+    "writers": [
+      "w9LLoTf8adrCutRH7",
+      "3N7YvA3BNS7w5TvCk",
+      "jmvMnFhdhp9Y6zdim",
+      "XHqbHoBYQqmd5QYLc",
+      "qNM2CS3d8StGvCi2B",
+      "Ynhfe7Rbq2Pk3t9nz",
+      "yWJ5DCTJbM6kMzCxT",
+      "hWZJYcTgBTWfTwxtn",
+      "3QaqztMzJHCrkfCHe",
+      "GznwTYBjaLusJh5pc"
+    ],
+    "description": "",
+    "personality": "",
+    "ideals": "",
+    "bonds": "",
+    "flaws": "",
+    "backstory": "",
+    "strengthSave": {
+      "ability": "strength"
+    },
+    "dexteritySave": {
+      "ability": "dexterity"
+    },
+    "constitutionSave": {
+      "ability": "constitution"
+    },
+    "intelligenceSave": {
+      "ability": "intelligence"
+    },
+    "wisdomSave": {
+      "ability": "wisdom"
+    },
+    "charismaSave": {
+      "ability": "charisma"
+    },
+    "acrobatics": {
+      "ability": "dexterity"
+    },
+    "animalHandling": {
+      "ability": "wisdom"
+    },
+    "arcana": {
+      "ability": "intelligence"
+    },
+    "athletics": {
+      "ability": "strength"
+    },
+    "deception": {
+      "ability": "charisma"
+    },
+    "history": {
+      "ability": "intelligence"
+    },
+    "insight": {
+      "ability": "wisdom"
+    },
+    "intimidation": {
+      "ability": "charisma"
+    },
+    "investigation": {
+      "ability": "intelligence"
+    },
+    "medicine": {
+      "ability": "wisdom"
+    },
+    "nature": {
+      "ability": "intelligence"
+    },
+    "perception": {
+      "ability": "wisdom"
+    },
+    "performance": {
+      "ability": "charisma"
+    },
+    "persuasion": {
+      "ability": "charisma"
+    },
+    "religion": {
+      "ability": "intelligence"
+    },
+    "sleightOfHand": {
+      "ability": "dexterity"
+    },
+    "stealth": {
+      "ability": "dexterity"
+    },
+    "survival": {
+      "ability": "wisdom"
+    },
+    "initiative": {
+      "ability": "dexterity"
+    },
+    "dexterityArmor": {
+      "ability": "dexterity"
+    },
+    "settings": {
+      "experiencesInc": 20,
+      "useVariantEncumbrance": false,
+      "useStandardEncumbrance": true,
+      "hideSpellcasting": false,
+      "viewPermission": "whitelist",
+      "swapStatAndModifier": false,
+      "exportFeatures": true,
+      "exportAttacks": true,
+      "exportDescription": true
+    },
+    "strength": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "dexterity": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "constitution": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "intelligence": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "wisdom": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "charisma": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "hitPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "tempHP": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "experience": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "proficiencyBonus": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "speed": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "weight": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "age": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ageRate": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "armor": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "carryMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level1SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level2SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level3SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level4SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level5SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level6SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level7SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level8SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "level9SpellSlots": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "ki": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "sorceryPoints": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rages": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "superiorityDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "expertiseDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "rageDamage": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d6HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d8HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d10HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "d12HitDice": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "acidMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "bludgeoningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "coldMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "fireMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "forceMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "lightningMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "necroticMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "piercingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "poisonMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "psychicMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "radiantMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "slashingMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "thunderMultiplier": {
+      "adjustment": 0,
+      "reset": "longRest"
+    },
+    "deathSave": {
+      "pass": 0,
+      "fail": 0,
+      "canDeathSave": true,
+      "stable": false
+    }
+  },
+  "collections": {
+    "actions": [],
+    "attacks": [
+      {
+        "_id": "JJBpud72FaoiimKjh",
+        "attackBonus": "dexterityMod + proficiencyBonus",
+        "damage": "1d8 + {dexterityMod}",
+        "details": "Ammunition (range 150/600), heavy, two-handed",
+        "damageType": "piercing",
+        "name": "Longbow",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "8vw8HEu3Nc2HymZXF",
+          "collection": "Items"
+        },
+        "color": "q",
+        "enabled": true
+      }
+    ],
+    "buffs": [],
+    "classes": [
+      {
+        "_id": "Sv8vynbL4jAQmXLTG",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "name": "Ranger",
+        "level": 1,
+        "createdAt": "2022-01-16T15:35:40.996Z",
+        "color": "i"
+      }
+    ],
+    "conditions": [],
+    "customBuffs": [
+      {
+        "_id": "XaedT7Po9tWA2X5Zo",
+        "name": " Longstrider",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "QCBHuuDPRyL4u6uL4",
+          "collection": "Spells"
+        },
+        "target": "self",
+        "enabled": false,
+        "lifeTime": {
+          "total": 0
+        },
+        "description": "You touch a creature. The target's Speed increases by 10 feet until the spell ends."
+      }
+    ],
+    "effects": [
+      {
+        "_id": "wLGxJotJTyug44tcf",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "name": "Constitution modifier for each level",
+        "stat": "hitPoints",
+        "operation": "add",
+        "calculation": "level * constitutionMod",
+        "parent": {
+          "id": "aQmqExjF9JsuMBeo9",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "66gm3G3o5bau2yvCL",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "name": "Proficiency bonus by level",
+        "stat": "proficiencyBonus",
+        "operation": "add",
+        "calculation": "floor(level / 4 + 1.75)",
+        "parent": {
+          "id": "aQmqExjF9JsuMBeo9",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "rkr5dSsSYKiSdtzCT",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "name": "Dexterity Armor Bonus",
+        "stat": "armor",
+        "operation": "add",
+        "calculation": "dexterityArmor",
+        "parent": {
+          "id": "aQmqExjF9JsuMBeo9",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "tkH5iz5aYsaHY8dsn",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "name": "Natural Armor",
+        "stat": "armor",
+        "operation": "base",
+        "value": 10,
+        "parent": {
+          "id": "aQmqExjF9JsuMBeo9",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "3N2Whndab3DRaK4qs",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "name": "Natural Carrying Capacity",
+        "stat": "carryMultiplier",
+        "operation": "base",
+        "value": 1,
+        "parent": {
+          "id": "aQmqExjF9JsuMBeo9",
+          "collection": "Characters",
+          "group": "Inate"
+        },
+        "enabled": true
+      },
+      {
+        "_id": "AQkxkDCY9pP3RsWzx",
+        "stat": "strength",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "m25SZ7XqmsFtqPxiC",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "B5DXyb2Ri5Aqy9tMM",
+        "stat": "dexterity",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "m25SZ7XqmsFtqPxiC",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "s3gphuB8FScv2nE5H",
+        "stat": "constitution",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "m25SZ7XqmsFtqPxiC",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "eoq8NypW25Cnxz92b",
+        "stat": "intelligence",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "m25SZ7XqmsFtqPxiC",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "ZTNhpDBtudieCrj3k",
+        "stat": "wisdom",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "m25SZ7XqmsFtqPxiC",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "qgjjPGSYtchH29L6b",
+        "stat": "charisma",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "m25SZ7XqmsFtqPxiC",
+          "collection": "Features"
+        },
+        "operation": "base",
+        "value": 8,
+        "enabled": true
+      },
+      {
+        "_id": "bwxMrLCjt3sMfSqoe",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "hitPoints",
+        "calculation": "10 + (max(RangerLevel - 1, 0) * 6)"
+      },
+      {
+        "_id": "JC55gfo5mMDYn83fE",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "operation": "add",
+        "enabled": true,
+        "stat": "d10HitDice",
+        "calculation": "RangerLevel"
+      },
+      {
+        "_id": "qE4wxgegmYS3jqFih",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level1SpellSlots",
+        "calculation": "min(2 + floor((RangerLevel - 1) / 2), 4)"
+      },
+      {
+        "_id": "GhDYDxFwouRmsN4T9",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level2SpellSlots",
+        "calculation": "(min(floor(RangerLevel/5),1) * 2) + min(floor(RangerLevel/7),1)"
+      },
+      {
+        "_id": "gb9kHMeW7EudkzNoG",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level3SpellSlots",
+        "calculation": "(min(floor(RangerLevel/9),1) * 2) + min(floor(RangerLevel/11),1)"
+      },
+      {
+        "_id": "kTcYb4RD7crnzwjwX",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level4SpellSlots",
+        "calculation": "min(floor(RangerLevel/13),1) + min(floor(RangerLevel/15),1) + min(floor(RangerLevel/17),1)\t"
+      },
+      {
+        "_id": "JSFJESRoqqK7Sk2Bk",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "operation": "base",
+        "enabled": true,
+        "stat": "level5SpellSlots",
+        "calculation": "min(floor(RangerLevel/17),1) + min(floor(RangerLevel/19),1)\t"
+      },
+      {
+        "_id": "WJqCSbzLEGFjEQrmJ",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "XaedT7Po9tWA2X5Zo",
+          "collection": "CustomBuffs"
+        },
+        "operation": "add",
+        "enabled": false,
+        "stat": "speed",
+        "value": 10
+      }
+    ],
+    "experience": [],
+    "features": [
+      {
+        "_id": "m25SZ7XqmsFtqPxiC",
+        "name": "Base Ability Scores",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "q"
+      },
+      {
+        "_id": "XWn8fbdwztKz2hcc5",
+        "name": "Spellcasting",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "i",
+        "description": "You have learned to use the magical essence of nature to cast spells, much as a druid does.\n\n---\n\n### Spell Slots.\nThe Ranger Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.\n\n### Prepared Spells of Level 1+.\nYou prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Ranger spells. Cure Wounds and Ensnaring Strike are recommended.\n \nThe number of spells on your list increases as you gain Ranger levels, as shown in the Prepared Spells column of the Ranger Features table. Whenever that number increases, choose additional Ranger spells until the number of spells on your list matches the number in the Ranger Features table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 5 Ranger, your list of prepared spells can include six Ranger spells of level 1 or 2 in any combination.\n \nIf another Ranger feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Ranger spells for you.\n\n### Changing Your Prepared Spells.\nWhenever you finish a Long Rest, you can replace one spell on your list with another Ranger spell for which you have spell slots.\n\n### Spellcasting Ability\nWisdom is your spellcasting ability for your ranger spells, since your magic draws on your attunement to nature. You use your Wisdom whenever a spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a ranger spell you cast and when making an attack roll with one:\nSpell save DC = 8 + your proficiency bonus + your Wisdom modifier\nSpell attack modifier = your proficiency bonus + your Wisdom modifier\n\n### Spellcasting Focus\nYou can use a druidic focus as a spellcasting focus for your ranger spells."
+      },
+      {
+        "_id": "AopsNamjpEhHCme8p",
+        "name": "Favored Enemy",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "i",
+        "description": "You always have the **Hunter's Mark** spell prepared. You can cast it twice without expending a spell slot, and you regain all expended uses of this ability when you finish a **Long Rest**.\n\n---\nThe number of times you can cast the spell without a spell slot increases when you reach certain Ranger levels, as shown in the Favored Enemy column of the Ranger Features table.",
+        "uses": "min(2 + floor((RangerLevel - 1) / 4), 6)"
+      },
+      {
+        "_id": "Cr5p3e9DPwWkKJzPy",
+        "name": "Favored Prey",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "i",
+        "description": "Beginning at 1st level, you have significant experience studying, tracking, hunting, and even talking to a certain type of enemy.\n\nChoose a type of favored enemy: aberrations, beasts, celestials, constructs, dragons, elementals, fey, fiends, giants, monstrosities, oozes, plants, or undead. Alternatively, you can select two races of humanoid (such as gnolls and orcs) as favored enemies.\n\n---\nYou have **advantage** on **Wisdom (Survival)** checks to track your favored enemies, as well as on **Intelligence** checks to recall information about them.\nWhen you gain this feature, you also learn one language of your choice that is spoken by your favored enemies, if they speak one at all."
+      },
+      {
+        "_id": "wWveQnv4uuneyGFwC",
+        "name": "Natural Explorer",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "i",
+        "description": "You are particularly familiar with one type of natural environment and are adept at traveling and surviving in such regions. Choose one type of favored terrain: arctic, coast, desert, forest, grassland, mountain, swamp, or the Underdark. When you make an Intelligence or Wisdom check related to your favored terrain, your proficiency bonus is doubled if you are using a skill that you're proficient in.\n\n---\n- While traveling for an hour or more in your favored terrain, you gain the following benefits:\n- Difficult terrain doesn't slow your group's travel.\n- Your group can't become lost except by magical means.\nEven when you are engaged in another activity while traveling (such as foraging, navigating, or tracking), you remain alert to danger.\n- If you are traveling alone, you can move stealthily at a normal pace.\n- When you forage, you find twice as much food as you normally would.\n- While tracking other creatures, you also learn their exact number, their sizes, and how long ago they passed through the area."
+      },
+      {
+        "_id": "nFNvBfaZbAevY8P7F",
+        "name": "Weapon Mastery",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "enabled": true,
+        "alwaysEnabled": true,
+        "used": 0,
+        "reset": "manual",
+        "color": "i",
+        "description": "Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Longbows and Shortswords.\n\n---\nWhenever you finish a Long Rest, you can change the kinds of weapons you chose."
+      }
+    ],
+    "notes": [
+      {
+        "_id": "pitFJE98PyLmxGKKG",
+        "name": "Things you need to choose",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "color": "i",
+        "description": "<h3>Proficiencies</h3> \n3 skills from Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, and Survival.\n<h3>Starting equipment</h3>\n- scale mail or leather armor\n- two shortswords or two simple melee weapons\n- a dungeoneer's pack or an explorer's pack"
+      }
+    ],
+    "proficiencies": [
+      {
+        "_id": "ffQbqHDfZeF9BPCR8",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Light Armor"
+      },
+      {
+        "_id": "GE7wYAPjNSQbz8moh",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Medium Armor"
+      },
+      {
+        "_id": "dAS7CtgWTJA9qd8jY",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "armor",
+        "name": "Shields"
+      },
+      {
+        "_id": "g6XXwkKnK395rXvDm",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Simple Weapons"
+      },
+      {
+        "_id": "BNeF7QKcjZcoD34kE",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "weapon",
+        "name": "Martial Weapons"
+      },
+      {
+        "_id": "dgJF9QfKMhL5WJDME",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "strengthSave"
+      },
+      {
+        "_id": "FY2eEkyRuKyGKET49",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "save",
+        "name": "dexteritySave"
+      },
+      {
+        "_id": "z4RAC9Ry3tQsRQMY3",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "XuTBYEEiqvLgNfk4F",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      },
+      {
+        "_id": "RzaxGxNwNPL5qFzAJ",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "Sv8vynbL4jAQmXLTG",
+          "collection": "Classes"
+        },
+        "enabled": true,
+        "value": 1,
+        "type": "skill"
+      }
+    ],
+    "spellLists": [
+      {
+        "_id": "T4AzGYu7CLbJ2e2zE",
+        "name": "Ranger Spells",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "saveDC": "8 + wisdomMod + proficiencyBonus",
+        "attackBonus": "wisdomMod + proficiencyBonus",
+        "color": "i",
+        "settings": {
+          "showUnprepared": true
+        },
+        "maxPrepared": "2 + min(floor(RangerLevel/2),1) + min(floor(RangerLevel/3),1) + min(floor(RangerLevel/4),1) + min(floor(RangerLevel/5),1) + min(floor(RangerLevel/7),1) + 2*min(floor(RangerLevel/9),1) + min(floor(RangerLevel/11),1) + min(floor(RangerLevel/13),1) + min(floor(RangerLevel/15),1) + 2*min(floor(RangerLevel/17),1) + min(floor(RangerLevel/19),1)"
+      }
+    ],
+    "spells": [
+      {
+        "_id": "Cz3RZvLvBBNoBFqnq",
+        "name": "Hunter's Mark",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "always",
+        "castingTime": "1 bonus action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Divination",
+        "color": "h",
+        "range": "90 feet",
+        "description": "You magically mark one creature you can see within range as your quarry. Until the spell ends, you deal an extra **1d6 Force damage** to the target whenever you hit it with an attack roll. You also have **Advantage** on any **Wisdom (Perception or Survival)** check you make to find it.\n\nIf the target drops to 0 Hit Points before this spell ends, you can take a **Bonus Action** to move the mark to a new creature you can see within range.\n\n***Using a Higher-Level Spell Slot.*** Your Concentration can last longer with a spell slot of level 3-4 (up to 8 hours) or 5+ (up to 24 hours)."
+      },
+      {
+        "_id": "Qv75HhfSNpzmz9frC",
+        "name": "Absorb Elements",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage",
+        "duration": "1 round",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Abjuration",
+        "color": "k",
+        "description": "The spell captures some of the incoming energy, lessening its effect on you and storing it for your next **melee attack**. You have **resistance** to the triggering damage type until the start of your next turn. Also, the first time you hit with a melee attack on your next turn, the target takes an extra **1d6 damage** of the triggering type, and the spell ends.\n\n***At Higher Levels.*** When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each slot level above 1st."
+      },
+      {
+        "_id": "9RktNhNHRBaJQRXNB",
+        "name": "Alarm",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 minute",
+        "duration": "8 hours",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a bell and silver wire"
+        },
+        "ritual": true,
+        "level": 1,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "30 feet",
+        "description": "You set an alarm against intrusion. Choose a door, a window, or an area within range that is no larger than a **20-foot Cube**. Until the spell ends, an alarm alerts you whenever a creature touches or enters the warded area. When you cast the spell, you can designate creatures that won't set off the alarm. You also choose whether the alarm is audible or mental:\n\n**Audible Alarm.** The alarm produces the sound of a handbell for 10 seconds within 60 feet of the warded area.\n\n**Mental Alarm.** You are alerted by a mental ping if you are within 1 mile of the warded area. This ping awakens you if you're asleep."
+      },
+      {
+        "_id": "2XARrQWefaJgmFgiZ",
+        "name": "Cure Wounds",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 action",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Evocation",
+        "color": "a",
+        "range": "Touch",
+        "description": "A creature you touch regains a number of Hit Points equal to **2d8** plus {wisdomMod}.\n\n***Using a Higher-Level Spell Slot.*** The healing increases by 2d8 for each spell slot level above 1."
+      },
+      {
+        "_id": "ubbCCxibTyNN5Qaxa",
+        "name": "Snare",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 minute",
+        "duration": "8 hours",
+        "components": {
+          "verbal": false,
+          "somatic": true,
+          "concentration": false,
+          "material": "25 feet of rope, which the spell consumes"
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Abjuration",
+        "color": "k",
+        "range": "Touch",
+        "description": "As you cast this spell, you use the rope to create a circle with a **5-foot radius** on the ground or the floor. When you finish casting, the rope disappears and the circle becomes a magic trap.\n\nThis trap is nearly invisible, requiring a successful **Intelligence (Investigation)** check against your spell save DC to be discerned.\n\nThe trap triggers when a **Small, Medium, or Large** creature moves onto the ground or the floor in the spell's radius. That creature must succeed on a **Dexterity saving throw** or be magically hoisted into the air, leaving it hanging upside down **3 feet above** the ground or the floor. The creature is restrained there until the spell ends.\n\nA **restrained** creature can make a **Dexterity saving throw** at the end of each of its turns, ending the effect on itself on a success. Alternatively, the creature or someone else who can reach it can use an action to make an **Intelligence (Arcana)** check against your spell save DC. On a success, the restrained effect ends.\n\nAfter the trap is triggered, the spell ends when no creature is restrained by it."
+      },
+      {
+        "_id": "zstNKR7RzqvAFutrZ",
+        "name": "Ensnaring Strike",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 bonus action, which you take immediately after hitting a creature with a weapon",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "Self",
+        "description": "As you hit the target, grasping vines appear on it, and it makes a **Strength saving throw**. A **Large** or **larger** creature has **Advantage** on this save. On a failed save, the target has the **Restrained** condition until the spell ends. On a successful save, the vines shrivel away, and the spell ends.\n\nWhile **Restrained**, the target takes **1d6 Piercing damage** at the **start** of each of its turns. The target or a creature within reach of it can take an action to make a **Strength (Athletics) check** against your spell save DC. On a success, the spell ends.\n\n***Using a Higher-Level Spell Slot.*** The damage increases by 1d6 for each spell slot level above 1."
+      },
+      {
+        "_id": "zcw4T6RWsrYi8K9pR",
+        "name": "Entangle",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "90 feet",
+        "description": "Grasping plants sprout from the ground in a **20-foot square** within range. For the duration, these plants turn the ground in the area into **Difficult Terrain**. They disappear when the spell ends.\n\nEach creature (other than you) in the area when you cast the spell must succeed on a **Strength saving throw** or have the **Restrained** condition until the spell ends. A Restrained creature can take an action to make a **Strength (Athletics)** check against your spell save DC. On a success, it frees itself from the grasping plants and is no longer Restrained by them."
+      },
+      {
+        "_id": "oJCJtcSRytJKkK2Ge",
+        "name": "Fog Cloud",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 action",
+        "duration": "Concentration, up to 1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "120 feet",
+        "description": "You create a **20-foot-radius Sphere** of fog centered on a point within range. The Sphere is **Heavily Obscured**. It lasts for the duration or until a strong wind (such as one created by Gust of Wind) disperses it.\n\n***Using a Higher-Level Spell Slot.*** The fog's radius increases by 20 feet for each spell slot level above 1."
+      },
+      {
+        "_id": "6wthKLapYYYazBXxu",
+        "name": "Goodberry",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 action",
+        "duration": "24 hours",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a sprig of mistletoe"
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "Touch",
+        "description": "Ten berries appear in your hand and are infused with magic for the duration. A creature can take a **Bonus Action** to eat one berry. Eating a berry restores **1 Hit Point**, and the berry provides enough nourishment to sustain a creature for one day.\n\nUneaten berries disappear when the spell ends."
+      },
+      {
+        "_id": "aLgJf3DXT6w4benEy",
+        "name": "Hail of Thorns",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 bonus action, which you take immediately after hitting a creature with a Ranged weapon",
+        "duration": "Instantaneous",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": false
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Conjuration",
+        "color": "b",
+        "range": "Self",
+        "description": "As you hit the creature, this spell creates a rain of thorns that sprouts from your **Ranged weapon** or ammunition. The target of the attack and each creature within 5 feet of it make a **Dexterity saving throw**, taking **1d10 Piercing damage** on a failed save or half as much damage on a successful one.\n\n***Using a Higher-Level Spell Slot.*** The damage increases by 1d10 for each spell slot level above 1."
+      },
+      {
+        "_id": "hiYb4T82GicJE5knB",
+        "name": "Beast Bond",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 action",
+        "duration": "Concentration, up to 10 minutes",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a bit of fur wrapped in a cloth"
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Divination",
+        "color": "h",
+        "range": "Touch",
+        "description": "You establish a telepathic link with one **beast** you touch that is **friendly** to you or charmed by you. The spell fails if the beast's **Intelligence** score is **4** or higher. Until the spell ends, the link is **active** while you and the beast are within line of sight of each other. Through the link, the beast can understand your telepathic messages to it, and it can telepathically communicate simple emotions and concepts back to you. While the link is active, the beast gains advantage on attack rolls against any creature within 5 feet of you that you can see."
+      },
+      {
+        "_id": "ihKXz9r3LQdHrKi5X",
+        "name": "Detect Magic",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 action",
+        "duration": "Concentration, up to 10 minutes",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true
+        },
+        "ritual": true,
+        "level": 1,
+        "school": "Divination",
+        "color": "h",
+        "description": "For the duration, you sense the presence of magical effects within **30 feet** of yourself. If you sense such effects, you can take the **Magic action** to see a faint aura around any visible creature or object in the area that bears the magic, and if an effect was created by a spell, you learn the spell's school of magic.\n\nThe spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead.",
+        "range": "Self (30-foot radius)"
+      },
+      {
+        "_id": "zTAZEzYMh6seELfnS",
+        "name": "Detect Poison and Disease",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 action",
+        "duration": "Concentration, up to 10 minutes",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a yew leaf"
+        },
+        "ritual": true,
+        "level": 1,
+        "school": "Abjuration",
+        "color": "h",
+        "range": "Self (30-foot radius)",
+        "description": "For the duration, you sense the location of poisons, poisonous or venomous creatures, and magical contagions within **30 feet** of yourself. You sense the kind of poison, creature, or contagion in each case.\n\nThe spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a thin sheet of lead."
+      },
+      {
+        "_id": "Nn8kfxh5LXw6QEWnF",
+        "name": "Speak with Animals",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 action",
+        "duration": "10 minutes",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false
+        },
+        "ritual": true,
+        "level": 1,
+        "school": "Divination",
+        "color": "h",
+        "range": "Self",
+        "description": "For the duration, you can comprehend and verbally communicate with **Beasts**, and you can use any of the Influence action's skill options with them.\n\nMost Beasts have little to say about topics that don't pertain to survival or companionship, but at minimum, a Beast can give you information about nearby locations and monsters, including whatever it has perceived within the past day."
+      },
+      {
+        "_id": "gmhfQkPkmv8wsTLbA",
+        "name": "Animal Friendship",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 action",
+        "duration": "24 hours",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": true,
+          "material": "a morsel of food"
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Enchantment",
+        "color": "h",
+        "range": "30 feet",
+        "description": "Target a Beast that you can see within range. The target must succeed on a **Wisdom saving throw** or have the **Charmed** condition for the duration. If you or one of your allies deals damage to the target, the spell ends.\n\n***Using a Higher-Level Spell Slot.*** You can target one additional Beast for each spell slot level above 1."
+      },
+      {
+        "_id": "x7RM5snW5GTK3c2pe",
+        "name": "Jump",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 bonus action",
+        "duration": "1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a grasshopper's hind leg"
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Touch",
+        "description": "You touch a willing creature. Once on each of its turns until the spell ends, that creature can jump up to **30 feet** by spending **10 feet** of movement.\n\n***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 1."
+      },
+      {
+        "_id": "QCBHuuDPRyL4u6uL4",
+        "name": "Longstrider",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 action",
+        "duration": "1 hour",
+        "components": {
+          "verbal": true,
+          "somatic": true,
+          "concentration": false,
+          "material": "a pinch of dirt"
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Touch",
+        "description": "You touch a creature. The target's Speed increases by **10 feet** until the spell ends.\n\n***Using a Higher-Level Spell Slot.*** You can target one additional creature for each spell slot level above 1."
+      },
+      {
+        "_id": "YFDahnHeMRnWL57iM",
+        "name": "Zephyr Strike",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "T4AzGYu7CLbJ2e2zE",
+          "collection": "SpellLists"
+        },
+        "prepared": "unprepared",
+        "castingTime": "1 bonus action",
+        "duration": "Concentration, up to 1 minute",
+        "components": {
+          "verbal": true,
+          "somatic": false,
+          "concentration": true
+        },
+        "ritual": false,
+        "level": 1,
+        "school": "Transmutation",
+        "color": "m",
+        "range": "Self",
+        "description": "You move like the wind. Until the spell ends, your movement doesn't provoke opportunity attacks.\n\nOnce before the spell ends, you can give yourself **advantage** on one weapon attack roll on your turn. That attack deals an extra **1d8 force damage** on a hit. Whether you hit or miss, your walking speed increases by **30 feet** until the end of that turn."
+      }
+    ],
+    "temporaryHitPoints": [],
+    "items": [
+      {
+        "_id": "P8h8CYipB8ZEasmgK",
+        "name": "Gold piece",
+        "plural": "Gold pieces",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 1,
+        "color": "n",
+        "parent": {
+          "id": "WQ7Jvyq4FpWhFz5r7",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "cKrsGj8BRGJM9H6rp",
+        "name": "Silver piece",
+        "plural": "Silver pieces",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.1,
+        "color": "q",
+        "parent": {
+          "id": "WQ7Jvyq4FpWhFz5r7",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "YGgq7cCRPyf3e74bi",
+        "name": "Copper piece",
+        "plural": "Copper pieces",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "quantity": 0,
+        "weight": 0.02,
+        "value": 0.01,
+        "color": "s",
+        "parent": {
+          "id": "WQ7Jvyq4FpWhFz5r7",
+          "collection": "Containers"
+        },
+        "settings": {
+          "showIncrement": true
+        },
+        "enabled": false,
+        "requiresAttunement": false
+      },
+      {
+        "_id": "8vw8HEu3Nc2HymZXF",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "aQmqExjF9JsuMBeo9",
+          "collection": "Characters"
+        },
+        "name": "Longbow",
+        "quantity": 1,
+        "weight": 2,
+        "value": 50,
+        "enabled": true,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "b"
+      },
+      {
+        "_id": "mJgGcuJFSBqH8yN65",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "f6vdtp9im5LEakqiQ",
+          "collection": "Containers"
+        },
+        "name": "Arrow",
+        "quantity": 20,
+        "weight": 0.05,
+        "value": 0.05,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "q",
+        "plural": "Arrows"
+      },
+      {
+        "_id": "q3LT7dXXqxRHSy75g",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "tLqFshM6dPRTusYiE",
+          "collection": "Containers"
+        },
+        "name": "Bedroll",
+        "quantity": 1,
+        "weight": 7,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "n",
+        "plural": "Bedrolls"
+      },
+      {
+        "_id": "ywR9CdAy78HnXJhyT",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "tLqFshM6dPRTusYiE",
+          "collection": "Containers"
+        },
+        "name": "Mess kit",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl.",
+        "plural": "Mess kits"
+      },
+      {
+        "_id": "DjiBo5uKtGmAedec3",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "tLqFshM6dPRTusYiE",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "Fv3aXf2FkNjec6WwK",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "tLqFshM6dPRTusYiE",
+          "collection": "Containers"
+        },
+        "name": "Torch",
+        "quantity": 10,
+        "weight": 1,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+        "plural": "Torches"
+      },
+      {
+        "_id": "tiFMmRKvBnPXNaKQn",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "tLqFshM6dPRTusYiE",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 10,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "RStx4d3e5iaYwqaW9",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "tLqFshM6dPRTusYiE",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "Sit3wD2sbbRhZBuYY",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "tLqFshM6dPRTusYiE",
+          "collection": "Containers"
+        },
+        "name": "Rope, hempen (50 feet)",
+        "quantity": 1,
+        "weight": 10,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+        "plural": "Ropes, hempen (50 feet)"
+      },
+      {
+        "_id": "Zd4dk2JiD2waernYd",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "FzHeRMQkexfSnGWxk",
+          "collection": "Containers"
+        },
+        "name": "Crowbar",
+        "quantity": 1,
+        "weight": 5,
+        "value": 2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Using a crowbar grants advantage to Strength checks where the crowbar’s leverage can be applied.",
+        "plural": "Crowbars"
+      },
+      {
+        "_id": "GTBivp6a6scANxFPW",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "FzHeRMQkexfSnGWxk",
+          "collection": "Containers"
+        },
+        "name": "Hammer",
+        "quantity": 1,
+        "weight": 3,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "plural": "Hammers"
+      },
+      {
+        "_id": "nbsJh3sCB9kwPmH4x",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "FzHeRMQkexfSnGWxk",
+          "collection": "Containers"
+        },
+        "name": "Piton",
+        "quantity": 10,
+        "weight": 0.25,
+        "value": 0.05,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "e",
+        "plural": "Pitons"
+      },
+      {
+        "_id": "xxuFgwSJASsfmq45s",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "FzHeRMQkexfSnGWxk",
+          "collection": "Containers"
+        },
+        "name": "Torch",
+        "quantity": 10,
+        "weight": 1,
+        "value": 0.01,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "d",
+        "description": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+        "plural": "Torches"
+      },
+      {
+        "_id": "sHmmRAEc5nzirLkHb",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "FzHeRMQkexfSnGWxk",
+          "collection": "Containers"
+        },
+        "name": "Tinderbox",
+        "quantity": 1,
+        "weight": 1,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "e",
+        "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch — or anything else with abundant, exposed fuel — takes an action. Lighting any other fire takes 1 minute.",
+        "plural": "Tinderboxes"
+      },
+      {
+        "_id": "NiBZsv2AS83ZWqq9i",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "FzHeRMQkexfSnGWxk",
+          "collection": "Containers"
+        },
+        "name": "Rations (1 day)",
+        "quantity": 10,
+        "weight": 2,
+        "value": 0.5,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": true
+        },
+        "color": "k",
+        "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+        "plural": "Days of rations"
+      },
+      {
+        "_id": "3T2h5tfQn8odRX3Re",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "FzHeRMQkexfSnGWxk",
+          "collection": "Containers"
+        },
+        "name": "Waterskin",
+        "quantity": 1,
+        "weight": 5,
+        "value": 0.2,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "k",
+        "plural": "Waterskins"
+      },
+      {
+        "_id": "F2pssck8TXdoD6GaE",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "parent": {
+          "id": "FzHeRMQkexfSnGWxk",
+          "collection": "Containers"
+        },
+        "name": "Rope, hempen (50 feet)",
+        "quantity": 1,
+        "weight": 10,
+        "value": 1,
+        "enabled": false,
+        "requiresAttunement": false,
+        "settings": {
+          "showIncrement": false
+        },
+        "color": "d",
+        "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+        "plural": "Ropes, hempen (50 feet)"
+      }
+    ],
+    "containers": [
+      {
+        "_id": "WQ7Jvyq4FpWhFz5r7",
+        "name": "Coin Pouch",
+        "charId": "aQmqExjF9JsuMBeo9",
+        "isCarried": true,
+        "description": "A sturdy pouch for coins",
+        "color": "n",
+        "weight": 0,
+        "value": 0
+      },
+      {
+        "_id": "f6vdtp9im5LEakqiQ",
+        "name": "Quiver",
+        "isCarried": true,
+        "charId": "aQmqExjF9JsuMBeo9",
+        "weight": 1,
+        "value": 1,
+        "color": "r",
+        "description": "A quiver can hold up to 20 arrows."
+      },
+      {
+        "_id": "tLqFshM6dPRTusYiE",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "aQmqExjF9JsuMBeo9",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Explorer's Pack"
+      },
+      {
+        "_id": "FzHeRMQkexfSnGWxk",
+        "name": "Backpack",
+        "isCarried": false,
+        "charId": "aQmqExjF9JsuMBeo9",
+        "weight": 5,
+        "value": 2,
+        "color": "s",
+        "description": "Dungeoneer's Pack"
+      }
+    ]
+  }
+}
